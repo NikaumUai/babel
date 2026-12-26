@@ -1,4 +1,4 @@
-// The offline Bible uses one entry file. Test clean paths on any HTTP server.
+// The offline Holy collection uses one entry file. Test clean paths on any HTTP server.
 module.exports = (home, path, lang) => {
   const url = new URL(home);
   const page = new URL(path, "https://babel.ac/");

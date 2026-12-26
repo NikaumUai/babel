@@ -1,12 +1,12 @@
 # Babel
 
-> Babel is an open research project from Tokens4Humanity that traces how important texts for society have changed over time. Its first two collections cover constitutions and the Bible.
+> Babel is an open research project from Tokens4Humanity that traces how important texts for society have changed over time. Its first two collections cover constitutions, sacred texts and religious traditions.
 
 ## Explore
 
 - [Constitution](https://babel.ac/constitution) · [Compare](https://babel.ac/constitution/compare) · [Scenarios](https://babel.ac/constitution/scenarios) · [Quiz](https://babel.ac/constitution/quiz) · [Origins](https://babel.ac/constitution/origins) · [Correlation](https://babel.ac/constitution/correlation) · [Scoring method](https://babel.ac/constitution/method) · [Country coverage and limits](https://github.com/Tokens4Humanity/babel/blob/main/docs/CONSTITUTIONS.md)
-- [Bible](https://babel.ac/bible)
-- [Family tree of religions](https://babel.ac/bible/religions) · [Sources and dating](https://github.com/Tokens4Humanity/babel/blob/main/docs/RELIGIONS.md)
+- [Holy](https://babel.ac/holy) · [Bible history](https://babel.ac/holy/bible)
+- [Family tree of religions](https://babel.ac/holy/religions) · [Sources and dating](https://github.com/Tokens4Humanity/babel/blob/main/docs/RELIGIONS.md)
 - [Research pages](https://babel.ac/pages)
 - [Canonical sitemap](https://babel.ac/sitemap.xml)
 - [Sources and manuscripts](https://github.com/Tokens4Humanity/babel/blob/main/manuscripts.md)

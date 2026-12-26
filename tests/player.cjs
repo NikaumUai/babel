@@ -48,8 +48,8 @@ const path = require("node:path");
           "public",
           url.pathname === "/"
             ? "index.html"
-            : url.pathname === "/bible/homily"
-              ? "bible/homily.html"
+            : url.pathname === "/holy/homily"
+              ? "holy/homily.html"
               : url.pathname,
         );
         return fs.existsSync(file)
@@ -72,7 +72,7 @@ const path = require("node:path");
         true,
       );
     });
-    await p.goto(pageURL(home, "/bible/homily", "en"), {
+    await p.goto(pageURL(home, "/holy/homily", "en"), {
       waitUntil: "domcontentloaded",
     });
     async function play(id, n = 1, replay = false) {

@@ -21,7 +21,7 @@ const base = process.env.BABEL_URL || "http://localhost:8787/";
       page.on("popup", () => errors.push("Unexpected new tab"));
       page.setDefaultTimeout(6000);
       async function visit(route) {
-        const file = route.startsWith("/bible") ? "bible" : "constitution";
+        const file = route.startsWith("/holy") ? "holy" : "constitution";
         const root = offline
           ? pathToFileURL(process.cwd() + "/public/" + file + ".html").href
           : base;
@@ -73,14 +73,14 @@ const base = process.env.BABEL_URL || "http://localhost:8787/";
         await page.locator('figcaption a[target="_blank"]').count(),
         3,
       );
-      await visit("/bible/manuscripts/psalm-110");
+      await visit("/holy/manuscripts/psalm-110");
       for (const link of await page.locator(".fragment").all())
         await preview(link);
       for (const suffix of ["", "/john-1-34", "/matthew-6-13"]) {
-        await visit("/bible/manuscripts" + suffix);
+        await visit("/holy/manuscripts" + suffix);
         await preview(page.locator(".folio-links a").first());
       }
-      await visit("/bible/translations/metanoia?editions=pt");
+      await visit("/holy/translations/metanoia?editions=pt");
       for (const i of [0, 1]) {
         await page.click('[data-act="node:PorAlmeida:' + i + '"]');
         await preview(page.locator("a.detail"));

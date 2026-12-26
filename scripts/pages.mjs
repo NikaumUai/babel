@@ -13,7 +13,7 @@ const check = process.argv.includes("--check");
 const read = (file) => readFileSync(file, "utf8");
 const template = read("scripts/page.html");
 const sharedTemplate = template.replace(
-  /<!-- bible -->[\s\S]*?<!-- \/bible -->/,
+  /<!-- holy -->[\s\S]*?<!-- \/holy -->/,
   `<link rel="stylesheet" href="/portal.css" />
     <script defer src="/portal.js"></script>`,
 );
@@ -118,9 +118,9 @@ for (const key of Object.keys(env.window.Constitutions))
   add("/constitution/" + key);
 for (const key of Object.keys(db.lexicon)) add(Site.topic(key));
 for (const w of db.witnesses) add(Site.witness(w.id));
-for (const key of Object.keys(db.authors)) add("/bible/authors/" + key);
+for (const key of Object.keys(db.authors)) add("/holy/authors/" + key);
 for (const [code, set] of Object.entries(db.collections.sets)) {
-  const base = "/bible/books/" + code;
+  const base = "/holy/books/" + code;
   add(base);
   for (const id of set.groups.flatMap((g) => g.books)) {
     add(base + "/" + id);
@@ -129,18 +129,18 @@ for (const [code, set] of Object.entries(db.collections.sets)) {
   }
 }
 for (const p of [...db["prayers-devotion"], ...db["prayers-liturgy"]])
-  if (p.id !== "pater") add("/bible/prayers/" + p.id);
+  if (p.id !== "pater") add("/holy/prayers/" + p.id);
 for (const c of db.interpretations.cases)
   for (const ref of c.refs) add(Site.verse(ref));
-for (const key of env.window.verseIndex.order) add("/bible/connections/" + key);
-for (const row of db.lineages) add("/bible/religions/" + row.id);
+for (const key of env.window.verseIndex.order) add("/holy/connections/" + key);
+for (const row of db.lineages) add("/holy/religions/" + row.id);
 for (const row of db["church-history"])
-  add("/bible/church/history/" + row.topic);
-for (const p of db["church-parishes"]) add("/bible/church/parish/" + p.id);
+  add("/holy/church/history/" + row.topic);
+for (const p of db["church-parishes"]) add("/holy/church/parish/" + p.id);
 for (const g of model.groups.values())
-  if (g !== model.root) add("/bible/church/chart/" + g.id);
-for (const p of model.people.values()) add("/bible/church/person/" + p.key);
-for (const i of Site.see) add("/bible/church/see/" + i);
+  if (g !== model.root) add("/holy/church/chart/" + g.id);
+for (const p of model.people.values()) add("/holy/church/person/" + p.key);
+for (const i of Site.see) add("/holy/church/see/" + i);
 const urls = [...routes].sort();
 const pages = new Map(),
   titles = new Map(),
@@ -181,33 +181,33 @@ function directory() {
   const groups = new Map([
     ["Babel", []],
     ["Constitution", []],
-    ["Bible", []],
+    ["Holy", []],
   ]);
   for (const [path, info] of pages) {
     if (path === "/pages") continue;
-    const name = ["/", "/bible", "/constitution"].includes(path)
+    const name = ["/", "/holy", "/constitution"].includes(path)
       ? "Babel"
       : path.startsWith("/constitution/")
         ? "Constitution"
-        : path.startsWith("/bible/religions/")
+        : path.startsWith("/holy/religions/")
           ? "Religions"
-          : path.startsWith("/bible/church/person/")
+          : path.startsWith("/holy/church/person/")
             ? "People"
-            : path.startsWith("/bible/church/chart/")
+            : path.startsWith("/holy/church/chart/")
               ? "Organization chart"
-              : path.startsWith("/bible/church/see/")
+              : path.startsWith("/holy/church/see/")
                 ? "Dioceses and jurisdictions"
-                : path.startsWith("/bible/church/parish/")
+                : path.startsWith("/holy/church/parish/")
                   ? "Parishes"
-                  : path.startsWith("/bible/church/")
+                  : path.startsWith("/holy/church/")
                     ? "Church"
-                    : path.startsWith("/bible/books/")
+                    : path.startsWith("/holy/books/")
                       ? "Books"
-                      : path.startsWith("/bible/authors/")
+                      : path.startsWith("/holy/authors/")
                         ? "Authors"
-                        : path.startsWith("/bible/connections/")
+                        : path.startsWith("/holy/connections/")
                           ? "Cross-references"
-                          : "Bible";
+                          : "Holy";
     if (!groups.has(name)) groups.set(name, []);
     groups.get(name).push([info.title.replace(/ \| Babel$/, ""), path]);
   }
@@ -216,7 +216,7 @@ function directory() {
    ${Array.from(
      groups,
      ([name, list]) =>
-       `<details><summary><span lang="en">${name}</span><span lang="pt">${{ Religions: "Religiões", Bible: "Bíblia", Constitution: "Constituição", Babel: "Babel", People: "Pessoas", "Organization chart": "Organograma", "Dioceses and jurisdictions": "Dioceses e jurisdições", Parishes: "Paróquias", Church: "Igreja", Books: "Livros", Authors: "Autores", "Cross-references": "Referências cruzadas" }[name]}</span></summary><div>${list
+       `<details><summary><span lang="en">${name}</span><span lang="pt">${{ Religions: "Religiões", Holy: "Sagrado", Constitution: "Constituição", Babel: "Babel", People: "Pessoas", "Organization chart": "Organograma", "Dioceses and jurisdictions": "Dioceses e jurisdições", Parishes: "Paróquias", Church: "Igreja", Books: "Livros", Authors: "Autores", "Cross-references": "Referências cruzadas" }[name]}</span></summary><div>${list
          .sort(([a], [b]) => a.localeCompare(b, "en"))
          .map(([label, url]) => `<a href="${url}">${esc(label)}</a>`)
          .join("")}</div></details>`,
@@ -224,9 +224,9 @@ function directory() {
    <p><a href="/sitemap.xml">sitemap.xml</a></p></section>`;
 }
 const groupLink = (g) =>
-  `<a href="${g === model.root ? "/bible/church" : "/bible/church/chart/" + g.id}">${esc(g.name)}</a>`;
+  `<a href="${g === model.root ? "/holy/church" : "/holy/church/chart/" + g.id}">${esc(g.name)}</a>`;
 const personLink = (p) =>
-  `<a href="/bible/church/person/${p.key}">${esc(p.name)}</a>`;
+  `<a href="/holy/church/person/${p.key}">${esc(p.name)}</a>`;
 function organization(view, id) {
   if (view === "person") {
     const p = model.people.get(id);
@@ -261,7 +261,7 @@ function content(path, info) {
   if (path === "/pages") return directory();
   if (section === "constitution") return Constitution.view(path, T);
   let body = pageHTML();
-  if (path === "/bible/church/coverage") {
+  if (path === "/holy/church/coverage") {
     const fallback = JSON.parse(
       read("public/parish-pack.js").slice("window.PARISH_PACK=".length, -2),
     );
@@ -277,7 +277,7 @@ function content(path, info) {
       .map((u) => {
         const [all, named] = totals.get(u.id);
         const label = esc([u.name, u.country].filter(Boolean).join(" · "));
-        const route = "/bible/church/chart/" + u.id;
+        const route = "/holy/church/chart/" + u.id;
         return `<li>${pages.has(route) ? `<a href="${route}">${label}</a>` : label} · ${named} of ${all} with named clergy</li>`;
       })
       .join("");
@@ -291,7 +291,7 @@ function content(path, info) {
       // Keep the live total on the overview. Repeating it on every profile
       // would invalidate thousands of unchanged pages on a single appointment.
       body = (
-        path === "/bible/church"
+        path === "/holy/church"
           ? body.replace(
               '<b id="num-names">…</b>',
               `<b id="num-names">${model.people.size.toLocaleString("en-US")}</b>`,
@@ -341,7 +341,7 @@ function content(path, info) {
             (_, j) =>
               `<a href="${Site.map(view, j + 1)}">${name(view)} ${j + 1}</a>`,
           )
-      : order.map((k) => `<a href="/bible/connections/${k}">${name(k)}</a>`);
+      : order.map((k) => `<a href="/holy/connections/${k}">${name(k)}</a>`);
     body = body.replace(
       /<div id="map-body"[^>]*>[^<]*<\/div>/,
       () =>
@@ -356,7 +356,7 @@ const save = (file, data) => {
   if (existsSync(file) && read(file) === data) return;
   if (refresh) {
     if (
-      !/^public\/(bible\/church(?:\/[-\w]+)*\.html|pages\.html|sitemap\.xml)$/.test(
+      !/^public\/(holy\/church(?:\/[-\w]+)*\.html|pages\.html|sitemap\.xml)$/.test(
         file,
       )
     )
@@ -397,16 +397,16 @@ for (const [, file] of (template + sharedTemplate).matchAll(
 const links = new Set();
 for (const [path, info] of pages) {
   location.pathname = path;
-  const bible = path === "/bible" || path.startsWith("/bible/");
-  const layout = bible
+  const holy = path === "/holy" || path.startsWith("/holy/");
+  const layout = holy
     ? template
     : path === "/constitution" || path.startsWith("/constitution/")
       ? lawTemplate(path)
       : sharedTemplate;
-  if (bible) applyRoute();
+  if (holy) applyRoute();
   const data = {
     ...info,
-    header: bible ? headerHTML() : Portal.header(T, path),
+    header: holy ? headerHTML() : Portal.header(T, path),
     content: content(path, info),
   };
   const html = layout.replace(/\{\{(\w+)\}\}/g, (_, key) =>
@@ -448,7 +448,7 @@ for (const [path, info] of pages) {
     const target = link.split(/[?#]/)[0];
     if (!target.includes(".")) links.add(target);
   }
-  if (["/", "/bible", "/constitution"].includes(path))
+  if (["/", "/holy", "/constitution"].includes(path))
     save(
       fileFor(path),
       html.replace(/(src|href)="\/(?=[^"]+\.[\w]+")/g, '$1="'),

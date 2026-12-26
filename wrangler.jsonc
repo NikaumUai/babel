@@ -17,8 +17,8 @@
       "/Church.mp4",
       "/api/speech/*",
       "/api/church/*",
-      "/bible/church",
-      "/bible/church/*",
+      "/holy/church",
+      "/holy/church/*",
       "/pages",
       "/sitemap.xml"
     ]
@@ -32,7 +32,7 @@
   "main": "scripts/video.mjs",
   "vars": {
     "FILM_BYTES": "22840845",
-    "CHURCH_BYTES": "14986760"
+    "CHURCH_BYTES": "15022794"
   },
   "ratelimits": [
     {

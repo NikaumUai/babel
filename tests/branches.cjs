@@ -31,7 +31,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       };
       const go = async (path) => {
         await p.goto(
-          new URL("bible/church" + (path ? "/" + path : "") + "?lang=" + lang, home)
+          new URL("holy/church" + (path ? "/" + path : "") + "?lang=" + lang, home)
             .href,
           {
             waitUntil: "domcontentloaded",
@@ -201,8 +201,8 @@ fs.mkdirSync("raw/review", { recursive: true });
       await search("Bohdan John Danylo", "bdanylo");
       await shot("danylo");
       assert.equal(await count('[data-branch="local-conyers"]'), 1);
-      await p.locator('a[href="/bible/church/parish/conyers"]').click();
-      await p.locator('.to-see[href="/bible/church/chart/dpauk"]').waitFor();
+      await p.locator('a[href="/holy/church/parish/conyers"]').click();
+      await p.locator('.to-see[href="/holy/church/chart/dpauk"]').waitFor();
       await go("chart/east-russian");
       assert.equal(await count(".org-pope"), 1);
       await go("chart/east-macedonian");

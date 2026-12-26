@@ -4,7 +4,7 @@ Babel traces how the texts that shape society change over time. It’s an open r
 
 When did housing become a social right in Brazil? Why do some English Bibles use the same word for three different terms? Babel lets you compare versions, follow the evidence back to its source and see where interpretations differ.
 
-[**Open Babel**](https://babel.ac) · [Constitution](https://babel.ac/constitution) · [Bible](https://babel.ac/bible) · [Research files and sources](manuscripts.md)
+[**Open Babel**](https://babel.ac) · [Constitution](https://babel.ac/constitution) · [Holy](https://babel.ac/holy) · [Research files and sources](manuscripts.md)
 
 ## Current research
 
@@ -18,39 +18,39 @@ When did housing become a social right in Brazil? Why do some English Bibles use
 
 [Correlation](https://babel.ac/constitution/correlation) plots two of seven constitutional dimensions for 2010, 2015, 2020 or 2023. Color the chart by HDI or taxes as a share of GDP. Select a country to inspect its provisions or download the scores as a CSV. [Compare two countries](https://babel.ac/constitution/compare), [test historical scenarios](https://babel.ac/constitution/scenarios) or [take the quiz](https://babel.ac/constitution/quiz). [Sources and limits](docs/CONSTITUTIONS.md)
 
-### Bible
+### Holy
 
 [Watch the introduction](https://babel.ac/Babel.mp4) · [Film sources and production notes](film/)
 
-We’re tracing how the Bible has changed over the centuries and what its earliest readers might have understood. By comparing surviving manuscripts, historical translations and the ways people used words at the time, we can ask which original meanings the evidence supports and where more than one reading remains possible.
+We’re tracing [how the Bible took shape](https://babel.ac/holy/bible), how it has changed over the centuries and what its earliest readers might have understood. By comparing surviving manuscripts, historical translations and the ways people used words at the time, we can ask which original meanings the evidence supports and where more than one reading remains possible.
 
 Our translation research follows seven concepts across 20 passages. The manuscript viewer also examines three Greek variants and a psalm in two languages. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
 
-[![The ending of Mark in Codex Sinaiticus with a movable divider between the English reading and the Greek manuscript](public/assets/readme/manuscripts.png)](https://babel.ac/bible/manuscripts)
+[![The ending of Mark in Codex Sinaiticus with a movable divider between the English reading and the Greek manuscript](public/assets/readme/manuscripts.png)](https://babel.ac/holy/manuscripts)
 
-[God](https://babel.ac/bible/translations/god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.ac/bible/translations/christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
+[God](https://babel.ac/holy/translations/god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.ac/holy/translations/christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
 
-[Books](https://babel.ac/bible/books) charts proposed dates for 73 books across four collections. Select [Daniel](https://babel.ac/bible/books/tanakh/dan) to compare a historical argument with radiocarbon measurements, or [Esther](https://babel.ac/bible/books/catholic/esth) to see how communities differed over its status. Each entry links to dating research, manuscript folios and historical lists. [How to read the dates](docs/CHRONOLOGY.md) · [Sources by book](manuscripts.md#dating-the-books)
+[Books](https://babel.ac/holy/books) charts proposed dates for 73 books across four collections. Select [Daniel](https://babel.ac/holy/books/tanakh/dan) to compare a historical argument with radiocarbon measurements, or [Esther](https://babel.ac/holy/books/catholic/esth) to see how communities differed over its status. Each entry links to dating research, manuscript folios and historical lists. [How to read the dates](docs/CHRONOLOGY.md) · [Sources by book](manuscripts.md#dating-the-books)
 
-The [Authors index](https://babel.ac/bible/authors) under Books separates traditional attributions from what each of the 73 books says about itself and how researchers assess the evidence.
+The [Authors index](https://babel.ac/holy/authors) under Books separates traditional attributions from what each of the 73 books says about itself and how researchers assess the evidence.
 
-The [Interpretations view](https://babel.ac/bible/interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes.
+The [Interpretations view](https://babel.ac/holy/interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes.
 
-[A family tree of religions](https://babel.ac/bible/religions) follows a selected branch from its earliest documented roots. Each highlighted dot has one dated entry. Open it for context and sources. Compare the [break between Rome and Constantinople](https://babel.ac/bible/religions/orthodox), the [Union of Brest](https://babel.ac/bible/religions/ukrainian-catholic) and the [movement organized by Joseph Smith in 1830](https://babel.ac/bible/religions/restoration). [Read the method](docs/RELIGIONS.md) · [Sources by record](manuscripts.md#family-tree-of-religions)
+[A family tree of religions](https://babel.ac/holy/religions) follows a selected branch from its earliest documented roots. Each highlighted dot has one dated entry. Open it for context and sources. Compare the [break between Rome and Constantinople](https://babel.ac/holy/religions/orthodox), the [Union of Brest](https://babel.ac/holy/religions/ukrainian-catholic) and the [movement organized by Joseph Smith in 1830](https://babel.ac/holy/religions/restoration). [Read the method](docs/RELIGIONS.md) · [Sources by record](manuscripts.md#family-tree-of-religions)
 
-[The Catholic Church](https://babel.ac/bible/church) connects 6,173 indexed people across six continents and central offices. Watch the [27-second chart tour](https://babel.ac/Church.mp4). Explore a diocese, open a career record or compare [career changes](https://babel.ac/bible/church/changes) with their dated notices. Chart search also covers the [world directory](https://babel.ac/bible/church/world). [History](https://babel.ac/bible/church/history) compares dated accounts of how the Church made decisions and who held authority. [Sources and coverage](docs/CHURCH.md)
+[The Catholic Church](https://babel.ac/holy/church) connects 6,173 indexed people across six continents and central offices. Watch the [27-second chart tour](https://babel.ac/Church.mp4). Explore a diocese, open a career record or compare [career changes](https://babel.ac/holy/church/changes) with their dated notices. Chart search also covers the [world directory](https://babel.ac/holy/church/world). [History](https://babel.ac/holy/church/history) compares dated accounts of how the Church made decisions and who held authority. [Sources and coverage](docs/CHURCH.md)
 
-[Prayers](https://babel.ac/bible/prayers) compares early witnesses, authorship, use and revisions across ten prayers, creeds and devotions.
+[Prayers](https://babel.ac/holy/prayers) compares early witnesses, authorship, use and revisions across ten prayers, creeds and devotions.
 
-[Homily](https://babel.ac/bible/homily) follows spoken exchanges from the opening rites to dismissal. Hear a line on demand, follow an exchange, or [compare the words and speakers](https://babel.ac/bible/homily/history) across editions. The [history of preaching](https://babel.ac/bible/homily/preaching) is separate. [Methods and limitations](docs/RECEPTION.md)
+[Homily](https://babel.ac/holy/homily) follows spoken exchanges from the opening rites to dismissal. Hear a line on demand, follow an exchange, or [compare the words and speakers](https://babel.ac/holy/homily/history) across editions. The [history of preaching](https://babel.ac/holy/homily/preaching) is separate. [Methods and limitations](docs/RECEPTION.md)
 
-[Cross-references](https://babel.ac/bible/connections) opens with all 314,921 distinct links across 1,189 chapters. Exact reverse links count once. [Matthew 4:4 cites Deuteronomy 8:3](https://babel.ac/bible/connections/matt?chapter=4&verse=4&to=deut) whichever passage you start from. Select a chapter or an arc to read the passages together. Try [Genesis 1:1 and John 1:1–3](https://babel.ac/bible/connections/gen?chapter=1&verse=1&to=john). [How the map works](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
+[Cross-references](https://babel.ac/holy/connections) opens with all 314,921 distinct links across 1,189 chapters. Exact reverse links count once. [Matthew 4:4 cites Deuteronomy 8:3](https://babel.ac/holy/connections/matt?chapter=4&verse=4&to=deut) whichever passage you start from. Select a chapter or an arc to read the passages together. Try [Genesis 1:1 and John 1:1–3](https://babel.ac/holy/connections/gen?chapter=1&verse=1&to=john). [How the map works](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
 
-[Evidence](https://babel.ac/bible/evidence) asks what historians can establish about Jesus. Compare the dates of Paul’s letters with a surviving copy of Galatians, expand the scribe’s abbreviations and read the arguments about Josephus and Tacitus.
+[Evidence](https://babel.ac/holy/evidence) asks what historians can establish about Jesus. Compare the dates of Paul’s letters with a surviving copy of Galatians, expand the scribe’s abbreviations and read the arguments about Josephus and Tacitus.
 
-[Compare Psalm 110 in Hebrew and Greek](https://babel.ac/bible/manuscripts/psalm-110). The Greek scribe uses the same abbreviation for two different Hebrew expressions. Which marks distinguish the speaker from the person addressed?
+[Compare Psalm 110 in Hebrew and Greek](https://babel.ac/holy/manuscripts/psalm-110). The Greek scribe uses the same abbreviation for two different Hebrew expressions. Which marks distinguish the speaker from the person addressed?
 
-[![Psalm 110 in the Aleppo Codex and Codex Sinaiticus, with the corresponding Hebrew and Greek words highlighted](public/assets/readme/psalm-110.png)](https://babel.ac/bible/manuscripts/psalm-110)
+[![Psalm 110 in the Aleppo Codex and Codex Sinaiticus, with the corresponding Hebrew and Greek words highlighted](public/assets/readme/psalm-110.png)](https://babel.ac/holy/manuscripts/psalm-110)
 
 ## Future research
 
@@ -75,13 +75,13 @@ Open [Brazil’s timeline](https://babel.ac/constitution/brazil) and search for 
 
 ![Babel compares three terms across Geneva, the King James Version and the World English Bible](docs/preview.png)
 
-[Follow one word in Greek](https://babel.ac/bible/translations/ekklesia?usage=el) from Thucydides to the Greek Constitution. Acts and Matthew already show two uses of *ekklēsia*. When reading a passage, select the Greek or Hebrew phrase beside the Latin to see both in context.
+[Follow one word in Greek](https://babel.ac/holy/translations/ekklesia?usage=el) from Thucydides to the Greek Constitution. Acts and Matthew already show two uses of *ekklēsia*. When reading a passage, select the Greek or Hebrew phrase beside the Latin to see both in context.
 
-[Compare edition series](https://babel.ac/bible?editions=pt) or [add a language](docs/LANGUAGES.md). Each series has its own sources, chronology, alignments and interpretation. Switching the interface language preserves the selected editions. The browser preference sets the initial interface, and readers can override it.
+[Compare edition series](https://babel.ac/holy?editions=pt) or [add a language](docs/LANGUAGES.md). Each series has its own sources, chronology, alignments and interpretation. Switching the interface language preserves the selected editions. The browser preference sets the initial interface, and readers can override it.
 
 ### Read a passage
 
-1. Open [**Manuscripts**](https://babel.ac/bible/manuscripts) and choose Mark. Drag the divider over the page to compare the scan with a modern translation, Greek transcription or Latin Vulgate. Look for ΓΑΡ near the top of the second column. Reveal the gloss and the 1550 printed reading. The date of a physical copy cannot establish the date of every reading it contains.
+1. Open [**Manuscripts**](https://babel.ac/holy/manuscripts) and choose Mark. Drag the divider over the page to compare the scan with a modern translation, Greek transcription or Latin Vulgate. Look for ΓΑΡ near the top of the second column. Reveal the gloss and the 1550 printed reading. The date of a physical copy cannot establish the date of every reading it contains.
 2. In **Translations**, follow *Hades* through Acts 2:27 and *Sheol* through Psalm 16:10. One passage quotes the other. In these examples the KJV uses “hell” twice, while the WEB distinguishes them. Whether a reader imagined one destination is an open question.
 3. Choose **Church**, then Matthew 16:18. Compare the source and KJV. Open **Check the alignment** to see how easily a modern model confuses “gates” and “church” in the same verse.
 4. Choose a heatmap cell to read both verses. Compare the control with the target hidden. A shift in spelling, sentence structure or underlying Greek can change a score even when the sense stays close.

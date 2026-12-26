@@ -9,7 +9,7 @@ fs.mkdirSync(out, { recursive: true });
     const p = await b.newPage({ viewport: { width: 1600, height: 1000 } });
     await p.goto(
       (process.env.BABEL_URL || "https://babel.ac/") +
-        "bible/church?lang=en",
+        "holy/church?lang=en",
       { waitUntil: "domcontentloaded" },
     );
     await p.waitForSelector(".org-pope");

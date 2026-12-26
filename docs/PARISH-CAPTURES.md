@@ -1,6 +1,6 @@
 # Parish source captures
 
-[Browse the public records](https://babel.ac/bible/church/coverage) · [Download the current JSON](https://babel.ac/api/church/parishes) · [Methods and limitations](CHURCH.md#parish-coverage) · [Rebuild the archives](../scripts/parish_archive.py)
+[Browse the public records](https://babel.ac/holy/church/coverage) · [Download the current JSON](https://babel.ac/api/church/parishes) · [Methods and limitations](CHURCH.md#parish-coverage) · [Rebuild the archives](../scripts/parish_archive.py)
 
 ## Reading a record
 

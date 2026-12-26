@@ -228,7 +228,7 @@ function subviews(books, key) {
         ["connections", T("Map", "Mapa"), !reading],
         ["interpret", T("Interpretations", "Interpretações"), reading],
       ];
-  return `<div class="section-switch">${choices.map(([path, label, on]) => `<a href="/bible/${path}" ${on ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</div>`;
+  return `<div class="section-switch">${choices.map(([path, label, on]) => `<a href="/holy/${path}" ${on ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</div>`;
 }
 function headerHTML() {
   const pages = {
@@ -254,7 +254,7 @@ function headerHTML() {
       Object.entries(pages)
         .map(
           ([k, n]) =>
-            '<a href="/bible' +
+            '<a href="/holy' +
             (k === "translations" ? "" : "/" + k) +
             '" class="' +
             (current === k ? "on" : "") +
@@ -875,7 +875,7 @@ function translations() {
     "</p>" +
     sourceUsage() +
     (concept === "god"
-      ? '<a href="/bible/manuscripts/psalm-110" class="explore-link">' +
+      ? '<a href="/holy/manuscripts/psalm-110" class="explore-link">' +
         T(
           "Compare Hebrew and Greek manuscripts",
           "Comparar manuscritos em hebraico e grego",
@@ -883,7 +883,7 @@ function translations() {
         " →</a>"
       : "") +
     (concept === "christ"
-      ? '<a href="/bible/evidence" class="explore-link">' +
+      ? '<a href="/holy/evidence" class="explore-link">' +
         T(
           "What evidence survives for Jesus?",
           "Que evidências temos da existência de Jesus?",
@@ -1128,7 +1128,7 @@ function bindViewer() {
 }
 
 function manuscripts() {
-  const paired = Site.path() === "/bible/manuscripts/psalm-110";
+  const paired = Site.path() === "/holy/manuscripts/psalm-110";
   const tabs =
     '<div class="tabs">' +
     db.witnesses
@@ -1137,7 +1137,7 @@ function manuscripts() {
       )
       .join("") +
     tabLink(
-      "/bible/manuscripts/psalm-110",
+      "/holy/manuscripts/psalm-110",
       "psalm",
       T("Psalm 110", "Salmo 110"),
       paired,
@@ -1294,7 +1294,7 @@ function sources() {
       "Uma cópia posterior pode preservar uma leitura mais antiga. Datar um manuscrito fornece informações sobre aquela cópia, sem dizer quem copiou quem.",
     ) +
     "</p>" +
-    '<p><a href="/bible/origins">' +
+    '<p><a href="/holy/bible">' +
     T("Archive · How the Bible took shape", "Arquivo · Formação da Bíblia") +
     "</a></p>" +
     refs(methodLinks.slice(0, 1)) +
@@ -1384,7 +1384,7 @@ function pageHTML() {
         church: Church.html,
         homily: Liturgy.html,
         evidence,
-        origins,
+        bible: origins,
         sources,
       }[page()] || translations
     )(),

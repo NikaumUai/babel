@@ -53,12 +53,12 @@ const Portal = (() => {
     return `<h1 class="visually-hidden">${T("Babel — How key texts evolve", "Babel — Como textos fundamentais evoluem")}</h1>
     <div class="collections">${[
       ["constitution", T("Constitution", "Constituição")],
-      ["bible", T("Bible", "Bíblia")],
+      ["holy", T("Holy", "Sagrado"), "bible"],
     ]
       .map(
-        ([key, title]) =>
+        ([key, title, cover = key]) =>
           `<a class="volume" href="/${key}">
-        <img src="/assets/${key}.webp" width="1254" height="1254" alt="">
+        <img src="/assets/${cover}.webp" width="1254" height="1254" alt="">
         <span>${title}<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span>
     </a>`,
       )
@@ -87,9 +87,9 @@ const Portal = (() => {
         (local && old.test(q.get("page")?.slice(1)))
       ) {
         if (local && q.has("page") && old.test(q.get("page").slice(1)))
-          q.set("page", "/bible" + q.get("page"));
+          q.set("page", "/holy" + q.get("page"));
         location.replace(
-          (local ? "bible.html" : "/bible") +
+          (local ? "holy.html" : "/holy") +
             (q.size ? "?" + q : "") +
             location.hash,
         );
@@ -114,8 +114,8 @@ const Portal = (() => {
             ? to.slice(1)
             : to === "/"
               ? "index.html"
-              : to === "/bible"
-                ? "bible.html"
+              : to === "/holy"
+                ? "holy.html"
                 : "constitution.html?page=" +
                   encodeURIComponent(to.split("?")[0]) +
                   (to.includes("?") ? "&" + to.split("?")[1] : "");

@@ -10,16 +10,20 @@ const Site = (() => {
     if (!seeIds.has(key)) seeIds.set(key, i);
     return seeIds.get(key);
   });
-  const bible = /^\/bible(?:\/|$)/;
-  const path = () =>
-    local
-      ? history.state?.babel ||
-        new URLSearchParams(location.search).get("page") ||
-        "/bible"
-      : location.pathname;
+  const holy = /^\/holy(?:\/|$)/;
+  const path = () => {
+    if (!local) return location.pathname;
+    const route =
+      history.state?.babel ||
+      new URLSearchParams(location.search).get("page") ||
+      "/holy";
+    return route
+      .replace(/^\/bible(?=\/|$)/, "/holy")
+      .replace(/^\/holy\/origins$/, "/holy/bible");
+  };
   const split = (url) =>
     url
-      .replace(/^\/bible(?=\/|$)/, "")
+      .replace(/^\/holy(?=\/|$)/, "")
       .slice(1)
       .split("/");
   const parts = () => split(path());
@@ -27,13 +31,13 @@ const Site = (() => {
   const resources = (html) =>
     local ? html : html.replace(/(src|href)="assets\//g, '$1="/assets/');
   const topic = (key) =>
-    key === "hell" ? "/bible" : "/bible/translations/" + key;
+    key === "hell" ? "/holy" : "/holy/translations/" + key;
   const witness = (id) =>
-    id === "mark-16-8" ? "/bible/manuscripts" : "/bible/manuscripts/" + id;
+    id === "mark-16-8" ? "/holy/manuscripts" : "/holy/manuscripts/" + id;
   function verse(ref) {
     return window.BABEL.interpretations.cases.some((x) => x.refs.includes(ref))
-      ? "/bible/interpret/" + ref.replaceAll(".", "/")
-      : "/bible/interpret?verse=" + encodeURIComponent(ref);
+      ? "/holy/interpret/" + ref.replaceAll(".", "/")
+      : "/holy/interpret?verse=" + encodeURIComponent(ref);
   }
   const filters = ["chapter", "verse", "to", "position", "rating", "until"];
   function map(book, ...values) {
@@ -42,7 +46,7 @@ const Site = (() => {
       if (values[i]) params.set(key, values[i]);
     });
     return (
-      "/bible/connections" +
+      "/holy/connections" +
       (book && book !== "all" ? "/" + book : "") +
       (params.size ? "?" + params : "")
     );
@@ -53,7 +57,7 @@ const Site = (() => {
     );
   // A fragment never reaches the server. Migrate only known legacy routes on the old homepage.
   function migrate() {
-    if (path() !== "/bible" || (local && history.state?.babel)) return false;
+    if (path() !== "/holy" || (local && history.state?.babel)) return false;
     const dest = "/" + location.hash.slice(1).replace(/^\//, "");
     const q = params();
     const legacy =
@@ -63,7 +67,7 @@ const Site = (() => {
     let next = legacy ? dest : "/";
     if (next === "/" || next === "/translations") {
       const k = q.get("topic");
-      next = Object.hasOwn(window.BABEL.lexicon, k) ? topic(k) : "/bible";
+      next = Object.hasOwn(window.BABEL.lexicon, k) ? topic(k) : "/holy";
     }
     if (section === "church" && id === "see" && Number.isInteger(see[sub]))
       next = "/church/see/" + see[sub];
@@ -74,17 +78,18 @@ const Site = (() => {
     if (section === "church" && id === "history" && part === "new")
       next =
         "/church/history" + (sub === "all" ? "" : "/" + sub) + "?order=new";
+    if (next === "/origins") next = "/holy/bible";
     if (next === "/homily/order") next = "/homily";
     if (next === "/homily/texts") next = "/homily/history";
     if (next === "/prayers/pater") next = "/prayers";
-    if (next === "/translations/hell") next = "/bible";
+    if (next === "/translations/hell") next = "/holy";
     if (next === "/church/chart/world") next = "/church";
-    write(bible.test(next) ? next : "/bible" + next, true);
+    write(holy.test(next) ? next : "/holy" + next, true);
     return true;
   }
   function write(destination, replace = false) {
     const url = new URL(destination, origin);
-    if (url.origin !== origin || !bible.test(url.pathname)) return;
+    if (url.origin !== origin || !holy.test(url.pathname)) return;
     for (const key of [
       "lang",
       "editions",
@@ -121,7 +126,7 @@ const Site = (() => {
       )
         return;
       const to = a.getAttribute("href");
-      if (!bible.test(a.pathname)) return;
+      if (!holy.test(a.pathname)) return;
       if (a.hash) return;
       e.preventDefault();
       if (

@@ -5,7 +5,7 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const home =
   process.env.BABEL_URL ||
-  pathToFileURL(process.cwd() + "/public/bible.html").href;
+  pathToFileURL(process.cwd() + "/public/holy.html").href;
 (async () => {
   const browser = await chromium.launch({ channel: "chrome" });
   fs.mkdirSync("raw/review", { recursive: true });
@@ -35,8 +35,8 @@ const home =
         await p.screenshot({ path: "raw/review/" + n + width + ".png" });
       };
       const ready = () => p.waitForSelector(".passage-pair p");
-      await p.goto(link("/bible/books"));
-      await p.locator('.book-heading [href="/bible/connections"]').click();
+      await p.goto(link("/holy/books"));
+      await p.locator('.book-heading [href="/holy/connections"]').click();
       await ready();
       const select = await p.locator("#xref-level").elementHandle();
       assert.equal(await select.inputValue(), "-1");
@@ -81,7 +81,7 @@ const home =
       assert(
         await p.evaluate(
           () =>
-            Site.path() === "/bible/connections/gen" &&
+            Site.path() === "/holy/connections/gen" &&
             Site.params().get("to") === "john" &&
             Site.params().get("verse") === "1",
         ),
@@ -108,7 +108,7 @@ const home =
       await p.waitForSelector("#arc-highlight path");
       assert(
         await p.evaluate(
-          () => Site.path() !== "/bible/connections" || Site.params().has("position"),
+          () => Site.path() !== "/holy/connections" || Site.params().has("position"),
         ),
       );
       await shot("chosen");
@@ -117,7 +117,7 @@ const home =
       for (const path of ["matt/4/4/deut", "deut/8/3/matt"]) {
         await p.goto(
           link(
-            "/bible/connections/" +
+            "/holy/connections/" +
               path.replace(
                 /(\w+)\/(\d+)\/(\d+)\/(\w+)/,
                 "$1?chapter=$2&verse=$3&to=$4",
@@ -139,14 +139,14 @@ const home =
         await p.locator(".map-filter").evaluate((x) => x.scrollIntoView());
         await shot("citation");
       }
-      await p.locator('.passage-pair [href="/bible/interpret/matt/4/4"]').click();
+      await p.locator('.passage-pair [href="/holy/interpret/matt/4/4"]').click();
       await p.locator("#reading .citations summary").click();
       await p.waitForSelector('a[href*="questions/63937"]');
       assert.equal(
         await p.locator("nav a.on").getAttribute("href"),
-        "/bible/connections",
+        "/holy/connections",
       );
-      await p.goto(link("/bible/connections/gen?chapter=3&verse=15&to=luke"));
+      await p.goto(link("/holy/connections/gen?chapter=3&verse=15&to=luke"));
       await p.waitForFunction(() =>
         document
           .querySelector(".passage-pair h3")
@@ -160,7 +160,7 @@ const home =
         await p.locator(".passage-pair h3").last().innerText(),
         /10:19/,
       );
-      await p.goto(link("/bible/connections/3john?chapter=1&verse=15"));
+      await p.goto(link("/holy/connections/3john?chapter=1&verse=15"));
       await ready();
       assert.match(
         await p.locator(".passage-pair").innerText(),
@@ -170,7 +170,7 @@ const home =
       await shot("references");
       await p.locator(".book-heading a").click();
       await p.waitForSelector(".book-group");
-      await p.locator('#book-detail a[href="/bible/connections/gen"]').click();
+      await p.locator('#book-detail a[href="/holy/connections/gen"]').click();
       await ready();
       assert.equal(await p.locator("#xref-book").inputValue(), "0");
       assert.deepEqual(errors, []);

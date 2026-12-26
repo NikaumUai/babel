@@ -7,7 +7,7 @@ const status = "/api/church/status";
 const pointer = "current.json";
 const limit = 48 * 1024 * 1024;
 const page =
-  /^\/(?:bible\/church(?:\/(?:chart|person)\/[\w-]+|\/changes|\/coverage)?|pages|sitemap\.xml)$/;
+  /^\/(?:holy\/church(?:\/(?:chart|person)\/[\w-]+|\/changes|\/coverage)?|pages|sitemap\.xml)$/;
 const noCache = { "cache-control": "no-store" };
 const empty = (code) => new Response(null, { status: code, headers: noCache });
 const json = (value) => Response.json(value, { headers: noCache });
@@ -133,7 +133,7 @@ async function publish(request, env) {
       key,
       info,
       routes,
-      layout: "bible",
+      layout: "holy",
       origin: new URL(request.url).origin,
     }),
     {
@@ -188,7 +188,7 @@ export async function church(request, env) {
     if (path === status) return json(info);
     // Only serve rendered pages made for this host and route layout.
     // The records API can still use snapshots from earlier deployments.
-    if (!api && (layout !== "bible" || origin !== new URL(request.url).origin))
+    if (!api && (layout !== "holy" || origin !== new URL(request.url).origin))
       return fallback();
     const range = routes[path];
     if (!range) return api ? empty(503) : fallback();

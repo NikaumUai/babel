@@ -53,7 +53,7 @@ const post = (body, token = env.BABEL_REFRESH_KEY) =>
     },
   });
 const get = () => request("/api/church/records");
-function pack(seconds, previous = null, route = "/bible/church/person/bprevost") {
+function pack(seconds, previous = null, route = "/holy/church/person/bprevost") {
   const checkedAt =
     new Date(Date.now() - seconds * 1000).toISOString().slice(0, 19) + "Z";
   const asOf = checkedAt.slice(0, 10);
@@ -99,23 +99,31 @@ assert.equal(store.size, 3);
 assert.equal((await request("/api/church/sources.zip")).status, 404);
 assert.equal((await request("/api/church/current.json")).status, 404);
 assert.equal(
-  await (await request("/bible/church/person/bprevost")).text(),
+  await (await request("/holy/church/person/bprevost")).text(),
   "Test profile",
 );
-assert.equal(await (await request("/bible/church")).text(), "bundled");
+assert.equal(await (await request("/holy/church")).text(), "bundled");
 const last = JSON.parse(store.get("current.json").bytes);
 assert.equal(last.origin, "https://example.test");
 const moved = (path) =>
   church(new Request("https://new.example.test" + path), env);
 assert.equal(
-  await (await moved("/bible/church/person/bprevost")).text(),
+  await (await moved("/holy/church/person/bprevost")).text(),
   "bundled",
 );
 assert.equal((await moved("/api/church/records")).status, 200);
+// A pre-migration snapshot can still provide data, but its HTML has old canonical URLs.
+store.get("current.json").bytes = JSON.stringify({ ...last, layout: "bible" });
+assert.equal(
+  await (await request("/holy/church/person/bprevost")).text(),
+  "bundled",
+);
+assert.equal((await get()).status, 200);
+store.get("current.json").bytes = JSON.stringify(last);
 store.delete(last.key);
 assert.equal((await get()).status, 503);
 assert.equal(
-  await (await request("/bible/church/person/bprevost")).text(),
+  await (await request("/holy/church/person/bprevost")).text(),
   "bundled",
 );
 console.log(

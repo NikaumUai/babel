@@ -4,7 +4,7 @@
 const sections = {
   "/": [
     "Babel — How key texts evolve",
-    "Trace how texts that shape society change over time. Compare constitutional amendments across countries or follow a passage through Bible manuscripts and translations.",
+    "Compare constitutional amendments across countries and trace the history of sacred texts, religious traditions and institutions.",
   ],
   "/constitution": [
     "Constitutional history by country",
@@ -34,111 +34,111 @@ const sections = {
     "What was the first constitution?",
     "Compare Aristotle’s account of Carthage, San Marino’s statutes, the Instrument of Government and the signed US Constitution. Which dates count and why?",
   ],
-  "/bible": [
-    "Bible translations and ancient manuscripts",
-    "Why did Gehenna, Hades and Sheol become “hell”? Trace changes in biblical language, compare manuscript images and read the evidence behind each translation.",
+  "/holy": [
+    "Holy texts and religious traditions",
+    "Compare Bible translations with ancient manuscripts, trace the origins of prayers, and explore the history of religious traditions and the Catholic Church.",
   ],
-  "/bible/books": [
+  "/holy/books": [
     "Books of the Bible and their dates",
     "Compare the Torah, Tanakh, Protestant and Catholic collections. Follow the evidence for when each book was written, copied and included.",
   ],
-  "/bible/authors": [
+  "/holy/authors": [
     "Who wrote the books of the Bible?",
     "Compare traditional authorship with textual clues and scholarly proposals for 73 biblical books, with sources for each assessment.",
   ],
-  "/bible/evidence": [
+  "/holy/evidence": [
     "Historical evidence for Jesus",
     "Compare Paul, Josephus and Tacitus, examine early manuscript images and distinguish the name Jesus from the title Christ.",
   ],
-  "/bible/origins": [
+  "/holy/bible": [
     "How the Bible took shape",
     "Follow the transmission of biblical texts from early Hebrew records to printed Bibles and modern translations through dated comparisons.",
   ],
-  "/bible/sources": [
+  "/holy/sources": [
     "Sources for biblical manuscript research",
     "Find editions, transcriptions, verse references, archives and scholarly sources behind Babel’s comparisons of ancient texts.",
   ],
-  "/bible/manuscripts": [
+  "/holy/manuscripts": [
     "Biblical manuscripts and the ending of Mark",
     "Examine Mark 16 in Codex Sinaiticus. Compare the ending with the Textus Receptus and inspect the Greek transcription against the manuscript.",
   ],
-  "/bible/manuscripts/psalm-110": [
+  "/holy/manuscripts/psalm-110": [
     "Psalm 110 in Hebrew and Greek",
     "Compare the divine name and the two lords in Psalm 110 using images of the Aleppo Codex and Codex Sinaiticus.",
   ],
-  "/bible/connections": [
+  "/holy/connections": [
     "Bible cross-references by chapter and verse",
     "Explore the connections between 1,189 chapters. Read paired passages and distinguish documented quotations from editorial associations.",
   ],
-  "/bible/interpret": [
+  "/holy/interpret": [
     "Bible verse search and interpretations",
     "Find a biblical passage by reference or phrase and compare published interpretations, cited sources and related verses.",
   ],
-  "/bible/homily": [
+  "/holy/homily": [
     "Spoken words of the Roman Mass",
     "Follow the priest, deacon and congregation through recurring prayers and responses of the Roman Rite. Listen to the spoken parts and compare earlier wording.",
   ],
-  "/bible/homily/preaching": [
+  "/holy/homily/preaching": [
     "Origins and history of the homily",
     "Who explained the reading? Compare synagogue accounts, early Christian preaching and later rules for the homily.",
   ],
-  "/bible/homily/history": [
+  "/holy/homily/history": [
     "How the words of the Mass changed",
     "Compare earlier and later words and speakers in the Roman Mass, from the first Amen to the dismissal. Hear each version and check the sources.",
   ],
-  "/bible/homily/1844": [
+  "/holy/homily/1844": [
     "Mass responses in the 1844 server’s manual",
     "Compare Gahan’s 1844 instructions for altar servers with modern spoken responses in the Roman Rite.",
   ],
-  "/bible/prayers": [
+  "/holy/prayers": [
     "The Lord’s Prayer and the history of Christian prayers",
     "Compare Matthew and Luke, trace the ending of the Lord’s Prayer and explore the origins and revisions of ten prayers and creeds.",
   ],
-  "/bible/religions": [
+  "/holy/religions": [
     "A family tree of world religions",
     "Trace the branches of world religions. Each dot on a selected path links a tradition or event with a date, historical context and sources.",
   ],
-  "/bible/church": [
+  "/holy/church": [
     "The Catholic Church · Org Chart",
     "Trace Catholic offices from the pope through dioceses and parishes. Find clergy by name or place and inspect their documented career records.",
   ],
-  "/bible/church/coverage": [
+  "/holy/church/coverage": [
     "Catholic parish directory coverage and missing clergy records",
     "Check which Catholic jurisdictions list named parish clergy, see unresolved directory lookups and inspect the sources for each parish.",
   ],
-  "/bible/church/changes": [
+  "/holy/church/changes": [
     "Career changes in the Catholic Church",
     "Search announcements of appointments, resignations, transfers and other changes in Church offices by person, place and year.",
   ],
-  "/bible/church/history": [
+  "/holy/church/history": [
     "History of Catholic Church governance",
     "Compare earlier and later records of leadership, councils, papal authority, missions and participation in Catholic institutions.",
   ],
-  "/bible/church/world": [
+  "/holy/church/world": [
     "World index of Catholic dioceses",
     "Find dioceses and other Catholic jurisdictions by region, name or country and explore the geographic groups and sources.",
   ],
-  "/bible/church/east": [
+  "/holy/church/east": [
     "Eastern Catholic Churches",
     "Compare the traditions, governance and historical records of Eastern Catholic Churches in communion with Rome.",
   ],
-  "/bible/church/pope": [
+  "/holy/church/pope": [
     "The pope and the governance of the Church",
     "Explore the roles of the pope, Curia, Synod of Bishops and College of Cardinals, with links to institutional sources.",
   ],
-  "/bible/church/counsel": [
+  "/holy/church/counsel": [
     "Advisory bodies of the Catholic Church",
     "How do the College of Cardinals and the Synod of Bishops advise the pope? Compare their functions and sources.",
   ],
-  "/bible/church/curia": [
+  "/holy/church/curia": [
     "Roman Curia offices and leadership",
     "Explore the functions and leadership of the Roman Curia. Find dicasteries, tribunals and other offices by name.",
   ],
-  "/bible/church/diocese/atl": [
+  "/holy/church/diocese/atl": [
     "Archdiocese of Atlanta",
     "Browse pastors, parishes and Church offices in the Archdiocese of Atlanta and check the local sources for each record.",
   ],
-  "/bible/church/diocese/sj": [
+  "/holy/church/diocese/sj": [
     "Diocese of São João da Boa Vista",
     "Find priests and parishes of São João da Boa Vista in Brazil, including Mogi Guaçu, and inspect local clergy records.",
   ],

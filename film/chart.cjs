@@ -342,7 +342,7 @@ function draw(t) {
           ? ["North America", "United States", "Atlanta"]
           : ["South America", "Brazil", "São João da Boa Vista"];
   text(path.join("    /    "), 34, 1055, 19, ink, 550);
-  text("babel.ac/bible/church", 1886, 1055, 19, blue, 550, "right");
+  text("babel.ac/holy/church", 1886, 1055, 19, blue, 550, "right");
 }
 async function render() {
   for (const file of fs.readdirSync("raw/organization"))

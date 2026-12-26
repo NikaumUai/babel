@@ -23,29 +23,30 @@ fs.mkdirSync("raw/review", { recursive: true });
       ["/constitution/compare", "Brazil"],
       ["/constitution/quiz", "provision"],
       ["/constitution/method", "provisions"],
-      ["/bible", "Gehenna"],
-      ["/bible/translations/christ", "Christ"],
-      ["/bible/books/catholic/dan", "Daniel"],
-      ["/bible/authors/rom", "Paul"],
-      ["/bible/religions", "Qafzeh"],
-      ["/bible/religions/orthodox", "Constantinople"],
-      ["/bible/religions/restoration", "Joseph Smith"],
-      ["/bible/church/chart/central", "Pope Leo XIV"],
-      ["/bible/church/chart/east-ukrainian", "Saint Josaphat"],
-      ["/bible/church/person/bbarmar", "Paróquia Imaculada Conceição"],
-      ["/bible/church/history/pope", "pope"],
+      ["/holy", "Gehenna"],
+      ["/holy/bible", "How the Bible took shape"],
+      ["/holy/translations/christ", "Christ"],
+      ["/holy/books/catholic/dan", "Daniel"],
+      ["/holy/authors/rom", "Paul"],
+      ["/holy/religions", "Qafzeh"],
+      ["/holy/religions/orthodox", "Constantinople"],
+      ["/holy/religions/restoration", "Joseph Smith"],
+      ["/holy/church/chart/central", "Pope Leo XIV"],
+      ["/holy/church/chart/east-ukrainian", "Saint Josaphat"],
+      ["/holy/church/person/bbarmar", "Paróquia Imaculada Conceição"],
+      ["/holy/church/history/pope", "pope"],
       [
-        "/bible/church/person/local-joao_paulo_ferreira_ielo",
+        "/holy/church/person/local-joao_paulo_ferreira_ielo",
         "João Paulo Ferreira Ielo",
       ],
-      ["/bible/church/see/1534", "São João da Boa Vista"],
-      ["/bible/church/changes", "Appointment"],
-      ["/bible/church/coverage", "Parish coverage"],
-      ["/bible/manuscripts/psalm-110", "Psalm"],
-      ["/bible/connections/gen", "Genesis"],
-      ["/bible/interpret/john/1/1", "In the beginning"],
-      ["/bible/homily/history", "Amen"],
-      ["/bible/prayers/rosary", "Rosary"],
+      ["/holy/church/see/1534", "São João da Boa Vista"],
+      ["/holy/church/changes", "Appointment"],
+      ["/holy/church/coverage", "Parish coverage"],
+      ["/holy/manuscripts/psalm-110", "Psalm"],
+      ["/holy/connections/gen", "Genesis"],
+      ["/holy/interpret/john/1/1", "In the beginning"],
+      ["/holy/homily/history", "Amen"],
+      ["/holy/prayers/rosary", "Rosary"],
     ];
     const titles = new Set(),
       descriptions = new Set();
@@ -97,7 +98,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       if (["/constitution/compare", "/constitution/correlation"].includes(path)) {
         assert.equal(await page.inputValue("#scope"), "Include verified texts");
       }
-      if (path === "/bible/church/chart/central") {
+      if (path === "/holy/church/chart/central") {
         const note = page.locator("#organization .branch-record");
         assert.equal(await note.isVisible(), false);
         await page.locator("#organization > details > summary").click();
@@ -109,6 +110,27 @@ fs.mkdirSync("raw/review", { recursive: true });
     }
     assert.equal(titles.size, urls.length);
     assert.equal(descriptions.size, urls.length);
+    for (const [from, to] of [
+      ["/bible", "/holy"],
+      ["/bible/", "/holy"],
+      ["/bible.html", "/holy"],
+      ["/bible/origins", "/holy/bible"],
+      ["/bible/church/chart/dtoro", "/holy/church/chart/dtoro"],
+      ["/bible/manuscripts/psalm-110", "/holy/manuscripts/psalm-110"],
+      ["/bible/connections/matt", "/holy/connections/matt"],
+      ["/bible/homily/texts", "/holy/homily/history"],
+    ]) {
+      const query = "?lang=pt&chapter=4&verse=4&to=deut";
+      const r = await page.request.get(new URL(from + query, base).href, {
+        maxRedirects: 0,
+      });
+      assert.equal(r.status(), 301, from);
+      assert.equal(
+        new URL(r.headers().location, base).href,
+        new URL(to + query, base).href,
+        from,
+      );
+    }
     await page.close();
     console.log("Direct HTML and metadata passed with JavaScript disabled");
     for (const [width, lang, colorScheme] of [
@@ -151,20 +173,22 @@ fs.mkdirSync("raw/review", { recursive: true });
         );
       };
       await go("/books/catholic/dan?editions=pt");
-      await check("/bible/books/catholic/dan");
+      await check("/holy/books/catholic/dan");
       assert.equal(new URL(p.url()).searchParams.get("editions"), "pt");
       await go("/");
+      await go("/#origins");
+      await check("/holy/bible");
       await go("/#books/catholic/dan");
-      await check("/bible/books/catholic/dan");
+      await check("/holy/books/catholic/dan");
       await p.click(".book-writer");
-      await check("/bible/authors/dan");
+      await check("/holy/authors/dan");
       await p.goBack();
-      await check("/bible/books/catholic/dan");
+      await check("/holy/books/catholic/dan");
       await p.goForward();
-      await check("/bible/authors/dan");
+      await check("/holy/authors/dan");
       await p.reload();
-      await check("/bible/authors/dan");
-      await go("/bible/church");
+      await check("/holy/authors/dan");
+      await go("/holy/church");
       await p.waitForSelector(".org-pope");
       assert.equal(
         await p.locator("main h1").textContent(),
@@ -178,12 +202,13 @@ fs.mkdirSync("raw/review", { recursive: true });
       );
       await shot("newchart");
       await go("/#church/person/local-joao_paulo_ferreira_ielo");
-      await check("/bible/church/person/local-joao_paulo_ferreira_ielo");
+      await check("/holy/church/person/local-joao_paulo_ferreira_ielo");
       await p.waitForSelector(".path-target");
       await go("/#connections/gen/1/1/john");
-      await check("/bible/connections/gen");
+      await check("/holy/connections/gen");
       assert.equal(new URL(p.url()).searchParams.get("to"), "john");
       await go("/bible/church/history/pope#change-infallibility");
+      assert.equal(new URL(p.url()).pathname, "/holy/church/history/pope");
       assert.equal(new URL(p.url()).hash, "#change-infallibility");
       await p.waitForFunction(
         () =>
@@ -198,14 +223,18 @@ fs.mkdirSync("raw/review", { recursive: true });
       await p.fill("#find-page", "Joao Paulo Ferreira Ielo");
       await shot("directoryfound");
       await p.click(
-        '.page-list a[href="/bible/church/person/local-joao_paulo_ferreira_ielo"]',
+        '.page-list a[href="/holy/church/person/local-joao_paulo_ferreira_ielo"]',
       );
-      await check("/bible/church/person/local-joao_paulo_ferreira_ielo");
+      await check("/holy/church/person/local-joao_paulo_ferreira_ielo");
       await go("/");
       await p.evaluate(() =>
         Promise.all(Array.from(document.images, (img) => img.decode())),
       );
       await p.waitForSelector(".volume img");
+      assert.equal(
+        await p.locator('.volume[href="/holy"] span').textContent(),
+        lang === "en" ? "Holy" : "Sagrado",
+      );
       await shot("sitehome");
       await p.click('a[href="/constitution"]');
       await check("/constitution");
@@ -233,19 +262,21 @@ fs.mkdirSync("raw/review", { recursive: true });
       assert.equal(await p.locator("time").first().innerText(), "2026");
       await p.click(".brand");
       await check("/");
-      await p.click('a[href="/bible"]');
-      await check("/bible");
+      await p.click('a[href="/holy"]');
+      await check("/holy");
       await p.waitForFunction(
         (expected) =>
           document.documentElement.lang === expected &&
           typeof Site !== "undefined",
         lang === "pt" ? "pt-BR" : "en",
       );
-      await shot("bible");
-      await p.click('a[href="/bible/translations/god"]');
-      await check("/bible/translations/god");
-      await p.click('a[href="/bible/manuscripts/psalm-110"]');
-      await check("/bible/manuscripts/psalm-110");
+      await p.waitForSelector(".diagram .chart svg path", { state: "attached" });
+      await p.waitForSelector(".diagram .chart .node");
+      await shot("holy");
+      await p.click('a[href="/holy/translations/god"]');
+      await check("/holy/translations/god");
+      await p.click('a[href="/holy/manuscripts/psalm-110"]');
+      await check("/holy/manuscripts/psalm-110");
       await p.evaluate(() =>
         Promise.all(
           [...document.querySelectorAll(".fragment img")].map((x) =>

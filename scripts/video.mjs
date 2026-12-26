@@ -47,8 +47,8 @@ export default {
     if (
       env.CHURCH &&
       (path.startsWith("/api/church/") ||
-        path.startsWith("/bible/church/") ||
-        ["/bible/church", "/pages", "/sitemap.xml"].includes(path))
+        path.startsWith("/holy/church/") ||
+        ["/holy/church", "/pages", "/sitemap.xml"].includes(path))
     )
       return church(request, env);
     const asset = await env.ASSETS.fetch(request);
