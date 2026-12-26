@@ -4,17 +4,19 @@ Babel traces how the texts that shape society change over time. It’s an open r
 
 When did housing become a social right in Brazil? Why do some English Bibles use the same word for three different terms? Babel lets you compare versions, follow the evidence back to its source and see where interpretations differ.
 
-[**Open Babel**](https://babel.ac/) · [Constitution](https://babel.ac/constitution) · [Bible](https://babel.ac/bible) · [Research files and sources](manuscripts.md)
+[**Open Babel**](https://babel.ac) · [Constitution](https://babel.ac/constitution) · [Bible](https://babel.ac/bible) · [Research files and sources](manuscripts.md)
 
 ## Current research
 
 ### Constitution
 
+[![Greek handwriting on a surviving papyrus of the Constitution of the Athenians](public/assets/origins/athens.jpg)](https://babel.ac/constitution/origins)
+
+*Constitution of the Athenians*, copied around 100 AD. [British Library, Papyrus 131, 10v](https://commons.wikimedia.org/wiki/File:BL_Papyrus_131-10v_Constitution_of_Athens.jpg)
+
 [What was the first constitution?](https://babel.ac/constitution/origins) distinguishes rules of government from a written text and its entry into force. Browse the [country index](https://babel.ac/constitution) or follow [Brazil](https://babel.ac/constitution/brazil) from constitutional events to the wording of Article 6. Dates and coverage vary by series.
 
 [Correlation](https://babel.ac/constitution/correlation) plots two of seven constitutional dimensions for 2010, 2015, 2020 or 2023. Color the chart by HDI or taxes as a share of GDP. Select a country to inspect its provisions or download the scores as a CSV. [Compare two countries](https://babel.ac/constitution/compare), [test historical scenarios](https://babel.ac/constitution/scenarios) or [take the quiz](https://babel.ac/constitution/quiz). [Sources and limits](docs/CONSTITUTIONS.md)
-
-[![Brazil and the United States agree on 14 of 41 comparable constitutional provisions. Seven rows show how their scores differ.](public/assets/readme/constitution-compare.png)](https://babel.ac/constitution/compare?a=brazil&b=united-states)
 
 ### Bible
 
@@ -63,7 +65,7 @@ Anyone can [suggest a text, flag a missing amendment, question a translation or 
 
 ## Explore Babel online or offline
 
-**[Open Babel](https://babel.ac/)** or [download the repository](https://github.com/Tokens4Humanity/babel/archive/refs/heads/main.zip), unzip it and open **public/index.html** in a browser. Babel runs offline. The [online Church directory](docs/CHURCH.md#daily-records) also checks for new appointments daily. The [source register](docs/SOURCES.md) documents the editions and evidence behind it.
+**[Open Babel](https://babel.ac)** or [download the repository](https://github.com/Tokens4Humanity/babel/archive/refs/heads/main.zip), unzip it and open **public/index.html** in a browser. Babel runs offline. The [online Church directory](docs/CHURCH.md#daily-records) also checks for new appointments daily. The [source register](docs/SOURCES.md) documents the editions and evidence behind it.
 
 ### Explore a constitution
 
@@ -94,7 +96,7 @@ Open [Brazil’s timeline](https://babel.ac/constitution/brazil) and search for 
 
 ## Where the work lives
 
-Only [public/](public/) is served at [babel.ac](https://babel.ac/). The repository includes the [passages and annotations](data/), [research notes](docs/), [analysis scripts](scripts/) and [tests](tests/). Anyone can inspect the published evidence or reproduce the research. See [deployment notes](docs/DEPLOYMENT.md) for the release process.
+Only [public/](public/) is served at [babel.ac](https://babel.ac). The repository includes the [passages and annotations](data/), [research notes](docs/), [analysis scripts](scripts/) and [tests](tests/). Anyone can inspect the published evidence or reproduce the research. See [deployment notes](docs/DEPLOYMENT.md) for the release process.
 
 ## Reproduce the research
 
