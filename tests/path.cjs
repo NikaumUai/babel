@@ -1,7 +1,7 @@
 // The offline Bible uses one entry file. Test clean paths on any HTTP server.
 module.exports = (home, path, lang) => {
   const url = new URL(home);
-  const page = new URL(path, "https://babel.tokens4humanity.com/");
+  const page = new URL(path, "https://babel.ac/");
   if (url.protocol === "file:") url.searchParams.set("page", page.pathname);
   else url.pathname = page.pathname;
   if (lang) url.searchParams.set("lang", lang);

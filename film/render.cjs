@@ -670,7 +670,7 @@ function close(t) {
         txt(list[i], 106, 404 + 119 * i, 62, ink, sans, 1, "left"),
       );
     show(t, 3.4, () =>
-      txt("babel.tokens4humanity.com", 109, 862, 48, teal, sans, 1, "left"),
+      txt("babel.ac", 109, 862, 48, teal, sans, 1, "left"),
     );
   });
   layer(go(t, 7.41, 8.21), () => {

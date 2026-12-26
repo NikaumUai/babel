@@ -104,6 +104,14 @@ assert.equal(
 );
 assert.equal(await (await request("/bible/church")).text(), "bundled");
 const last = JSON.parse(store.get("current.json").bytes);
+assert.equal(last.origin, "https://example.test");
+const moved = (path) =>
+  church(new Request("https://new.example.test" + path), env);
+assert.equal(
+  await (await moved("/bible/church/person/bprevost")).text(),
+  "bundled",
+);
+assert.equal((await moved("/api/church/records")).status, 200);
 store.delete(last.key);
 assert.equal((await get()).status, 503);
 assert.equal(

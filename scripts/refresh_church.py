@@ -23,7 +23,7 @@ import roster
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "raw/church-refresh"
 BASE = "https://www.catholic-hierarchy.org/"
-HOST = "https://babel.tokens4humanity.com"
+HOST = "https://babel.ac"
 INITIAL = date(2026, 12, 25)
 
 

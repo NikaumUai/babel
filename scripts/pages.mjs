@@ -52,7 +52,8 @@ assert.equal(config.assets.not_found_handling, "none");
 assert.equal(config.build.command, "node scripts/pages.mjs");
 assert.match(read("public/llms.txt"), /sitemap\.xml/);
 assert.match(read("public/llms.txt"), /node scripts\/pages\.mjs --check/);
-const location = new URL("https://babel.tokens4humanity.com/");
+const domain = config.routes.find((route) => route.custom_domain).pattern;
+const location = new URL("https://" + domain + "/");
 const env = createContext({
   window: { addEventListener() {} },
   location,
@@ -97,6 +98,8 @@ const {
 } = run(
   "({db,Site,sections,Organization,Interpret,headerHTML,pageHTML,applyRoute,metadata})",
 );
+assert.equal(Site.origin, location.origin, "Canonical origin differs from the Worker domain");
+assert(read("public/llms.txt").includes(Site.origin + "/sitemap.xml"));
 const { Portal, Constitution, T } = run("({Portal,Constitution,T})");
 const refresh = process.argv[2] === "--refresh" && process.argv[3];
 if (refresh) {
@@ -465,7 +468,7 @@ assert(pages.size <= 50000 && Buffer.byteLength(sitemap) < 52428800);
 const sitemapPath = "public/sitemap.xml";
 if (!check && !refresh && existsSync(sitemapPath)) {
   for (const [, path] of read(sitemapPath).matchAll(
-    /<loc>https:\/\/babel\.tokens4humanity\.com(\/[\w/-]+)<\/loc>/g,
+    /<loc>https:\/\/[\w.-]+(\/[\w/-]+)<\/loc>/g,
   )) {
     if (
       !routes.has(path) &&

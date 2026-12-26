@@ -1,6 +1,6 @@
 # Babel · Introduction
 
-[Watch Babel](https://babel.tokens4humanity.com/Babel.mp4) · 2 min 8 s · [Legendas em português](Babel.pt-BR.srt)
+[Watch Babel](https://babel.ac/Babel.mp4) · 2 min 8 s · [Legendas em português](Babel.pt-BR.srt)
 
 The film is silent. The English captions are part of the picture. The optional subtitle file adapts them for Brazilian Portuguese. The film follows the visual format of [Project Giza](https://x.com/igmarinelli/status/2135366281561854232). The illustrations, camera moves, charts and page turn were made for Babel.
 
@@ -38,7 +38,7 @@ The two examples below supplement the film. They are outside the twenty passages
 
 - **1:39–1:46.** [1 Thessalonians 4:15](https://biblehub.com/1_thessalonians/4-15.htm). The older sense of “prevent” is “go before.” The American Standard Version uses “precede.” Compare [Webster, 1828](https://webstersdictionary1828.com/Dictionary/prevent), senses 1 and 6, with [Merriam-Webster](https://www.merriam-webster.com/dictionary/prevent).
 - **1:46–1:53.** [Philippians 1:27](https://biblehub.com/philippians/1-27.htm). [Webster, 1828](https://webstersdictionary1828.com/Dictionary/conversation) quotes this passage under conduct. [Merriam-Webster](https://www.merriam-webster.com/dictionary/conversation) marks that sense obsolete.
-- **1:53–2:08.** [Explore the pages](https://babel.tokens4humanity.com/manuscripts) or [contribute a reading](https://github.com/Tokens4Humanity/babel).
+- **1:53–2:08.** [Explore the pages](https://babel.ac/bible/manuscripts) or [contribute a reading](https://github.com/Tokens4Humanity/babel).
 
 Sources checked 25 December 2026. [Font credits and terms](../docs/SOURCES.md#model-and-visual-material) include Source Serif 4. The system fonts used for rendering were Helvetica Neue and Times New Roman.
 
@@ -59,7 +59,7 @@ The preview command writes a contact sheet to `raw/review/film.png`. Use up to f
 
 ## The Catholic Church
 
-[Watch the 27-second tour](https://babel.tokens4humanity.com/Church.mp4). A single silent camera move starts with the whole directory, crosses the Roman Curia and follows records in Atlanta and São João da Boa Vista, including Immaculate Heart of Mary and Paróquia Imaculada Conceição. The wide view shows scale. The close views make names readable.
+[Watch the 27-second tour](https://babel.ac/Church.mp4). A single silent camera move starts with the whole directory, crosses the Roman Curia and follows records in Atlanta and São João da Boa Vista, including Immaculate Heart of Mary and Paróquia Imaculada Conceição. The wide view shows scale. The close views make names readable.
 
 The [capture script](chart-data.cjs) reads the site's chart model and portrait images. The [renderer](chart.cjs) expands the groups and arranges them in columns for the camera. The December 2026 snapshot contains 6,173 distinct people, including emeriti. Multiple listings may describe one person. See [directory methodology](../docs/CHURCH.md), [photograph credits](../data/church-photos.json) and [cardinal portraits](../data/church-cardinals.json).
 

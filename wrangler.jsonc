@@ -25,14 +25,14 @@
   },
   "routes": [
     {
-      "pattern": "babel.tokens4humanity.com",
+      "pattern": "babel.ac",
       "custom_domain": true
     }
   ],
   "main": "scripts/video.mjs",
   "vars": {
-    "FILM_BYTES": "22854219",
-    "CHURCH_BYTES": "15007042"
+    "FILM_BYTES": "22840845",
+    "CHURCH_BYTES": "14986760"
   },
   "ratelimits": [
     {

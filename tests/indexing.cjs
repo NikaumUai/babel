@@ -2,7 +2,7 @@ const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const base = process.env.BABEL_URL || "http://localhost:8787/";
-const origin = "https://babel.tokens4humanity.com";
+const origin = "https://babel.ac";
 fs.mkdirSync("raw/review", { recursive: true });
 (async () => {
   const browser = await chromium.launch({ channel: "chrome" });
@@ -129,11 +129,10 @@ fs.mkdirSync("raw/review", { recursive: true });
         p.goto(new URL(path, base).href, { waitUntil: "domcontentloaded" });
       const check = async (path) => {
         await p.waitForFunction(
-          (path) =>
+          ({ path, origin }) =>
             location.pathname === path &&
-            document.querySelector("link[rel=canonical]").href ===
-              "https://babel.tokens4humanity.com" + path,
-          path,
+            document.querySelector("link[rel=canonical]").href === origin + path,
+          { path, origin },
         );
         assert.equal(new URL(p.url()).hash, "");
         assert.equal(

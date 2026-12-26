@@ -129,7 +129,13 @@ async function publish(request, env) {
   await env.CHURCH.put(key, bytes);
   const written = await env.CHURCH.put(
     pointer,
-    JSON.stringify({ key, info, routes, layout: "bible" }),
+    JSON.stringify({
+      key,
+      info,
+      routes,
+      layout: "bible",
+      origin: new URL(request.url).origin,
+    }),
     {
       onlyIf: old ? { etagMatches: old.etag } : { etagDoesNotMatch: "*" },
     },
@@ -178,11 +184,12 @@ export async function church(request, env) {
   try {
     const current = await env.CHURCH.get(pointer);
     if (!current) return api ? empty(204) : fallback();
-    const { info, key, routes, layout } = await current.json();
+    const { info, key, routes, layout, origin } = await current.json();
     if (path === status) return json(info);
-    // Older releases used unprefixed URLs. Never overlay their directory or
-    // sitemap on the new site. The records API remains backward compatible.
-    if (!api && layout !== "bible") return fallback();
+    // Only serve rendered pages made for this host and route layout.
+    // The records API can still use snapshots from earlier deployments.
+    if (!api && (layout !== "bible" || origin !== new URL(request.url).origin))
+      return fallback();
     const range = routes[path];
     if (!range) return api ? empty(503) : fallback();
     const headers = {

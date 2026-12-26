@@ -18,7 +18,7 @@ import parish_extract as extract
 import parish_model
 
 JOB = Path("raw/parish-job")
-CURRENT = "https://babel.tokens4humanity.com/api/church/parishes"
+CURRENT = "https://babel.ac/api/church/parishes"
 NOW = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
 
 

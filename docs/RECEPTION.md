@@ -2,11 +2,11 @@
 
 ## Authorship
 
-[Authors](https://babel.tokens4humanity.com/bible/authors) covers the 73 books in the current union of collections. Each [record](../data/authors.json) separates the received name from internal testimony and historical argument. A named narrator, an attributed title, an editor, the author of an embedded letter, a translator and the hand that copied a codex can all be different people. A date for a whole book need not date any individual contribution. Compare each claim with the sources linked at the end of that entry. A traditional attribution may preserve genuine information. Its age and independence also need to be established.
+[Authors](https://babel.ac/bible/authors) covers the 73 books in the current union of collections. Each [record](../data/authors.json) separates the received name from internal testimony and historical argument. A named narrator, an attributed title, an editor, the author of an embedded letter, a translator and the hand that copied a codex can all be different people. A date for a whole book need not date any individual contribution. Compare each claim with the sources linked at the end of that entry. A traditional attribution may preserve genuine information. Its age and independence also need to be established.
 
 ## Interpretation
 
-[Search](https://babel.tokens4humanity.com/bible/interpret) follows the 66 books of the [reference readers](CONNECTIONS.md#reading-editions). Use a verse address or a contiguous phrase from the displayed edition. Search ignores accents, case and punctuation. It works one verse at a time. Full results are available by narrowing the query when over twelve verses match.
+[Search](https://babel.ac/bible/interpret) follows the 66 books of the [reference readers](CONNECTIONS.md#reading-editions). Use a verse address or a contiguous phrase from the displayed edition. Search ignores accents, case and punctuation. It works one verse at a time. Full results are available by narrowing the query when over twelve verses match.
 
 The [five discussions](../data/interpretations.json) are a deliberately small convenience sample. They cover citations, grammar and divine titles. We selected individual arguments to illustrate differing approaches. One answer may discuss several readings and some answers were left out. A selection does not measure agreement among scholars or among religious communities.
 
@@ -16,7 +16,7 @@ Each credited summary and its translation adapt the linked answer under the lice
 
 ## Homily and Mass
 
-[Spoken Mass](https://babel.tokens4humanity.com/bible/homily) presents 88 speaking turns in 37 parts of an illustrative Roman Rite order. [Before and after](https://babel.tokens4humanity.com/bible/homily/history) compares dated pairs. [The homily](https://babel.tokens4humanity.com/bible/homily/preaching) retains the historical research on preaching.
+[Spoken Mass](https://babel.ac/bible/homily) presents 88 speaking turns in 37 parts of an illustrative Roman Rite order. [Before and after](https://babel.ac/bible/homily/history) compares dated pairs. [The homily](https://babel.ac/bible/homily/preaching) retains the historical research on preaching.
 
 The [script](../data/rites.json) uses Form B of the penitential act, a Gospel announcement for John and examples of optional responses. The sequence includes the Gloria, Apostles’ Creed and the full words over the bread and chalice. Where the prayer or reading varies by day, only its fixed invitation, conclusion or response may appear. This is a selection of recurring speech. A complete celebration also includes variable texts and a choice of Eucharistic Prayer. The older lines are readings of a printed manual, often its English translation of Latin. They do not establish that the congregation in 1844 spoke English together. Each pair in the [comparison file](../data/mass-comparisons.json) identifies the document, speaker and location. The 2011 label refers to use of the new English wording. A papal Mass in 2024 is evidence for that celebration.
 
@@ -39,6 +39,6 @@ A newline inside a turn marks an internal request boundary for longer prayers. O
 
 The public client sends only a POST to `/api/speech/<id>` with `X-Babel-Speech: 1`. The ID must be in the Worker’s allowlist, generated from the two JSON files. No user-supplied prompt, model or voice is accepted. Audio uses `no-store`. Keep OPENROUTER_API_KEY in a Worker secret. Never put it in static JavaScript, the repository or deployment configuration. Production generation uses the account balance. [Rate limits](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/) are approximate at each location, 35 requests per IP and 100 total per minute. Each part normally uses one model call. Each failed take can cost one further attempt. These controls do not set a global spending cap.
 
-Run `node tests/speech.mjs` to test request and transcript handling without billing. Run `node tests/player.cjs` with Playwright for offline playback, continuation and replay checks. The browser test `BABEL_URL=https://babel.tokens4humanity.com/ LIVE_SPEECH=1 node tests/player.cjs` makes real requests. Offline copies display the text and require a configured Worker for speech.
+Run `node tests/speech.mjs` to test request and transcript handling without billing. Run `node tests/player.cjs` with Playwright for offline playback, continuation and replay checks. The browser test `BABEL_URL=https://babel.ac/ LIVE_SPEECH=1 node tests/player.cjs` makes real requests. Offline copies display the text and require a configured Worker for speech.
 
 The first version’s [dry takes](../research/voices/), [recording register](../research/voices/takes.json) and [stereo examples](../research/voices/v1/) are retained solely for research reproducibility. The current website does not load them.

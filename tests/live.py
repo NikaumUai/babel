@@ -3,7 +3,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from subprocess import check_output
 
-host = "https://babel.tokens4humanity.com/"
+host = "https://babel.ac/"
 root = Path("public")
 # Verify shared assets and representative routes. The offline build checks every page.
 def check(name, path=None):

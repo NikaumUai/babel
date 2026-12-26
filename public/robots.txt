@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://babel.tokens4humanity.com/sitemap.xml
+Sitemap: https://babel.ac/sitemap.xml

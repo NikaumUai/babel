@@ -10,7 +10,7 @@ const env = {
   VOICE_LIMIT: { limit: async () => ({ success: true }) },
   VOICE_TOTAL: { limit: async () => ({ success: true }) },
 };
-const origin = "https://babel.tokens4humanity.com";
+const origin = "https://babel.ac";
 const request = (id, change = {}) =>
   new Request(origin + "/api/speech/" + id, {
     method: "POST",

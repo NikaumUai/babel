@@ -35,7 +35,7 @@ for (const media of ["Babel.mp4", "Church.mp4"])
     ["9-", 416, ""],
     ["-2", 206, "hi"],
   ]) {
-    const req = new Request("https://babel.tokens4humanity.com/" + media, {
+    const req = new Request("https://babel.ac/" + media, {
       headers: { range: "bytes=" + range },
     });
     const r = await worker.fetch(req, env);

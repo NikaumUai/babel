@@ -12,7 +12,7 @@ def complete(payload, token, timeout):
     endpoint = "https://openrouter.ai/api/v1/chat/completions"
     if not token:
         token = os.environ["BABEL_REFRESH_KEY"]
-        endpoint = "https://babel.tokens4humanity.com/api/church/read-directory"
+        endpoint = "https://babel.ac/api/church/read-directory"
         with lock:
             if calls >= 64:
                 raise RuntimeError("Reader allowance exhausted")
@@ -21,7 +21,7 @@ def complete(payload, token, timeout):
         endpoint,
         data=json.dumps(payload).encode(),
         headers={
-            "User-Agent": "Babel-Research/1.0 (+https://babel.tokens4humanity.com)",
+            "User-Agent": "Babel-Research/1.0 (+https://babel.ac)",
             "Content-Type": "application/json",
             "Authorization": "Bearer " + token,
         },

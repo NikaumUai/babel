@@ -39,6 +39,6 @@ jobs:
             -H "Authorization: Bearer $BABEL_REFRESH_KEY" \
             -H "Content-Type: application/octet-stream" \
             --data-binary @raw/church-refresh/release.bin \
-            https://babel.tokens4humanity.com/api/church/publish
-          curl -fsS --max-time 60 --retry 2 https://babel.tokens4humanity.com/api/church/records \
+            https://babel.ac/api/church/publish
+          curl -fsS --max-time 60 --retry 2 https://babel.ac/api/church/records \
             | cmp - raw/church-refresh/*/records.json

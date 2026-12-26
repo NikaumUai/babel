@@ -11,7 +11,7 @@ import threading
 import gzip
 
 root = Path(__file__).resolve().parents[1]
-api = "https://babel.tokens4humanity.com/api/church/"
+api = "https://babel.ac/api/church/"
 
 
 def notify(active):
@@ -20,7 +20,7 @@ def notify(active):
             api + "parish-queue",
             data=json.dumps(active).encode(),
             headers={
-                "User-Agent": "Babel-Research/1.0 (+https://babel.tokens4humanity.com)",
+                "User-Agent": "Babel-Research/1.0 (+https://babel.ac)",
                 "Content-Type": "application/json",
                 "Authorization": "Bearer " + os.environ["BABEL_REFRESH_KEY"],
             },
@@ -119,7 +119,7 @@ def work(script, clean, folder, stage):
         check=True,
     )
     headers = {
-        "User-Agent": "Babel-Research/1.0 (+https://babel.tokens4humanity.com)",
+        "User-Agent": "Babel-Research/1.0 (+https://babel.ac)",
         "Authorization": "Bearer " + key,
         "If-Match": (stage / "etag").read_text(),
         "Content-Type": "application/octet-stream",
@@ -134,7 +134,7 @@ def work(script, clean, folder, stage):
     check = Request(
         api + "parishes?checked=" + status["checkedAt"],
         headers={
-            "User-Agent": "Babel-Research/1.0 (+https://babel.tokens4humanity.com)",
+            "User-Agent": "Babel-Research/1.0 (+https://babel.ac)",
             "Accept-Encoding": "gzip",
         },
     )
