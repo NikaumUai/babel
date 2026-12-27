@@ -483,43 +483,192 @@
       ]
     }
   ],
-  "example": {
+  "doctrine": {
     "heading": {
-      "en": "Can a book establish doctrine?",
-      "pt": "Um livro pode fundamentar uma doutrina?"
+      "en": "What did Protestants object to?",
+      "pt": "O que os protestantes questionavam?"
     },
-    "en": "In 2 Maccabees 12, Judas sends an offering for soldiers who died in battle. The narrator connects prayer for them with hope in the resurrection.",
-    "pt": "Em 2 Macabeus 12, Judas envia uma oferta pelos soldados mortos em combate. O narrador liga a oração por eles à esperança na ressurreição.",
+    "en": "Many Protestants objected to using these books to decide what Christians must believe. Catholics accept Tobit and both books of Maccabees as Scripture. The Church of England’s Article VI allows reading them for moral guidance but rules out using them to establish doctrine. Augustine and Jerome had already disagreed about their authority centuries before the Reformation.",
+    "pt": "Muitos protestantes rejeitavam o uso desses livros para definir o que os cristãos deveriam crer. Para os católicos, Tobias e os dois livros dos Macabeus fazem parte das Escrituras. O artigo VI da Igreja da Inglaterra admite sua leitura para orientar a conduta, mas exclui seu uso para definir doutrinas. Séculos antes da Reforma, Agostinho e Jerônimo já discordavam sobre a autoridade desses livros.",
     "sources": [
       {
-        "title": "USCCB · 2 Maccabees 12:39–46",
-        "url": "https://bible.usccb.org/bible/2maccabees/12"
-      },
-      {
-        "title": "Catechism of the Catholic Church · §1032",
-        "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html"
+        "title": "Catechism of the Catholic Church · §120",
+        "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html"
       },
       {
         "title": "Church of England · Articles of Religion, VI",
         "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion"
-      }
-    ],
-    "views": [
-      {
-        "heading": {
-          "en": "Catholic Catechism",
-          "pt": "Catecismo católico"
-        },
-        "en": "Paragraph 1032 cites this passage in support of prayer for the dead in its teaching on purgatory.",
-        "pt": "Ao tratar do purgatório, o parágrafo 1032 cita essa passagem em apoio à oração pelos mortos."
       },
       {
+        "title": "Augustine · On Christian Doctrine II.8, §§12–13",
+        "url": "https://www.newadvent.org/fathers/12022.htm"
+      },
+      {
+        "title": "Jerome · Preface to the Books of Solomon",
+        "url": "https://www.fourthcentury.com/jeromes-preface-to-the-books-of-solomon-c-a-d-387/"
+      },
+      {
+        "title": "Gerald Bray · The Protestant Reformation on the Biblical Canon and the Apocrypha",
+        "url": "https://academic.oup.com/edited-volume/58970/chapter-abstract/494427922"
+      }
+    ],
+    "cases": [
+      {
+        "id": "prayer-for-the-dead",
+        "book": "2macc",
         "heading": {
-          "en": "Church of England",
-          "pt": "Igreja da Inglaterra"
+          "en": "Can we pray for the dead?",
+          "pt": "Podemos rezar pelos mortos?"
         },
-        "en": "Article VI names 2 Maccabees among the books that can guide conduct but cannot establish a doctrine.",
-        "pt": "O artigo VI inclui 2 Macabeus entre os livros que podem orientar a conduta, mas não fundamentar uma doutrina."
+        "passage": {
+          "en": "2 Maccabees 12:39–46",
+          "pt": "2 Macabeus 12,39–46",
+          "url": "https://bible.usccb.org/bible/2maccabees/12"
+        },
+        "en": "Judas Maccabeus sends money for a sacrifice on behalf of fallen soldiers. The narrator praises prayer for them because he expects the dead to rise.",
+        "pt": "Judas Macabeu envia dinheiro para oferecer um sacrifício pelos soldados mortos. O narrador elogia a oração por eles porque acredita na ressurreição.",
+        "views": [
+          {
+            "heading": {
+              "en": "Catholic",
+              "pt": "Católica"
+            },
+            "en": "The Catechism cites this passage in support of prayer for the dead. It calls the final purification after death purgatory, a word the passage itself never uses.",
+            "pt": "O Catecismo cita esse trecho em apoio à oração pelos mortos. Chama a purificação final após a morte de purgatório, palavra que não aparece na passagem."
+          },
+          {
+            "heading": {
+              "en": "Lutheran",
+              "pt": "Luterana"
+            },
+            "en": "The Apology of the Augsburg Confession does not forbid such prayers but rejects the idea that celebrating the Lord’s Supper automatically benefits the dead.",
+            "pt": "A Apologia da Confissão de Augsburgo não proíbe essas orações, mas rejeita a ideia de que celebrar a Ceia do Senhor beneficie automaticamente os mortos."
+          },
+          {
+            "heading": {
+              "en": "Reformed",
+              "pt": "Reformada"
+            },
+            "en": "The Westminster Confession explicitly rules out praying for the dead.",
+            "pt": "A Confissão de Westminster rejeita expressamente a oração pelos mortos."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Catechism of the Catholic Church · §§1030–1032",
+            "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html"
+          },
+          {
+            "title": "Lutheran · Apology of the Augsburg Confession, XXIV.94",
+            "url": "https://bookofconcord.org/defense/of-the-mass/"
+          },
+          {
+            "title": "Reformed · Westminster Confession of Faith, I.3 and XXI.4",
+            "url": "https://opc.org/wcf.html"
+          }
+        ]
+      },
+      {
+        "id": "saints",
+        "book": "2macc",
+        "heading": {
+          "en": "Can we ask saints to pray for us?",
+          "pt": "Podemos pedir aos santos que rezem por nós?"
+        },
+        "passage": {
+          "en": "2 Maccabees 15:12–16",
+          "pt": "2 Macabeus 15,12–16",
+          "url": "https://bible.usccb.org/bible/2maccabees/15"
+        },
+        "en": "In a dream, Judas sees two men who have died, Onias and Jeremiah, praying for their people. Nobody in the scene asks them to pray.",
+        "pt": "Em sonho, Judas vê Onias e Jeremias, ambos já falecidos, rezando pelo povo. Na cena, ninguém pede que eles rezem.",
+        "views": [
+          {
+            "heading": {
+              "en": "Catholic",
+              "pt": "Católica"
+            },
+            "en": "The Catechism encourages asking saints to pray for us. It says they do so through Christ, the one mediator.",
+            "pt": "O Catecismo recomenda pedir aos santos que rezem por nós. Ensina que eles intercedem por meio de Cristo, o único mediador."
+          },
+          {
+            "heading": {
+              "en": "Lutheran",
+              "pt": "Luterana"
+            },
+            "en": "The Augsburg Confession directs believers to Christ. Its defense accepts that saints pray for the Church but finds no biblical instruction to ask them for help.",
+            "pt": "A Confissão de Augsburgo orienta os fiéis a recorrer a Cristo. A Apologia admite que os santos rezam pela Igreja, mas não encontra na Bíblia uma orientação para pedir ajuda a eles."
+          }
+        ],
+        "sources": [
+          {
+            "title": "Catechism of the Catholic Church · §2683",
+            "url": "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_3/guides_for_prayer.index.html"
+          },
+          {
+            "title": "Catechism of the Catholic Church · §956",
+            "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.index.html"
+          },
+          {
+            "title": "Lutheran · Augsburg Confession, XXI.1–2",
+            "url": "https://bookofconcord.org/augsburg-confession/of-worship-of-saints/"
+          },
+          {
+            "title": "Lutheran · Apology of the Augsburg Confession, XXI.8–10",
+            "url": "https://bookofconcord.org/defense/of-the-invocation-of-saints/"
+          }
+        ]
+      },
+      {
+        "id": "angels",
+        "book": "tob",
+        "heading": {
+          "en": "Does Tobit teach people to worship angels?",
+          "pt": "O livro de Tobias ensina a adorar os anjos?"
+        },
+        "passage": {
+          "en": "Tobit 12:6, 12–15",
+          "pt": "Tobias 12,6.12–15",
+          "url": "https://bible.usccb.org/bible/tobit/12"
+        },
+        "en": "No. Raphael says he presented the prayers of Tobit and Sarah to God. He tells his listeners to praise God. Angels also appear in books both traditions accept.",
+        "pt": "Não. Rafael diz que apresentou a Deus as orações de Tobit e Sara. Ele pede que louvem a Deus. Os anjos também aparecem em livros que as duas tradições aceitam.",
+        "views": [
+          {
+            "heading": {
+              "en": "Catholic",
+              "pt": "Católica"
+            },
+            "en": "Catholics ask angels for help and reserve worship for God alone.",
+            "pt": "Os católicos pedem ajuda aos anjos e reservam a adoração somente a Deus."
+          },
+          {
+            "heading": {
+              "en": "Lutheran",
+              "pt": "Luterana"
+            },
+            "en": "The Lutheran defense of the Augsburg Confession agrees that angels pray for people. It cites Zechariah 1:12, where an angel asks God to show mercy to Jerusalem.",
+            "pt": "A Apologia da Confissão de Augsburgo admite que os anjos rezam pelas pessoas. Cita Zacarias 1,12, em que um anjo pede a Deus que tenha misericórdia de Jerusalém."
+          }
+        ],
+        "sources": [
+          {
+            "title": "USCCB · Zechariah 1:12",
+            "url": "https://bible.usccb.org/bible/zechariah/1"
+          },
+          {
+            "title": "Catechism of the Catholic Church · §335",
+            "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_5_heaven_and_earth.index.html"
+          },
+          {
+            "title": "Catechism of the Catholic Church · §2096",
+            "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_1/ii_him_only_shall_you_serve.index.html"
+          },
+          {
+            "title": "Lutheran · Apology of the Augsburg Confession, XXI.8–10",
+            "url": "https://bookofconcord.org/defense/of-the-invocation-of-saints/"
+          }
+        ]
       }
     ]
   }

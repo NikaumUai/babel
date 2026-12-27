@@ -44,7 +44,7 @@ const sections = {
   ],
   "/holy/books/dispute": [
     "Why do Catholic Bibles have 73 books and most Protestant Bibles 66?",
-    "Compare the seven deuterocanonical books and the longer forms of Esther and Daniel. Trace how councils, reformers and publishers treated the Apocrypha.",
+    "Compare the seven disputed books and the longer versions of Esther and Daniel. See how Catholics and Protestants read passages on prayer for the dead, saints and angels.",
   ],
   "/holy/authors": [
     "Who wrote the books of the Bible?",

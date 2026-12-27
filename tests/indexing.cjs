@@ -103,6 +103,15 @@ fs.mkdirSync("raw/review", { recursive: true });
       if (["/constitution/compare", "/constitution/correlation"].includes(path)) {
         assert.equal(await page.inputValue("#scope"), "Include verified texts");
       }
+      if (path === "/holy/books/dispute") {
+        assert.equal(await page.locator(".canon-case").count(), 3);
+        assert.match(
+          await page.locator("#prayer-for-the-dead").innerText(),
+          /Westminster/,
+        );
+        assert.match(await page.locator("#saints").innerText(), /Jeremiah/);
+        assert.match(await page.locator("#angels").innerText(), /Raphael/);
+      }
       if (path === "/holy/church/chart/central") {
         const note = page.locator("#organization .branch-record");
         assert.equal(await note.isVisible(), false);
@@ -233,6 +242,33 @@ fs.mkdirSync("raw/review", { recursive: true });
         lang === "en" ? "Dispute" : "Disputa",
       );
       await shot("dispute");
+      await p.click('.canon-intro a[href="#doctrine"]');
+      assert.equal(new URL(p.url()).hash, "#doctrine");
+      await p.waitForFunction(
+        () =>
+          Math.abs(
+            document.getElementById("doctrine").getBoundingClientRect().top,
+          ) < 40,
+      );
+      await shot("doctrine");
+      assert.deepEqual(
+        await p
+          .locator(".canon-case p a")
+          .evaluateAll((links) => links.map((a) => a.pathname)),
+        ["/bible/2maccabees/12", "/bible/2maccabees/15", "/bible/tobit/12"],
+      );
+      assert.match(
+        await p.locator("#angels h4").innerText(),
+        lang === "en" ? /worship angels/ : /adorar os anjos/,
+      );
+      await p.click("#prayer-for-the-dead .citations summary");
+      assert(
+        await p
+          .locator('#prayer-for-the-dead a[href$="/wcf.html"]')
+          .isVisible(),
+      );
+      await p.goBack();
+      await check(dispute);
       await p.click("#canon-2macc > summary");
       await p.click("#canon-2macc .citations summary");
       assert(

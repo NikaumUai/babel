@@ -148,7 +148,14 @@ def build():
     for event in dispute['events']:
         assert previous < event['year'] <= event.get('end', event['year'])
         previous = event.get('end', event['year'])
-    for item in [dispute['overview'], dispute['example'], *dispute['books'].values(), *dispute['passages'].values(), *dispute['events']]:
+    doctrine = dispute['doctrine']
+    cases = doctrine['cases']
+    assert cases and len({case['id'] for case in cases}) == len(cases)
+    for case in cases:
+        assert re.fullmatch(r'[a-z]+(?:-[a-z]+)*', case['id']) and case['book'] in dispute['books']
+        assert all(case['passage'][lang].strip() for lang in ('en', 'pt'))
+        assert case['passage']['url'].startswith('https://') and len(case['views']) >= 2
+    for item in [dispute['overview'], doctrine, *cases, *dispute['books'].values(), *dispute['passages'].values(), *dispute['events']]:
         for entry in [item, *item.get('views', [])]:
             assert all(field[lang].strip() for field in (entry, entry['heading']) for lang in ('en', 'pt'))
         assert item['sources'] and all(s['url'].startswith('https://') and s['title'] for s in item['sources'])

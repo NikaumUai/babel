@@ -519,9 +519,35 @@ The tiny Rylands fragment P52 preserves parts of John 18. Handwriting gives a br
 
 [USCCB · Daniel 3:24–90](https://bible.usccb.org/bible/daniel/3) · [USCCB · Daniel 13](https://bible.usccb.org/bible/daniel/13) · [USCCB · Daniel 14](https://bible.usccb.org/bible/daniel/14) · [Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon](https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2) · [The Bible and Interpretation · Daniel in Greek](https://bibleinterp.arizona.edu/articles/redating-dead-sea-scrolls-and-book-daniel)
 
-**Can a book establish doctrine?** · In 2 Maccabees 12, Judas sends an offering for soldiers who died in battle. The narrator connects prayer for them with hope in the resurrection. Catholic Catechism · Paragraph 1032 cites this passage in support of prayer for the dead in its teaching on purgatory. Church of England · Article VI names 2 Maccabees among the books that can guide conduct but cannot establish a doctrine.
+**[What did Protestants object to?](https://babel.ac/holy/books/dispute#doctrine)** · Many Protestants objected to using these books to decide what Christians must believe. Catholics accept Tobit and both books of Maccabees as Scripture. The Church of England’s Article VI allows reading them for moral guidance but rules out using them to establish doctrine. Augustine and Jerome had already disagreed about their authority centuries before the Reformation.
 
-[USCCB · 2 Maccabees 12:39–46](https://bible.usccb.org/bible/2maccabees/12) · [Catechism of the Catholic Church · §1032](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html) · [Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion)
+[Catechism of the Catholic Church · §120](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html) · [Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion) · [Augustine · On Christian Doctrine II.8, §§12–13](https://www.newadvent.org/fathers/12022.htm) · [Jerome · Preface to the Books of Solomon](https://www.fourthcentury.com/jeromes-preface-to-the-books-of-solomon-c-a-d-387/) · [Gerald Bray · The Protestant Reformation on the Biblical Canon and the Apocrypha](https://academic.oup.com/edited-volume/58970/chapter-abstract/494427922)
+
+**Can we pray for the dead? · [2 Maccabees 12:39–46](https://bible.usccb.org/bible/2maccabees/12)** · Judas Maccabeus sends money for a sacrifice on behalf of fallen soldiers. The narrator praises prayer for them because he expects the dead to rise.
+
+- **Catholic** · The Catechism cites this passage in support of prayer for the dead. It calls the final purification after death purgatory, a word the passage itself never uses.
+
+- **Lutheran** · The Apology of the Augsburg Confession does not forbid such prayers but rejects the idea that celebrating the Lord’s Supper automatically benefits the dead.
+
+- **Reformed** · The Westminster Confession explicitly rules out praying for the dead.
+
+[Catechism of the Catholic Church · §§1030–1032](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html) · [Lutheran · Apology of the Augsburg Confession, XXIV.94](https://bookofconcord.org/defense/of-the-mass/) · [Reformed · Westminster Confession of Faith, I.3 and XXI.4](https://opc.org/wcf.html)
+
+**Can we ask saints to pray for us? · [2 Maccabees 15:12–16](https://bible.usccb.org/bible/2maccabees/15)** · In a dream, Judas sees two men who have died, Onias and Jeremiah, praying for their people. Nobody in the scene asks them to pray.
+
+- **Catholic** · The Catechism encourages asking saints to pray for us. It says they do so through Christ, the one mediator.
+
+- **Lutheran** · The Augsburg Confession directs believers to Christ. Its defense accepts that saints pray for the Church but finds no biblical instruction to ask them for help.
+
+[Catechism of the Catholic Church · §2683](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_3/guides_for_prayer.index.html) · [Catechism of the Catholic Church · §956](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_9/paragraph_5_the_communion_of_saints.index.html) · [Lutheran · Augsburg Confession, XXI.1–2](https://bookofconcord.org/augsburg-confession/of-worship-of-saints/) · [Lutheran · Apology of the Augsburg Confession, XXI.8–10](https://bookofconcord.org/defense/of-the-invocation-of-saints/)
+
+**Does Tobit teach people to worship angels? · [Tobit 12:6, 12–15](https://bible.usccb.org/bible/tobit/12)** · No. Raphael says he presented the prayers of Tobit and Sarah to God. He tells his listeners to praise God. Angels also appear in books both traditions accept.
+
+- **Catholic** · Catholics ask angels for help and reserve worship for God alone.
+
+- **Lutheran** · The Lutheran defense of the Augsburg Confession agrees that angels pray for people. It cites Zechariah 1:12, where an angel asks God to show mercy to Jerusalem.
+
+[USCCB · Zechariah 1:12](https://bible.usccb.org/bible/zechariah/1) · [Catechism of the Catholic Church · §335](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_5_heaven_and_earth.index.html) · [Catechism of the Catholic Church · §2096](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_1/ii_him_only_shall_you_serve.index.html) · [Lutheran · Apology of the Augsburg Confession, XXI.8–10](https://bookofconcord.org/defense/of-the-invocation-of-saints/)
 
 The dates below identify copies, opinions, decisions and publishing practices. A manuscript’s surviving contents alone cannot establish what a community accepted as Scripture. The comparison uses the two Christian lists in [the collection map](data/collections.json).
 

@@ -73,6 +73,10 @@ const CanonDispute = (() => {
         <p>${tr(item)}</p>
         ${copy ? `<p>${tr(copy)}</p>` : ""}
         <div class="canon-links">
+          ${research()
+            .doctrine.cases.filter((item) => item.book === key)
+            .map((item) => `<a href="#${item.id}">${tr(item.heading)} ↓</a>`)
+            .join("")}
           <a href="/holy/books/catholic/${key}">${T("Book timeline", "Cronologia")} →</a>
           <a href="/holy/authors/${key}">${T("Authorship", "Autoria")} →</a>
         </div>
@@ -88,8 +92,19 @@ const CanonDispute = (() => {
       <div><h4>${tr(event.heading)}</h4><p>${tr(event)}</p>${citations(event)}</div></li>`;
   }
 
+  function teaching(item) {
+    return `<section class="canon-case" id="${item.id}">
+      <h4>${tr(item.heading)}</h4>
+      <p>${out(item.passage.url, tr(item.passage))} ${tr(item)}</p>
+      <dl>
+        ${item.views.map((view) => `<div><dt>${tr(view.heading)}</dt><dd>${tr(view)}</dd></div>`).join("")}
+      </dl>
+      ${citations(item)}
+    </section>`;
+  }
+
   function html() {
-    const { overview, books, passages, example, events } = research();
+    const { overview, books, passages, doctrine, events } = research();
     const requested = Site.params().get("book");
     const key = includes(requested) ? requested : null;
     return `<section class="block canon">
@@ -97,7 +112,10 @@ const CanonDispute = (() => {
       ${subviews(true, key)}
       <div class="canon-grid canon-intro">
         <div><h2>${tr(overview.heading)}</h2><p>${tr(overview)}</p>${citations(overview)}</div>
-        ${comparison()}
+        <div>
+          ${comparison()}
+          <a class="canon-doctrine-link" href="#doctrine">${tr(doctrine.heading)} ↓</a>
+        </div>
         <a class="canon-skip" href="#canon-history">${T("Jump to the history", "Ir para a história")} ↓</a>
       </div>
       <div class="canon-grid canon-body">
@@ -109,12 +127,10 @@ const CanonDispute = (() => {
           <h3>${T("Two longer versions", "Duas versões mais longas")}</h3>
           <p>${T("Both lists include these books. The Catholic versions contain additional passages preserved in Greek.", "As duas listas incluem estes livros. As versões católicas trazem trechos adicionais preservados em grego.")}</p>
           ${group(passages, key)}
-          <h3>${tr(example.heading)}</h3>
-          <p>${tr(example)}</p>
-          <dl class="canon-example">
-            ${example.views.map((view) => `<dt>${tr(view.heading)}</dt><dd>${tr(view)}</dd>`).join("")}
-          </dl>
-          ${citations(example)}
+          <h3 id="doctrine">${tr(doctrine.heading)}</h3>
+          <p>${tr(doctrine)}</p>
+          ${citations(doctrine)}
+          ${doctrine.cases.map(teaching).join("")}
         </div>
         <div>
           <h3 id="canon-history">${T("How the lists diverged", "Como as listas se diferenciaram")}</h3>

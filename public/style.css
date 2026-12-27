@@ -3052,20 +3052,51 @@ dialog.image-viewer {
   font-size: 14px;
   margin-top: 10px;
 }
-.canon-example {
-  margin: 0 0 14px;
+.canon-doctrine-link {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 15px;
 }
-.canon-example dt {
+.canon-case {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--hair);
+}
+.canon-case h4 {
+  font-size: 18px;
+  line-height: 1.35;
   font-weight: 580;
-  margin-top: 14px;
+  margin: 0 0 8px;
+  text-wrap: pretty;
 }
-.canon-example dd {
-  margin: 3px 0 0;
+.canon-case dl {
+  margin: 14px 0 10px;
+  display: grid;
+  gap: 12px;
+}
+.canon-case dl > div {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 0 8px;
+}
+.canon-case dt {
+  font-weight: 580;
+}
+.canon-case dd {
+  margin: 0;
   color: var(--secondary);
+  text-wrap: pretty;
+}
+@media (max-width: 430px), (min-width: 801px) and (max-width: 980px) {
+  .canon-case dl > div {
+    grid-template-columns: 1fr;
+  }
 }
 .canon-skip {
   display: none;
 }
+#doctrine,
+.canon-case,
 #canon-history {
   scroll-margin-top: 24px;
 }

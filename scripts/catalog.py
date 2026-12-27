@@ -207,9 +207,12 @@ def catalog():
     for group in ("books", "passages"):
         for key,row in dispute[group].items():
             dispute_entry(books[key]["en"]+" · "+row["heading"]["en"],row)
-    example = dispute["example"]
-    positions = " ".join(v["heading"]["en"]+" · "+v["en"] for v in example["views"])
-    dispute_entry(example["heading"]["en"], {**example, "en":example["en"]+" "+positions})
+    doctrine = dispute["doctrine"]
+    dispute_entry(link(doctrine["heading"]["en"],"https://babel.ac/holy/books/dispute#doctrine"),doctrine)
+    for case in doctrine["cases"]:
+        positions = "\n\n".join("- **"+v["heading"]["en"]+"** · "+v["en"] for v in case["views"])
+        label = case["heading"]["en"]+" · "+link(case["passage"]["en"],case["passage"]["url"])
+        dispute_entry(label, {**case, "en":case["en"]+"\n\n"+positions})
     add("The dates below identify copies, opinions, decisions and publishing practices. A manuscript’s surviving contents alone cannot establish what a community accepted as Scripture. The comparison uses the two Christian lists in [the collection map](data/collections.json).")
     for row in dispute["events"]:
         date = ("c. " if row.get("approx") else "")+str(row["year"])+("–"+str(row["end"]) if "end" in row else "")+" AD"
