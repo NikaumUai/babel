@@ -1,0 +1,913 @@
+{
+  "homosexuality": {
+    "group": "family",
+    "finding": "different",
+    "topic": {
+      "en": "Homosexuality",
+      "pt": "Homossexualidade"
+    },
+    "question": {
+      "en": "Does “do not judge” overturn the rule in Leviticus?",
+      "pt": "A ordem de não julgar revoga a regra de Levítico?"
+    },
+    "old": {
+      "verses": [
+        "lev.18.22"
+      ],
+      "en": "Leviticus prohibits a man from having sex with another man. It describes an act in a law addressed to Israel.",
+      "pt": "Levítico proíbe que um homem tenha relações sexuais com outro homem. A norma dirigida a Israel descreve um ato."
+    },
+    "new": {
+      "verses": [
+        "rom.1.26–27",
+        "rom.2.1–3",
+        "matt.7.1–5"
+      ],
+      "en": "Paul criticizes sexual conduct between people of the same sex. He then confronts the reader who judges others while doing the same things. In Matthew, Jesus tells critics to examine their own faults first.",
+      "pt": "Paulo critica práticas sexuais entre pessoas do mesmo sexo. Em seguida, confronta quem julga os outros enquanto pratica as mesmas coisas. Em Mateus, Jesus manda examinar primeiro as próprias faltas."
+    },
+    "reading": {
+      "en": "The warning challenges the person passing judgment. It never says the earlier prohibition has ended. Interpreters disagree over how far Paul’s argument extends to committed partnerships today. These passages do not define a modern sexual orientation.",
+      "pt": "A advertência se dirige a quem julga e não anuncia o fim da proibição. Há debate sobre a aplicação do argumento de Paulo às relações estáveis de hoje. Essas passagens não definem uma orientação sexual no sentido moderno."
+    },
+    "church": {
+      "paragraphs": "2357–2359",
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/ii_the_vocation_to_chastity.index.html",
+      "en": "The Catechism rejects same-sex sexual acts and calls for respect, compassion and protection against unjust discrimination.",
+      "pt": "O Catecismo reprova atos sexuais entre pessoas do mesmo sexo e pede respeito, compaixão e proteção contra a discriminação injusta."
+    },
+    "sources": [
+      {
+        "title": "HTS · Same-sex relationships, a first-century perspective",
+        "url": "https://hts.org.za/index.php/hts/article/view/2114/4567"
+      },
+      {
+        "title": "Andrews University · Homosexual Practice and the Pauline Epistles",
+        "url": "https://www.andrews.edu/sem/about/statements/seminary-statement-on-homosexuality-edited-10-8-15-jm-final.pdf#page=11"
+      }
+    ]
+  },
+  "abortion": {
+    "group": "life",
+    "finding": "indirect",
+    "topic": {
+      "en": "Abortion",
+      "pt": "Aborto"
+    },
+    "question": {
+      "en": "Do the two Testaments give opposing rulings on abortion?",
+      "pt": "Os dois Testamentos dão respostas opostas sobre o aborto?"
+    },
+    "old": {
+      "verses": [
+        "exod.21.22–25",
+        "ps.139.13–16"
+      ],
+      "en": "In this Catholic translation, Exodus sets penalties when a fight causes a miscarriage, distinguishing further injury. A psalm describes God forming the writer in the womb.",
+      "pt": "Nesta tradução católica, Êxodo prevê penas quando uma briga provoca um aborto espontâneo e distingue a ocorrência de dano adicional. Um salmo descreve Deus formando o autor no ventre."
+    },
+    "new": {
+      "verses": [
+        "luke.1.39–45"
+      ],
+      "en": "In Luke’s account of Mary’s visit, Elizabeth feels the child move in her womb and interprets the movement as joy.",
+      "pt": "No relato da visita de Maria, Isabel sente a criança se mexer no ventre e interpreta o movimento como alegria."
+    },
+    "reading": {
+      "en": "An injury case, a prayer and a birth narrative answer different questions. None gives a direct ruling on an intentional abortion.",
+      "pt": "O caso de lesão, a oração e o relato da gravidez tratam de questões distintas. Nenhum dá uma regra direta sobre o aborto provocado."
+    },
+    "church": {
+      "paragraphs": "2270–2272",
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html",
+      "en": "Catholic teaching explicitly rejects direct abortion and calls for protection of human life from conception.",
+      "pt": "O ensino católico rejeita expressamente o aborto direto e pede proteção à vida humana desde a concepção."
+    }
+  },
+  "contraception": {
+    "group": "family",
+    "finding": "indirect",
+    "topic": {
+      "en": "Contraception",
+      "pt": "Contracepção"
+    },
+    "question": {
+      "en": "Does the story of Onan settle the question of birth control?",
+      "pt": "O relato de Onã resolve a questão da contracepção?"
+    },
+    "old": {
+      "verses": [
+        "gen.38.8–10"
+      ],
+      "en": "Onan avoids fathering a child for his dead brother with Tamar. The narrator connects his action with his refusal to provide an heir.",
+      "pt": "Onã evita gerar com Tamar um filho para seu irmão falecido. O narrador liga seu ato à recusa de dar um herdeiro ao irmão."
+    },
+    "new": {
+      "verses": [
+        "1cor.7.3–5"
+      ],
+      "en": "Paul allows a couple to abstain temporarily by mutual agreement for prayer and urges them to come together again.",
+      "pt": "Paulo admite que o casal se abstenha por algum tempo, de comum acordo, para orar, e recomenda que depois retome a vida sexual."
+    },
+    "reading": {
+      "en": "Paul discusses the couple’s consent and the purpose of abstinence. Neither passage directly evaluates modern contraceptive methods. Applying Onan’s case to every couple requires an additional argument.",
+      "pt": "Paulo trata do acordo entre os cônjuges e da finalidade da abstinência. Nenhuma das passagens avalia diretamente os contraceptivos modernos. Estender o caso de Onã a todos os casais exige outro argumento."
+    },
+    "church": {
+      "paragraphs": "2368–2370",
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/iii_the_love_of_husband_and_wife.index.html",
+      "en": "The Catechism permits periodic abstinence and rejects deliberate attempts to prevent conception before, during or after a sexual act.",
+      "pt": "O Catecismo admite a continência periódica e rejeita ações deliberadas para impedir a concepção antes, durante ou depois de uma relação sexual."
+    }
+  },
+  "premarital-sex": {
+    "group": "family",
+    "finding": "scope",
+    "topic": {
+      "en": "Sex before marriage",
+      "pt": "Sexo antes do casamento"
+    },
+    "question": {
+      "en": "Does Paul relax the earlier expectations about sex and marriage?",
+      "pt": "Paulo flexibiliza as normas sobre sexo e casamento?"
+    },
+    "old": {
+      "verses": [
+        "exod.22.15–16"
+      ],
+      "en": "Exodus addresses a man who seduces an unbetrothed virgin. He owes a marriage payment even if her father refuses the marriage.",
+      "pt": "Êxodo trata do homem que seduz uma virgem não prometida em casamento. Ele deve pagar o valor previsto mesmo que o pai dela recuse o casamento."
+    },
+    "new": {
+      "verses": [
+        "1cor.7.8–9",
+        "1thess.4.3–5",
+        "heb.13.4"
+      ],
+      "en": "Paul advises unmarried people and widows to marry if they cannot exercise self-control. Other passages urge sexual restraint and fidelity in marriage.",
+      "pt": "Paulo aconselha os solteiros e as viúvas a se casarem se não conseguirem se conter. Outros trechos recomendam domínio próprio e fidelidade no casamento."
+    },
+    "reading": {
+      "en": "The earlier law regulates the consequences of one case. The letters give moral counsel without prescribing that payment. They give no explicit permission for premarital sex.",
+      "pt": "A lei antiga regula as consequências de um caso específico. As cartas dão orientação moral sem exigir esse pagamento. Não há permissão explícita para o sexo antes do casamento."
+    },
+    "church": {
+      "paragraphs": "2353",
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/ii_the_vocation_to_chastity.index.html",
+      "en": "The Catechism explicitly places sexual intercourse outside marriage among offenses against chastity.",
+      "pt": "O Catecismo inclui expressamente as relações sexuais fora do casamento entre as faltas contra a castidade."
+    }
+  },
+  "divorce": {
+    "group": "family",
+    "finding": "change",
+    "topic": {
+      "en": "Divorce and remarriage",
+      "pt": "Divórcio e novo casamento"
+    },
+    "question": {
+      "en": "Does Jesus narrow the divorce rule attributed to Moses?",
+      "pt": "Jesus restringe o divórcio previsto na lei de Moisés?"
+    },
+    "old": {
+      "verses": [
+        "deut.24.1–4"
+      ],
+      "en": "The law assumes a husband can issue a certificate of divorce. It limits his ability to take the woman back after another marriage.",
+      "pt": "A lei pressupõe que o marido possa dar uma carta de divórcio. Limita a possibilidade de voltar a se casar com a mulher após outro casamento."
+    },
+    "new": {
+      "verses": [
+        "mark.10.2–12",
+        "matt.19.3–9"
+      ],
+      "en": "Jesus identifies divorce as a concession to human stubbornness. Mark calls remarriage after divorce adultery. Matthew includes an exception whose meaning is debated.",
+      "pt": "Jesus apresenta o divórcio como uma concessão à dureza do coração. Marcos chama de adultério um novo casamento após o divórcio. Mateus inclui uma exceção de sentido debatido."
+    },
+    "reading": {
+      "en": "Jesus explicitly challenges the earlier permission. Mark and Matthew also differ in how they state the new limit, which matters when applying it to a particular marriage.",
+      "pt": "Jesus questiona expressamente a permissão anterior. Marcos e Mateus também diferem na formulação do novo limite, o que afeta a aplicação a cada casamento."
+    }
+  },
+  "adultery": {
+    "group": "family",
+    "finding": "tension",
+    "topic": {
+      "en": "Adultery and punishment",
+      "pt": "Adultério e punição"
+    },
+    "question": {
+      "en": "Does Jesus set aside the death penalty for adultery?",
+      "pt": "Jesus afasta a pena de morte por adultério?"
+    },
+    "old": {
+      "verses": [
+        "lev.20.10"
+      ],
+      "en": "Leviticus prescribes death for both parties to adultery.",
+      "pt": "Levítico prevê a morte das duas pessoas envolvidas no adultério."
+    },
+    "new": {
+      "verses": [
+        "john.8.1–11"
+      ],
+      "en": "The accusers bring only the woman. Jesus challenges the sinless to cast the first stone. Once they leave, he declines to condemn her and tells her to leave sin behind.",
+      "pt": "Os acusadores trazem apenas a mulher. Jesus desafia quem não tiver pecado a lançar a primeira pedra. Quando saem, ele recusa condená-la e pede que deixe o pecado."
+    },
+    "reading": {
+      "en": "The outcome differs sharply from the penalty. The story gives no general repeal of the law. The NABRE note also identifies this episode as absent from the earliest Greek manuscripts of John.",
+      "pt": "O desfecho contrasta com a pena prevista. O relato não revoga a lei de forma geral. A nota da NABRE também aponta a ausência desse episódio nos primeiros manuscritos gregos de João."
+    }
+  },
+  "interfaith-marriage": {
+    "group": "family",
+    "finding": "tension",
+    "topic": {
+      "en": "Interfaith marriage",
+      "pt": "Casamento entre religiões"
+    },
+    "question": {
+      "en": "Should a believer leave a spouse from outside the community?",
+      "pt": "É preciso deixar um cônjuge de fora da comunidade?"
+    },
+    "old": {
+      "verses": [
+        "ezra.10.2–5",
+        "ezra.10.10–12"
+      ],
+      "en": "After the exile, Ezra’s community proposes sending away foreign wives and their children as part of renewing the covenant.",
+      "pt": "Após o exílio, a comunidade de Esdras propõe dispensar as esposas estrangeiras e os filhos como parte da renovação da aliança."
+    },
+    "new": {
+      "verses": [
+        "1cor.7.12–16"
+      ],
+      "en": "Paul tells a Christian to stay with an unbelieving spouse who is willing to live together.",
+      "pt": "Paulo orienta o cristão a permanecer com o cônjuge que não compartilha sua fé se ele aceita a convivência."
+    },
+    "reading": {
+      "en": "One community calls for separation and the other counsels staying. Foreign origin in Ezra and religious belief in Corinth are different criteria, so the two cases overlap only partly.",
+      "pt": "Uma comunidade pede separação e a outra recomenda manter a união. A origem estrangeira em Esdras e a crença em Corinto são critérios distintos. Os casos coincidem apenas em parte."
+    }
+  },
+  "polygamy": {
+    "group": "family",
+    "finding": "scope",
+    "topic": {
+      "en": "Polygamy",
+      "pt": "Poligamia"
+    },
+    "question": {
+      "en": "Does a law about two wives conflict with a two-person marriage ideal?",
+      "pt": "Uma lei sobre duas esposas entra em conflito com o ideal de união a dois?"
+    },
+    "old": {
+      "verses": [
+        "deut.21.15–17"
+      ],
+      "en": "If a man has two wives, the law protects the firstborn’s inheritance even when his mother is the less favored wife.",
+      "pt": "Se um homem tem duas esposas, a lei protege a herança do primogênito mesmo quando a mãe dele é a esposa menos amada."
+    },
+    "new": {
+      "verses": [
+        "mark.10.6–9",
+        "1tim.3.2"
+      ],
+      "en": "Jesus speaks of two becoming one when debating divorce. First Timothy gives marriage requirements for a church overseer.",
+      "pt": "Ao discutir o divórcio, Jesus fala de duas pessoas que se tornam uma. A primeira carta a Timóteo define critérios matrimoniais para quem dirige a comunidade."
+    },
+    "reading": {
+      "en": "The inheritance rule assumes a household already exists. The later texts describe an ideal and eligibility for office. Neither directly revises the firstborn’s rights.",
+      "pt": "A regra de herança parte de uma família já existente. Os textos posteriores descrevem um ideal e requisitos para um cargo. Nenhum revê diretamente os direitos do primogênito."
+    }
+  },
+  "gender-identity": {
+    "group": "community",
+    "finding": "indirect",
+    "topic": {
+      "en": "Gender identity",
+      "pt": "Identidade de gênero"
+    },
+    "question": {
+      "en": "Do clothing rules and equality in baptism address the same issue?",
+      "pt": "As regras de vestuário e a igualdade no batismo tratam da mesma questão?"
+    },
+    "old": {
+      "verses": [
+        "gen.1.27",
+        "deut.22.5"
+      ],
+      "en": "Genesis uses male and female language for creation. Deuteronomy forbids wearing clothing associated with the other sex.",
+      "pt": "Gênesis usa as categorias homem e mulher na criação. Deuteronômio proíbe o uso de roupas associadas ao outro sexo."
+    },
+    "new": {
+      "verses": [
+        "gal.3.26–29"
+      ],
+      "en": "Paul describes baptized people as united in Christ across distinctions of sex, social status and ancestry.",
+      "pt": "Paulo descreve a união dos batizados em Cristo para além das distinções de sexo, condição social e origem."
+    },
+    "reading": {
+      "en": "Paul discusses who belongs and inherits the promise. He gives no ruling on the clothing law here. Neither text directly addresses the modern concept of transgender identity.",
+      "pt": "Paulo discute quem pertence à comunidade e herda a promessa. Não se pronuncia aqui sobre a lei do vestuário. Nenhum texto trata diretamente do conceito moderno de identidade trans."
+    }
+  },
+  "women-leaders": {
+    "group": "community",
+    "finding": "tension",
+    "topic": {
+      "en": "Women in leadership",
+      "pt": "Mulheres na liderança"
+    },
+    "question": {
+      "en": "Can women speak and exercise authority?",
+      "pt": "Mulheres podem falar e exercer autoridade?"
+    },
+    "old": {
+      "verses": [
+        "judg.4.4–5"
+      ],
+      "en": "Deborah is a prophet and judge. Israelites come to her to resolve disputes.",
+      "pt": "Débora é profetisa e juíza. Os israelitas a procuram para resolver disputas."
+    },
+    "new": {
+      "verses": [
+        "1cor.11.5",
+        "1tim.2.11–12"
+      ],
+      "en": "First Corinthians assumes women pray and prophesy. First Timothy restricts women teaching or exercising authority over men.",
+      "pt": "A primeira carta aos Coríntios pressupõe que mulheres orem e profetizem. A primeira carta a Timóteo restringe o ensino e o exercício de autoridade sobre os homens pelas mulheres."
+    },
+    "reading": {
+      "en": "Even the New Testament gives different examples. Prophecy, judging Israel and teaching in a congregation are distinct roles. Readers disagree on how broadly the restriction applies.",
+      "pt": "Há exemplos diferentes no próprio Novo Testamento. Profetizar, julgar Israel e ensinar na comunidade são funções distintas. Há debate sobre o alcance da restrição."
+    }
+  },
+  "slavery": {
+    "group": "community",
+    "finding": "tension",
+    "topic": {
+      "en": "Slavery",
+      "pt": "Escravidão"
+    },
+    "question": {
+      "en": "Does the New Testament abolish slavery?",
+      "pt": "O Novo Testamento abole a escravidão?"
+    },
+    "old": {
+      "verses": [
+        "lev.25.44–46"
+      ],
+      "en": "Leviticus allows Israelites to acquire enslaved people from other nations and pass them to their children as property.",
+      "pt": "Levítico permite que israelitas adquiram pessoas escravizadas de outras nações e as transmitam aos filhos como propriedade."
+    },
+    "new": {
+      "verses": [
+        "phlm.1.15–16",
+        "gal.3.28",
+        "eph.6.5–9"
+      ],
+      "en": "Paul asks Philemon to welcome Onesimus as a brother. Galatians affirms unity in Christ. Ephesians still directs enslaved people to obey and tells masters to stop threatening them.",
+      "pt": "Paulo pede a Filêmon que acolha Onésimo como irmão. Gálatas afirma a unidade em Cristo. Efésios ainda manda os escravizados obedecerem e os senhores abandonarem as ameaças."
+    },
+    "reading": {
+      "en": "Spiritual equality sits alongside instructions that assume slavery continues. These passages never order a general emancipation.",
+      "pt": "A igualdade espiritual convive com instruções que pressupõem a continuidade da escravidão. Essas passagens não ordenam uma libertação geral."
+    }
+  },
+  "ethnicity": {
+    "group": "community",
+    "finding": "continuity",
+    "topic": {
+      "en": "Racism and ethnicity",
+      "pt": "Racismo e etnia"
+    },
+    "question": {
+      "en": "Does a person’s origin determine their standing before God?",
+      "pt": "A origem de alguém determina seu valor diante de Deus?"
+    },
+    "old": {
+      "verses": [
+        "deut.10.17–19"
+      ],
+      "en": "God judges impartially and cares for the foreign resident. Israel must love that person too.",
+      "pt": "Deus julga com imparcialidade e cuida do estrangeiro residente. Israel também deve amá-lo."
+    },
+    "new": {
+      "verses": [
+        "acts.10.34–35",
+        "gal.3.26–29"
+      ],
+      "en": "Speaking in the home of a Roman officer, Peter says that God shows no favoritism among nations. Paul speaks of unity between Jews and Greeks.",
+      "pt": "Na casa de um oficial romano, Pedro diz que Deus não favorece uma nação em detrimento de outra. Paulo fala da união entre judeus e gregos."
+    },
+    "reading": {
+      "en": "The later passages extend an existing principle of impartiality. Ancient categories of nation and ancestry do not map neatly onto modern ideas of race.",
+      "pt": "As passagens posteriores ampliam um princípio de imparcialidade já existente. As antigas categorias de povo e origem não correspondem exatamente às ideias modernas de raça."
+    }
+  },
+  "migration": {
+    "group": "community",
+    "finding": "continuity",
+    "topic": {
+      "en": "Immigration",
+      "pt": "Imigração"
+    },
+    "question": {
+      "en": "Does welcoming strangers begin in the Gospels?",
+      "pt": "Acolher estrangeiros é uma novidade dos Evangelhos?"
+    },
+    "old": {
+      "verses": [
+        "lev.19.33–34"
+      ],
+      "en": "Leviticus tells Israel to treat a resident foreigner like a native and to remember its own experience in Egypt.",
+      "pt": "Levítico manda tratar o estrangeiro residente como um nativo e lembrar a experiência de Israel no Egito."
+    },
+    "new": {
+      "verses": [
+        "matt.25.35–40"
+      ],
+      "en": "In the judgment scene, the king identifies himself with those who needed food, shelter and welcome.",
+      "pt": "Na cena do julgamento, o rei se identifica com quem precisava de comida, abrigo e acolhimento."
+    },
+    "reading": {
+      "en": "Both value hospitality. The Gospel changes the reason given for it. Neither passage sets a modern border or visa policy.",
+      "pt": "Ambos valorizam a hospitalidade. O Evangelho muda a razão apresentada. Nenhuma das passagens define uma política moderna de fronteiras ou vistos."
+    }
+  },
+  "death-penalty": {
+    "group": "life",
+    "finding": "different",
+    "topic": {
+      "en": "Death penalty",
+      "pt": "Pena de morte"
+    },
+    "question": {
+      "en": "Does the New Testament prohibit executions?",
+      "pt": "O Novo Testamento proíbe as execuções?"
+    },
+    "old": {
+      "verses": [
+        "gen.9.5–6"
+      ],
+      "en": "In the covenant with Noah, shedding human blood carries the prospect of death at human hands. The text invokes the image of God.",
+      "pt": "Na aliança com Noé, quem derrama sangue humano fica sujeito à morte por mãos humanas. O texto invoca a imagem de Deus."
+    },
+    "new": {
+      "verses": [
+        "rom.12.17–21",
+        "rom.13.1–4"
+      ],
+      "en": "Paul forbids private revenge. In the next chapter he describes a governing authority that bears a sword to punish wrongdoing.",
+      "pt": "Paulo proíbe a vingança pessoal. No capítulo seguinte, descreve uma autoridade civil que usa a espada para punir o mal."
+    },
+    "reading": {
+      "en": "Paul distinguishes personal conduct from public authority. The sword passage neither commands executions nor announces a general ban.",
+      "pt": "Paulo distingue a conduta pessoal da autoridade pública. A passagem da espada não ordena execuções nem anuncia uma proibição geral."
+    },
+    "church": {
+      "paragraphs": "2267",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/08/02/180802a.html",
+      "en": "In 2018 the Church revised this paragraph to declare the death penalty inadmissible and support its abolition worldwide.",
+      "pt": "Em 2018, a Igreja reviu o parágrafo para declarar a pena de morte inadmissível e defender sua abolição no mundo."
+    }
+  },
+  "retaliation": {
+    "group": "life",
+    "finding": "scope",
+    "topic": {
+      "en": "Retaliation",
+      "pt": "Retaliação"
+    },
+    "question": {
+      "en": "Does turning the other cheek reverse an eye for an eye?",
+      "pt": "Oferecer a outra face revoga o olho por olho?"
+    },
+    "old": {
+      "verses": [
+        "exod.21.22–25"
+      ],
+      "en": "A law about injuries sets out a scale of consequences corresponding to the harm done.",
+      "pt": "Uma lei sobre lesões estabelece uma escala de consequências proporcionais ao dano causado."
+    },
+    "new": {
+      "verses": [
+        "matt.5.38–42"
+      ],
+      "en": "Jesus cites the rule, then tells listeners to turn the other cheek, give more than a lawsuit demands and go an extra mile.",
+      "pt": "Jesus cita a regra e orienta os ouvintes a oferecer a outra face, ceder além do exigido em juízo e caminhar uma distância extra."
+    },
+    "reading": {
+      "en": "Jesus calls for a personal response that goes beyond proportionate repayment. Whether a court must also give up proportional punishment is a separate question.",
+      "pt": "Jesus pede uma reação pessoal que vai além da retribuição proporcional. Resta a questão de se um tribunal também deve abrir mão da pena proporcional."
+    }
+  },
+  "war": {
+    "group": "life",
+    "finding": "tension",
+    "topic": {
+      "en": "War and peacemaking",
+      "pt": "Guerra e paz"
+    },
+    "question": {
+      "en": "Does loving enemies rule out going to war?",
+      "pt": "Amar os inimigos exclui a guerra?"
+    },
+    "old": {
+      "verses": [
+        "deut.20.1–4",
+        "deut.20.10–18"
+      ],
+      "en": "Deuteronomy gives Israel instructions for battle and for approaching a city. Some commands call for the destruction of entire populations.",
+      "pt": "Deuteronômio dá instruções a Israel para o combate e o cerco de cidades. Certas ordens exigem a destruição de populações inteiras."
+    },
+    "new": {
+      "verses": [
+        "matt.5.43–48",
+        "matt.26.51–52"
+      ],
+      "en": "Jesus tells disciples to love enemies and pray for persecutors. At his arrest he tells a companion to put away his sword.",
+      "pt": "Jesus manda os discípulos amar os inimigos e orar pelos perseguidores. Ao ser preso, ordena a um companheiro que guarde a espada."
+    },
+    "reading": {
+      "en": "The contrast in treatment of enemies is real. Commands to ancient Israel and instructions to disciples address different audiences. Matthew gives no complete policy for a state at war.",
+      "pt": "O tratamento dos inimigos muda de forma marcante. As ordens ao antigo Israel e as instruções aos discípulos têm destinatários diferentes. Mateus não define uma política completa para um Estado em guerra."
+    }
+  },
+  "assisted-dying": {
+    "group": "life",
+    "finding": "indirect",
+    "topic": {
+      "en": "Assisted dying",
+      "pt": "Morte assistida"
+    },
+    "question": {
+      "en": "Does a wish to die amount to permission to end a life?",
+      "pt": "Desejar a morte equivale a uma permissão para pôr fim à vida?"
+    },
+    "old": {
+      "verses": [
+        "1kgs.19.4–8"
+      ],
+      "en": "Exhausted and afraid, Elijah asks God to take his life. An angel brings him food and water for the journey.",
+      "pt": "Exausto e com medo, Elias pede a Deus que lhe tire a vida. Um anjo traz comida e água para a viagem."
+    },
+    "new": {
+      "verses": [
+        "phil.1.20–26"
+      ],
+      "en": "Paul weighs his desire to be with Christ against the help his continued life could give his community.",
+      "pt": "Paulo pondera entre o desejo de estar com Cristo e a ajuda que sua permanência pode oferecer à comunidade."
+    },
+    "reading": {
+      "en": "Both speakers express deeply personal wishes. Neither passage gives instructions about medical assistance in dying or ending treatment.",
+      "pt": "Os dois expressam desejos pessoais. Nenhuma das passagens estabelece normas sobre assistência médica para morrer ou interrupção de tratamento."
+    },
+    "church": {
+      "paragraphs": "2276–2279",
+      "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html",
+      "en": "The Catechism distinguishes direct euthanasia from declining disproportionate treatment and providing comfort care.",
+      "pt": "O Catecismo distingue a eutanásia direta da recusa de tratamentos desproporcionais e do alívio do sofrimento."
+    }
+  },
+  "poverty": {
+    "group": "money",
+    "finding": "continuity",
+    "topic": {
+      "en": "Wealth and poverty",
+      "pt": "Riqueza e pobreza"
+    },
+    "question": {
+      "en": "Does the persistence of poverty excuse inaction?",
+      "pt": "A persistência da pobreza justifica a omissão?"
+    },
+    "old": {
+      "verses": [
+        "deut.15.7–11"
+      ],
+      "en": "The text expects poverty to persist and makes that a reason to lend generously to people in need.",
+      "pt": "O texto prevê que continuará a haver pobreza e usa esse fato para incentivar a generosidade com quem precisa de um empréstimo."
+    },
+    "new": {
+      "verses": [
+        "luke.12.15–21",
+        "matt.25.35–40"
+      ],
+      "en": "Jesus tells of a man who hoards a surplus and then dies. Another scene measures care by whether hungry people were fed.",
+      "pt": "Jesus conta a história de um homem que acumula uma grande colheita e morre. Outra cena avalia o cuidado pelo alimento dado a quem tinha fome."
+    },
+    "reading": {
+      "en": "The legal duty and the parables both press those with resources to respond. They leave the design of public assistance open.",
+      "pt": "Tanto a obrigação legal quanto as parábolas cobram uma resposta de quem tem recursos. O formato da assistência pública fica em aberto."
+    }
+  },
+  "workers": {
+    "group": "money",
+    "finding": "continuity",
+    "topic": {
+      "en": "Workers’ pay",
+      "pt": "Salários"
+    },
+    "question": {
+      "en": "Does delaying wages still count as injustice?",
+      "pt": "Atrasar salários continua sendo uma injustiça?"
+    },
+    "old": {
+      "verses": [
+        "lev.19.13",
+        "deut.24.14–15"
+      ],
+      "en": "Workers who depend on the day’s earnings must receive their pay before sundown.",
+      "pt": "O trabalhador que depende da diária deve receber o salário antes do pôr do sol."
+    },
+    "new": {
+      "verses": [
+        "jas.5.1–6"
+      ],
+      "en": "James accuses rich landowners of withholding harvest workers’ pay and says their cries have reached God.",
+      "pt": "Tiago acusa proprietários ricos de reter o pagamento dos trabalhadores da colheita e afirma que seus clamores chegaram a Deus."
+    },
+    "reading": {
+      "en": "The letter condemns the same abuse without restating the payment deadline. It does not set a wage amount.",
+      "pt": "A carta condena o mesmo abuso sem repetir o prazo de pagamento. Não fixa um valor de salário."
+    }
+  },
+  "interest": {
+    "group": "money",
+    "finding": "scope",
+    "topic": {
+      "en": "Loans and interest",
+      "pt": "Empréstimos e juros"
+    },
+    "question": {
+      "en": "Who deserves a loan without an expected return?",
+      "pt": "A quem emprestar sem esperar retorno?"
+    },
+    "old": {
+      "verses": [
+        "deut.23.20–21"
+      ],
+      "en": "Deuteronomy prohibits charging interest to a fellow Israelite but allows it when lending to a foreigner.",
+      "pt": "Deuteronômio proíbe cobrar juros de outro israelita, mas admite a cobrança de um estrangeiro."
+    },
+    "new": {
+      "verses": [
+        "luke.6.32–35"
+      ],
+      "en": "Jesus asks listeners to lend without counting on repayment, even in the context of loving enemies.",
+      "pt": "Jesus pede aos ouvintes que emprestem sem contar com a devolução, no contexto do amor aos inimigos."
+    },
+    "reading": {
+      "en": "The teaching widens generosity beyond one’s own group and goes beyond interest to repayment itself. It gives no rate for a commercial loan.",
+      "pt": "O ensino amplia a generosidade para além do próprio grupo e trata da própria devolução do dinheiro. Não estipula uma taxa para empréstimos comerciais."
+    }
+  },
+  "taxes": {
+    "group": "money",
+    "finding": "different",
+    "topic": {
+      "en": "Taxes",
+      "pt": "Impostos"
+    },
+    "question": {
+      "en": "Is warning against royal taxes the same as opposing payment?",
+      "pt": "Alertar sobre impostos do rei equivale a defender o não pagamento?"
+    },
+    "old": {
+      "verses": [
+        "1sam.8.10–18"
+      ],
+      "en": "Samuel warns the people that a king will take a tenth of their harvests and flocks and demand their labor.",
+      "pt": "Samuel adverte que um rei tomará a décima parte das colheitas e dos rebanhos e exigirá trabalho do povo."
+    },
+    "new": {
+      "verses": [
+        "mark.12.13–17",
+        "rom.13.6–7"
+      ],
+      "en": "Asked about the Roman tax, Jesus distinguishes what belongs to Caesar from what belongs to God. Paul explicitly calls for taxes owed to be paid.",
+      "pt": "Perguntado sobre o tributo romano, Jesus distingue o que pertence a César do que pertence a Deus. Paulo pede expressamente o pagamento dos tributos devidos."
+    },
+    "reading": {
+      "en": "Samuel describes the cost of choosing a king. Paul addresses obligations under an existing government. Neither sets a universal tax rate.",
+      "pt": "Samuel descreve o custo de escolher um rei. Paulo trata das obrigações sob um governo já existente. Nenhum estabelece uma alíquota universal."
+    }
+  },
+  "alcohol": {
+    "group": "practice",
+    "finding": "continuity",
+    "topic": {
+      "en": "Alcohol",
+      "pt": "Álcool"
+    },
+    "question": {
+      "en": "Does the wine at Cana contradict warnings about drinking?",
+      "pt": "O vinho em Caná contradiz as advertências sobre a bebida?"
+    },
+    "old": {
+      "verses": [
+        "prov.23.29–35"
+      ],
+      "en": "Proverbs describes the injuries, confusion and repeated craving of a person lingering over wine.",
+      "pt": "Provérbios descreve as feridas, a confusão e o desejo recorrente de quem se demora na bebida."
+    },
+    "new": {
+      "verses": [
+        "john.2.1–11",
+        "eph.5.18"
+      ],
+      "en": "John tells of Jesus providing wine at a wedding. Ephesians warns against getting drunk on wine.",
+      "pt": "João relata que Jesus fornece vinho em um casamento. Efésios adverte contra a embriaguez."
+    },
+    "reading": {
+      "en": "Providing wine at a celebration can coexist with a warning against intoxication. Neither story sets a safe quantity.",
+      "pt": "Servir vinho em uma festa é compatível com uma advertência contra a embriaguez. Nenhum relato estabelece uma quantidade segura."
+    }
+  },
+  "oaths": {
+    "group": "practice",
+    "finding": "change",
+    "topic": {
+      "en": "Oaths",
+      "pt": "Juramentos"
+    },
+    "question": {
+      "en": "Should a person keep an oath or avoid making it?",
+      "pt": "É preciso cumprir um juramento ou evitar fazê-lo?"
+    },
+    "old": {
+      "verses": [
+        "num.30.3"
+      ],
+      "en": "Numbers makes a vow or sworn pledge binding on the person who makes it.",
+      "pt": "Números obriga quem faz um voto ou juramento a cumprir a palavra."
+    },
+    "new": {
+      "verses": [
+        "matt.5.33–37",
+        "jas.5.12"
+      ],
+      "en": "Jesus tells hearers to avoid swearing oaths and speak plainly. James repeats that instruction.",
+      "pt": "Jesus orienta os ouvintes a evitar juramentos e falar com clareza. Tiago repete a orientação."
+    },
+    "reading": {
+      "en": "The later instruction changes the expected practice while preserving the demand for honesty. It does not give permission to break a promise.",
+      "pt": "A orientação posterior muda a prática esperada e mantém a exigência de honestidade. Não autoriza o descumprimento de uma promessa."
+    }
+  },
+  "food": {
+    "group": "practice",
+    "finding": "change",
+    "topic": {
+      "en": "Food restrictions",
+      "pt": "Restrições alimentares"
+    },
+    "question": {
+      "en": "Can Christians eat what Leviticus calls unclean?",
+      "pt": "Cristãos podem comer o que Levítico chama de impuro?"
+    },
+    "old": {
+      "verses": [
+        "lev.11.4–8"
+      ],
+      "en": "Leviticus tells Israelites to avoid eating certain animals, including pigs.",
+      "pt": "Levítico orienta os israelitas a não comer certos animais, entre eles o porco."
+    },
+    "new": {
+      "verses": [
+        "mark.7.14–23",
+        "acts.15.28–29"
+      ],
+      "en": "In the NABRE, Mark interprets Jesus’ words about defilement as declaring all foods clean. Acts still asks Gentile believers to avoid blood, strangled animals and food offered to idols.",
+      "pt": "Na NABRE, Marcos entende as palavras de Jesus sobre impureza como declaração de que todos os alimentos são puros. Atos ainda pede aos fiéis gentios que evitem sangue, animais estrangulados e alimentos oferecidos a ídolos."
+    },
+    "reading": {
+      "en": "Mark’s conclusion conflicts with continuing the same food classification. Acts preserves specific limits for Gentile communities. Even within the New Testament the practical advice varies.",
+      "pt": "A conclusão de Marcos contrasta com a manutenção da mesma classificação de alimentos. Atos preserva limites específicos para comunidades gentias. As orientações práticas variam no próprio Novo Testamento."
+    }
+  },
+  "circumcision": {
+    "group": "practice",
+    "finding": "scope",
+    "topic": {
+      "en": "Circumcision",
+      "pt": "Circuncisão"
+    },
+    "question": {
+      "en": "Must every male convert be circumcised?",
+      "pt": "Todo homem convertido deve ser circuncidado?"
+    },
+    "old": {
+      "verses": [
+        "gen.17.9–14"
+      ],
+      "en": "The covenant with Abraham requires circumcision for the males of his household, including those born elsewhere and purchased.",
+      "pt": "A aliança com Abraão exige a circuncisão dos homens de sua casa, inclusive dos comprados fora dela."
+    },
+    "new": {
+      "verses": [
+        "acts.15.1–11",
+        "acts.15.22–29"
+      ],
+      "en": "The Jerusalem meeting considers whether Gentiles must undergo circumcision to be saved. Its letter gives other requirements and leaves circumcision out.",
+      "pt": "A reunião de Jerusalém discute se os gentios precisam da circuncisão para a salvação. A carta estabelece outras exigências e deixa de fora a circuncisão."
+    },
+    "reading": {
+      "en": "The decision removes a proposed requirement for Gentile converts. It does not tell Jewish families to stop circumcising their sons.",
+      "pt": "A decisão afasta a exigência para convertidos gentios. Não manda as famílias judaicas deixarem de circuncidar os filhos."
+    }
+  },
+  "sabbath": {
+    "group": "practice",
+    "finding": "scope",
+    "topic": {
+      "en": "Sabbath observance",
+      "pt": "Guarda do sábado"
+    },
+    "question": {
+      "en": "Did Jesus abolish the Sabbath?",
+      "pt": "Jesus aboliu o sábado?"
+    },
+    "old": {
+      "verses": [
+        "exod.31.12–17"
+      ],
+      "en": "Exodus makes Sabbath rest a sign of the covenant with Israel and prescribes severe penalties for working that day.",
+      "pt": "Êxodo faz do descanso sabático um sinal da aliança com Israel e prevê penas severas para quem trabalha nesse dia."
+    },
+    "new": {
+      "verses": [
+        "mark.2.23–28",
+        "rom.14.5–6"
+      ],
+      "en": "Jesus defends his disciples for picking grain on the Sabbath by appealing to human need. Paul allows believers to differ over which days they honor.",
+      "pt": "Jesus defende os discípulos que colhem espigas no sábado, apelando à necessidade humana. Paulo admite diferenças entre fiéis sobre quais dias observar."
+    },
+    "reading": {
+      "en": "Mark disputes how to observe the day. Romans leaves the days unnamed. Neither passage explicitly replaces Saturday with Sunday.",
+      "pt": "Marcos discute como observar o dia. Romanos não especifica os dias. Nenhuma das passagens substitui expressamente o sábado pelo domingo."
+    }
+  },
+  "sacrifice": {
+    "group": "practice",
+    "finding": "change",
+    "topic": {
+      "en": "Animal sacrifice",
+      "pt": "Sacrifício de animais"
+    },
+    "question": {
+      "en": "Must sacrifices for sin be repeated?",
+      "pt": "É preciso repetir sacrifícios pelos pecados?"
+    },
+    "old": {
+      "verses": [
+        "lev.16.29–34"
+      ],
+      "en": "Leviticus prescribes an annual rite of atonement for Israel, with the priest making atonement for the people and sanctuary.",
+      "pt": "Levítico prescreve um rito anual de expiação para Israel, no qual o sacerdote realiza a expiação pelo povo e pelo santuário."
+    },
+    "new": {
+      "verses": [
+        "heb.10.1–18"
+      ],
+      "en": "Hebrews contrasts repeated sacrifices with Jesus’ single offering and argues that forgiveness ends the need for another offering for sin.",
+      "pt": "Hebreus contrapõe os sacrifícios repetidos à oferta única de Jesus e afirma que o perdão dispensa outra oferta pelo pecado."
+    },
+    "reading": {
+      "en": "Hebrews explicitly gives Christians a new account of atonement. That theological claim speaks for the letter’s community and does not describe how Judaism understands its own rites.",
+      "pt": "Hebreus apresenta aos cristãos uma nova explicação da expiação. Essa afirmação teológica expressa a perspectiva da carta e não descreve a compreensão judaica de seus próprios ritos."
+    }
+  },
+  "belonging": {
+    "group": "community",
+    "finding": "change",
+    "topic": {
+      "en": "Exclusion and baptism",
+      "pt": "Exclusão e batismo"
+    },
+    "question": {
+      "en": "Who can enter the religious community?",
+      "pt": "Quem pode entrar na comunidade religiosa?"
+    },
+    "old": {
+      "verses": [
+        "deut.23.2",
+        "isa.56.3–5"
+      ],
+      "en": "Deuteronomy excludes men with specified genital injuries from the assembly. Isaiah already promises a lasting place to eunuchs who keep the covenant.",
+      "pt": "Deuteronômio exclui da assembleia homens com determinadas lesões genitais. Isaías já promete um lugar duradouro aos eunucos que guardam a aliança."
+    },
+    "new": {
+      "verses": [
+        "acts.8.26–39"
+      ],
+      "en": "Philip explains Scripture to an Ethiopian court official identified as a eunuch and baptizes him on the journey.",
+      "pt": "Filipe explica as Escrituras a um funcionário da corte etíope identificado como eunuco e o batiza durante a viagem."
+    },
+    "reading": {
+      "en": "The movement toward inclusion begins within the Old Testament itself. Baptism and membership in Israel’s assembly are different institutions. Acts gives no account of the official’s anatomy.",
+      "pt": "A mudança em direção à inclusão começa no próprio Antigo Testamento. Batismo e participação na assembleia de Israel são instituições distintas. Atos não descreve a anatomia do funcionário."
+    }
+  }
+}

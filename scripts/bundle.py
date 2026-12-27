@@ -19,7 +19,7 @@ def local_photos(records):
 
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
-    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','canon-dispute','authors','interpretations','rites','mass-comparisons'):db[k]=read('data/'+k)
+    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','canon-dispute','contradictions','authors','interpretations','rites','mass-comparisons'):db[k]=read('data/'+k)
     for key in ('history-pairs','church-history','church-ordinations','church-atlas','church-photos','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
         db[key]=read('data/'+key)
     for key in ('church-history','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
@@ -115,6 +115,23 @@ def build():
     for k,item in db['authors'].items():
         assert all(item[field][lang].strip() for field in ('name','tradition','text','assessment') for lang in ('en','pt')), k
         assert item['sources'] and all(s['url'].startswith('https://') and s['title'] for s in item['sources']), k
+    for slug,case in db['contradictions'].items():
+        assert re.fullmatch(r'[a-z]+(?:-[a-z]+)*',slug)
+        assert case['group'] in ('family','life','community','money','practice')
+        assert case['finding'] in ('different','indirect','change','scope','tension','continuity')
+        for field in ('topic','question','reading','old','new') + (('church',) if 'church' in case else ()):
+            assert all(case[field][lang].strip() for lang in ('en','pt')), slug
+        if 'church' in case:
+            assert case['church']['paragraphs'] and case['church']['url'].startswith(('https://www.vatican.va/', 'https://press.vatican.va/'))
+        for source in case.get('sources', []):
+            assert source['title'] and source['url'].startswith('https://')
+        for section, testament in [('old','books-ot'), ('new','books-nt')]:
+            assert case[section]['verses']
+            for verse in case[section]['verses']:
+                book, chapter, part = verse.split('.')
+                assert db[testament][book]['url'].endswith('/0'), verse
+                bounds=[int(n) for n in part.split('–')]
+                assert int(chapter)>0 and 1<=len(bounds)<=2 and 0<bounds[0]<=bounds[-1], verse
     dispute = db['canon-dispute']
     def titles(code):
         return {book for group in db['collections']['sets'][code]['groups'] for book in group['books']}
@@ -122,6 +139,11 @@ def build():
     assert catholic == books and protestant < catholic and set(db['books-nt']) <= protestant
     assert set(dispute['books']) == catholic - protestant and len(dispute['books']) == 7
     assert set(dispute['passages']) == {'esth', 'dan'} <= protestant
+    for k,item in dispute['books'].items():
+        assert all(item['setting'][lang].strip() for lang in ('en','pt'))
+        if 'circa' in item:
+            a,b = db['book-dates'][k]['range']
+            assert a <= item['circa'] <= b
     previous = 0
     for event in dispute['events']:
         assert previous < event['year'] <= event.get('end', event['year'])

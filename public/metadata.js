@@ -217,6 +217,14 @@ function metadata(model) {
     );
     if (p) return finish(p.name.en + " · Origins and revisions", p.origin.en);
   }
+  if (section === "books" && key === "contradictions") {
+    const row = db.contradictions[id || "homosexuality"];
+    if (row) return finish(
+      row.topic.en + " · Biblical contradictions",
+      row.question.en + " " + row.reading.en,
+    );
+    return;
+  }
   if (section === "books") {
     const collection = db.collections.sets[key],
       joined = db.collections.joined[id];

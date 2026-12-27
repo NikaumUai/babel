@@ -28,7 +28,11 @@ fs.mkdirSync("raw/review", { recursive: true });
       ["/holy/translations/christ", "Christ"],
       ["/holy/books/catholic/dan", "Daniel"],
       ["/holy/authors/rom", "Paul"],
-      ["/holy/books/dispute", "Council of Florence"],
+      ["/holy/books/dispute", "4Q196"],
+      ["/holy/books/contradictions", "Leviticus 18:22"],
+      ["/holy/books/contradictions/abortion", "Exodus 21:22"],
+      ["/holy/books/contradictions/contraception", "Genesis 38:8"],
+      ["/holy/books/contradictions/premarital-sex", "1 Corinthians 7:8"],
       ["/holy/religions", "Qafzeh"],
       ["/holy/religions/orthodox", "Constantinople"],
       ["/holy/religions/restoration", "Joseph Smith"],
@@ -247,6 +251,41 @@ fs.mkdirSync("raw/review", { recursive: true });
               .top < 40,
         );
       }
+      const topics = "/holy/books/contradictions";
+      await p.click('.section-switch a[href$="/contradictions"]');
+      await check(topics);
+      await shot("topics");
+      assert.equal(await p.locator(".topic-list a").count(), 28);
+      assert.equal(await p.locator(".testament").count(), 2);
+      const chooser = async () => {
+        if (width <= 820) await p.click("#topic-toggle");
+      };
+      await chooser();
+      await p.fill(
+        ".topic-tools input",
+        lang === "pt" ? "contracepcao" : "contraception",
+      );
+      assert.equal(await p.locator(".topic-list a:visible").count(), 1);
+      await p.click('.topic-list a[href$="/contraception"]');
+      await check(topics + "/contraception");
+      await chooser();
+      await p.fill(".topic-tools input", "");
+      await p.selectOption(".topic-tools select", "change");
+      assert(await p.locator('.topic-list a[href$="/divorce"]').isVisible());
+      assert(
+        !(await p.locator('.topic-list a[href$="/abortion"]').isVisible()),
+      );
+      await p.click('.topic-list a[href$="/divorce"]');
+      await check(topics + "/divorce");
+      await chooser();
+      assert.equal(await p.inputValue(".topic-tools select"), "change");
+      await p.selectOption(".topic-tools select", "");
+      await p.click('.topic-list a[href$="/abortion"]');
+      await check(topics + "/abortion");
+      await p.goBack();
+      await check(topics + "/divorce");
+      await p.reload();
+      await check(topics + "/divorce");
       await go("/holy/church");
       await p.waitForSelector(".org-pope");
       assert.equal(

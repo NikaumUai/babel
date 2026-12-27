@@ -473,11 +473,21 @@ The tiny Rylands fragment P52 preserves parts of John 18. Handwriting gives a br
 
 [USCCB · Questions about the Bible](https://www.usccb.org/faq) · [Catechism of the Catholic Church · §120](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html) · [Gerald Bray · The Protestant Reformation on the Biblical Canon and the Apocrypha](https://academic.oup.com/edited-volume/58970/chapter-abstract/494427922) · [Council of Florence · Session 11, 4 February 1442](https://www.papalencyclicals.net/councils/ecum17.htm) · [David deSilva · Does Your Bible Have the Apocrypha?](https://www.museumofthebible.org/events/does-your-bible-have-the-apocrypha)
 
-**Tobit · The Dead Sea Scrolls** · At Qumran, archaeologists found fragments of four Aramaic copies and one Hebrew copy of Tobit. They closely resemble the longer Greek text in Codex Sinaiticus. A work could circulate in Hebrew and still fall outside the Jewish canon.
+| Book | Setting or voice | Estimated composition and evidence |
+| --- | --- | --- |
+| Tobit | 8th c. BC | [Tobit 14 treats the return from exile as a future event. Parallels with Ben Sira and Judith suggest composition centuries after the story’s Assyrian setting, perhaps before the Maccabean revolt.](#dating-the-books) |
+| Judith | Mixed eras | [The restored sanctuary in Judith 4 recalls the Maccabean rededication of the Temple. That echo and the Greek vocabulary support a date around 100 BC, though the story mixes periods.](#dating-the-books) |
+| 1 Maccabees | 175–134 BC | [The closing verses look back on John Hyrcanus’s achievements. His death in 104 BC helps place the Hebrew work around 100 BC, before its Greek translation.](#dating-the-books) |
+| 2 Maccabees | c. 180–161 BC | [The opening letter bears a date usually read as 124 BC, and the ending suggests Jewish control of Jerusalem before Rome’s conquest in 63 BC. The abridgment of Jason’s history may predate the attached letters.](#dating-the-books) |
+| Wisdom | Solomon’s voice | [Greek vocabulary and possible references to Roman rule in Egypt support a date around the turn of the era. Some scholars place the work earlier, around 50 BC.](#dating-the-books) |
+| Sirach | Ben Sira’s time | [Ben Sira’s praise of the high priest Simon II in chapter 50 may look back on his death around 196 BC. The estimate dates the Hebrew work, which the author’s grandson later translated into Greek.](#dating-the-books) |
+| Baruch | 6th c. BC | [The Greek style and echoes of Daniel 9 in the confession suggest a second-century BC editing of Baruch 1–5. The Letter of Jeremiah, now chapter 6 in some Bibles, circulated separately.](#dating-the-books) |
 
-[USCCB · Tobit · Introduction](https://bible.usccb.org/bible/tobit/0) · [Sefaria · Tanakh](https://www.sefaria.org/texts/Tanakh)
+**Tobit · The Dead Sea Scrolls** · The story opens with the Assyrian exile, centuries before the likely writing date. Fragments of four Aramaic copies and one Hebrew copy survive from Qumran.
 
-**Judith · A book for new believers** · Judith survives in several early Greek Bibles, including Codex Sinaiticus. In 367 AD, Athanasius recommended it to new Christians while leaving it outside his canon. Augustine later counted it as Scripture.
+[USCCB · Tobit · Introduction](https://bible.usccb.org/bible/tobit/0) · [Sefaria · Tanakh](https://www.sefaria.org/texts/Tanakh) · [HTS · The Book of Tobit in early Christianity](https://hts.org.za/index.php/hts/article/view/6138/16616)
+
+**Judith · A book for new believers** · Judith puts Nebuchadnezzar in charge of Assyria, although he ruled Babylon. It combines details from several centuries. Athanasius recommended it to new Christians. Augustine counted it as Scripture.
 
 [USCCB · Judith · Introduction](https://bible.usccb.org/bible/judith/0) · [British Library · Codex Sinaiticus, Add MS 43725, ff. 1r–199v](https://searcharchives.bl.uk/catalog/040-002169712) · [Athanasius · Festal Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm) · [Augustine · On Christian Doctrine II.8, §§12–13](https://www.newadvent.org/fathers/12022.htm)
 
@@ -487,27 +497,27 @@ The tiny Rylands fragment P52 preserves parts of John 18. Handwriting gives a br
 
 **2 Maccabees · Five volumes in one** · The narrator says this book condenses five volumes by Jason of Cyrene. One episode became a point of debate over prayer for the dead. In chapter 12, Judas collects silver for a sacrifice in Jerusalem on behalf of fallen soldiers.
 
-[USCCB · 2 Maccabees 2:19–32](https://bible.usccb.org/bible/2maccabees/2) · [USCCB · 2 Maccabees 12:39–46](https://bible.usccb.org/bible/2maccabees/12) · [Catechism of the Catholic Church · §1032](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html) · [Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion)
+[USCCB · 2 Maccabees 2:19–32](https://bible.usccb.org/bible/2maccabees/2) · [USCCB · 2 Maccabees 12:39–46](https://bible.usccb.org/bible/2maccabees/12) · [Catechism of the Catholic Church · §1032](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html) · [Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion) · [NABRE · 2 Maccabees, introduction](https://www.biblegateway.com/passage/intro/?search=2+Maccabees&version=NABRE)
 
 **Wisdom · Solomon’s voice** · An unnamed Jewish writer sometimes speaks as King Solomon in this Greek work. Augustine counted Wisdom as Scripture even though he doubted that Solomon wrote it. Authorship and authority were separate questions for him.
 
 [USCCB · Wisdom · Introduction](https://bible.usccb.org/bible/wisdom/0) · [Augustine · On Christian Doctrine II.8, §§12–13](https://www.newadvent.org/fathers/12022.htm)
 
-**Sirach · A grandson’s translation** · Ben Sira wrote in Hebrew. His grandson translated the work into Greek and added a foreword. The book appears as Ecclesiasticus in older Christian lists, distinct from Ecclesiastes, which both canons include.
+**Sirach · A grandson’s translation** · Ben Sira taught his contemporaries in Hebrew. His grandson translated the book into Greek. Older lists call it Ecclesiasticus, distinct from Ecclesiastes.
 
 [USCCB · Sirach · Introduction and foreword](https://bible.usccb.org/bible/sirach/0) · [Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion) · [Catechism of the Catholic Church · §120](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html)
 
-**Baruch · A letter becomes a chapter** · Some Greek manuscripts transmit the Letter of Jeremiah separately. In the New American Bible it closes Baruch as chapter 6. Athanasius counted Baruch, the Letter, Jeremiah and Lamentations together as one book.
+**Baruch · A letter becomes a chapter** · The opening places Baruch in exile in Babylon. The estimate here concerns chapters 1–5. Some researchers allow editing as late as the first century AD. The Letter of Jeremiah circulated separately before becoming chapter 6 in some Bibles.
 
-[USCCB · Baruch · Introduction](https://bible.usccb.org/bible/baruch/0) · [USCCB · Baruch 6](https://bible.usccb.org/bible/baruch/6) · [Athanasius · Festal Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm)
+[USCCB · Baruch · Introduction](https://bible.usccb.org/bible/baruch/0) · [USCCB · Baruch 6](https://bible.usccb.org/bible/baruch/6) · [Athanasius · Festal Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm) · [TheTorah · Deportations to Babylon, 597 and 586 BC](https://thetorah.com/article/assyrian-deportation-and-resettlement-the-story-of-samaria) · [1 Baruch · Date and place of composition, p. 3](https://cpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/c/1118/files/2015/09/1-Baruch-1g3i9n1.pdf#page=3)
 
-**Esther · Esther’s prayer** · The Hebrew story never names God. The Greek version adds six sections, including prayers by Mordecai and Esther before she faces the king. In the New American Bible these prayers follow Esther 4:17.
+**Esther · Esther’s prayer** · The Hebrew story never names God. The Greek version adds six sections, including prayers by Mordecai and Esther before she faces the king. In the New American Bible these prayers follow Esther 4:17. The story takes place at the Persian court. Scholars have dated additions B and E anywhere from the second century BC to the first century AD.
 
-[USCCB · Esther · Introduction](https://bible.usccb.org/bible/esther/0) · [USCCB · Esther 4 · Addition C](https://bible.usccb.org/bible/esther/4) · [Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon](https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2)
+[USCCB · Esther · Introduction](https://bible.usccb.org/bible/esther/0) · [USCCB · Esther 4 · Addition C](https://bible.usccb.org/bible/esther/4) · [Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon](https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2) · [N. Domazakis · Dating additions B and E, Journal for the Study of Judaism (2021)](https://portal.research.lu.se/en/publications/on-the-date-of-composition-of-additions-b-and-e-to-lxx-esther/)
 
-**Daniel · The furnace and two stories** · The Greek version adds the Prayer of Azariah and the Song of the Three in the furnace. In the New American Bible these appear at Daniel 3:24–90. Susanna and Bel and the Dragon form chapters 13 and 14.
+**Daniel · The furnace and two stories** · The Greek version adds the Prayer of Azariah and the Song of the Three in the furnace. In the New American Bible these appear at Daniel 3:24–90. Susanna and Bel and the Dragon form chapters 13 and 14. The stories are set in Babylon. The earliest Greek translation is often dated to the late second century BC. Each addition has its own history, so that estimate cannot date them all.
 
-[USCCB · Daniel 3:24–90](https://bible.usccb.org/bible/daniel/3) · [USCCB · Daniel 13](https://bible.usccb.org/bible/daniel/13) · [USCCB · Daniel 14](https://bible.usccb.org/bible/daniel/14) · [Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon](https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2)
+[USCCB · Daniel 3:24–90](https://bible.usccb.org/bible/daniel/3) · [USCCB · Daniel 13](https://bible.usccb.org/bible/daniel/13) · [USCCB · Daniel 14](https://bible.usccb.org/bible/daniel/14) · [Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon](https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2) · [The Bible and Interpretation · Daniel in Greek](https://bibleinterp.arizona.edu/articles/redating-dead-sea-scrolls-and-book-daniel)
 
 **Can a book establish doctrine?** · In 2 Maccabees 12, Judas sends an offering for soldiers who died in battle. The narrator connects prayer for them with hope in the resurrection. Catholic Catechism · Paragraph 1032 cites this passage in support of prayer for the dead in its teaching on purgatory. Church of England · Article VI names 2 Maccabees among the books that can guide conduct but cannot establish a doctrine.
 
@@ -682,6 +692,18 @@ The Great Isaiah Scroll (1QIsaᵃ) preserves the book in Hebrew across 54 column
 4Q Genesisᵍ preserves the first three days of creation in Hebrew. This is a different fragment from 4Q3.
 
 [Israel Antiquities Authority · Featured Scrolls](https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US)
+
+**1st century BC · copy** · Sirach
+
+A Hebrew scroll from Masada preserves parts of Sirach 39–44. Its handwriting places this copy in the first century BC.
+
+[Masada · UNESCO nomination dossier, Ben-Sira, p. 983](https://whc.unesco.org/uploads/nominations/1040.pdf#page=117)
+
+**c. 50 BC · copy** · Tobit
+
+Qumran papyrus 4Q196 preserves Tobit in Aramaic. Joseph Fitzmyer dated the handwriting to about 50 BC. This shows that the text already circulated by then.
+
+[Israel Antiquities Authority · 4Q196](https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q196-1?locale=en_US) · [The Book of Tobit · Introduction, p. 30, A1 (4Q196)](https://api.pageplace.de/preview/DT0400.9783110897029_A21695458/preview-9783110897029_A21695458.pdf#page=42)
 
 **50 BC–1 BC · copy** · Jonah, Micah, Nahum, Habakkuk, Zephaniah, Zechariah
 
@@ -982,6 +1004,306 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 **Jude** · [USCCB · Jude, introduction](https://bible.usccb.org/bible/jude/0) · [USCCB · Jude 1](https://bible.usccb.org/bible/jude/1)
 
 **Revelation** · [USCCB · Revelation, introduction](https://bible.usccb.org/bible/revelation/0) · [Yale Bible Study · Revelation, introduction](https://yalebiblestudy.org/courses/revelation/lessons/introduction-to-the-course-3/) · [USCCB · Revelation 1](https://bible.usccb.org/bible/revelation/1)
+
+## Contradictions by topic
+
+[Compare passages](https://babel.ac/holy/books/contradictions) · [Research records in both languages](data/contradictions.json)
+
+We summarize the Catholic New American Bible, Revised Edition (NABRE). Links identify chapters, and references follow that edition’s verse numbers. We check whether the passages make incompatible claims about the same action, audience and circumstances. A narrative can describe conduct without prescribing it. Silence alone cannot settle a dispute. Findings are editorial readings of selected passages. Catechism references document later Catholic positions.
+
+### [Homosexuality](https://babel.ac/holy/books/contradictions)
+
+Does “do not judge” overturn the rule in Leviticus?
+
+**Old Testament** · Leviticus prohibits a man from having sex with another man. It describes an act in a law addressed to Israel. [Leviticus 18:22](https://bible.usccb.org/bible/leviticus/18)
+
+**New Testament** · Paul criticizes sexual conduct between people of the same sex. He then confronts the reader who judges others while doing the same things. In Matthew, Jesus tells critics to examine their own faults first. [Romans 1:26–27](https://bible.usccb.org/bible/romans/1) · [Romans 2:1–3](https://bible.usccb.org/bible/romans/2) · [Matthew 7:1–5](https://bible.usccb.org/bible/matthew/7)
+
+**Babel** · The warning challenges the person passing judgment. It never says the earlier prohibition has ended. Interpreters disagree over how far Paul’s argument extends to committed partnerships today. These passages do not define a modern sexual orientation.
+
+[HTS · Same-sex relationships, a first-century perspective](https://hts.org.za/index.php/hts/article/view/2114/4567) · [Andrews University · Homosexual Practice and the Pauline Epistles](https://www.andrews.edu/sem/about/statements/seminary-statement-on-homosexuality-edited-10-8-15-jm-final.pdf#page=11)
+
+[Catechism §2357–2359](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/ii_the_vocation_to_chastity.index.html) · The Catechism rejects same-sex sexual acts and calls for respect, compassion and protection against unjust discrimination.
+
+### [Abortion](https://babel.ac/holy/books/contradictions/abortion)
+
+Do the two Testaments give opposing rulings on abortion?
+
+**Old Testament** · In this Catholic translation, Exodus sets penalties when a fight causes a miscarriage, distinguishing further injury. A psalm describes God forming the writer in the womb. [Exodus 21:22–25](https://bible.usccb.org/bible/exodus/21) · [Psalms 139:13–16](https://bible.usccb.org/bible/psalms/139)
+
+**New Testament** · In Luke’s account of Mary’s visit, Elizabeth feels the child move in her womb and interprets the movement as joy. [Luke 1:39–45](https://bible.usccb.org/bible/luke/1)
+
+**Babel** · An injury case, a prayer and a birth narrative answer different questions. None gives a direct ruling on an intentional abortion.
+
+[Catechism §2270–2272](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html) · Catholic teaching explicitly rejects direct abortion and calls for protection of human life from conception.
+
+### [Contraception](https://babel.ac/holy/books/contradictions/contraception)
+
+Does the story of Onan settle the question of birth control?
+
+**Old Testament** · Onan avoids fathering a child for his dead brother with Tamar. The narrator connects his action with his refusal to provide an heir. [Genesis 38:8–10](https://bible.usccb.org/bible/genesis/38)
+
+**New Testament** · Paul allows a couple to abstain temporarily by mutual agreement for prayer and urges them to come together again. [1 Corinthians 7:3–5](https://bible.usccb.org/bible/1corinthians/7)
+
+**Babel** · Paul discusses the couple’s consent and the purpose of abstinence. Neither passage directly evaluates modern contraceptive methods. Applying Onan’s case to every couple requires an additional argument.
+
+[Catechism §2368–2370](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/iii_the_love_of_husband_and_wife.index.html) · The Catechism permits periodic abstinence and rejects deliberate attempts to prevent conception before, during or after a sexual act.
+
+### [Sex before marriage](https://babel.ac/holy/books/contradictions/premarital-sex)
+
+Does Paul relax the earlier expectations about sex and marriage?
+
+**Old Testament** · Exodus addresses a man who seduces an unbetrothed virgin. He owes a marriage payment even if her father refuses the marriage. [Exodus 22:15–16](https://bible.usccb.org/bible/exodus/22)
+
+**New Testament** · Paul advises unmarried people and widows to marry if they cannot exercise self-control. Other passages urge sexual restraint and fidelity in marriage. [1 Corinthians 7:8–9](https://bible.usccb.org/bible/1corinthians/7) · [1 Thessalonians 4:3–5](https://bible.usccb.org/bible/1thessalonians/4) · [Hebrews 13:4](https://bible.usccb.org/bible/hebrews/13)
+
+**Babel** · The earlier law regulates the consequences of one case. The letters give moral counsel without prescribing that payment. They give no explicit permission for premarital sex.
+
+[Catechism §2353](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/ii_the_vocation_to_chastity.index.html) · The Catechism explicitly places sexual intercourse outside marriage among offenses against chastity.
+
+### [Divorce and remarriage](https://babel.ac/holy/books/contradictions/divorce)
+
+Does Jesus narrow the divorce rule attributed to Moses?
+
+**Old Testament** · The law assumes a husband can issue a certificate of divorce. It limits his ability to take the woman back after another marriage. [Deuteronomy 24:1–4](https://bible.usccb.org/bible/deuteronomy/24)
+
+**New Testament** · Jesus identifies divorce as a concession to human stubbornness. Mark calls remarriage after divorce adultery. Matthew includes an exception whose meaning is debated. [Mark 10:2–12](https://bible.usccb.org/bible/mark/10) · [Matthew 19:3–9](https://bible.usccb.org/bible/matthew/19)
+
+**Babel** · Jesus explicitly challenges the earlier permission. Mark and Matthew also differ in how they state the new limit, which matters when applying it to a particular marriage.
+
+### [Adultery and punishment](https://babel.ac/holy/books/contradictions/adultery)
+
+Does Jesus set aside the death penalty for adultery?
+
+**Old Testament** · Leviticus prescribes death for both parties to adultery. [Leviticus 20:10](https://bible.usccb.org/bible/leviticus/20)
+
+**New Testament** · The accusers bring only the woman. Jesus challenges the sinless to cast the first stone. Once they leave, he declines to condemn her and tells her to leave sin behind. [John 8:1–11](https://bible.usccb.org/bible/john/8)
+
+**Babel** · The outcome differs sharply from the penalty. The story gives no general repeal of the law. The NABRE note also identifies this episode as absent from the earliest Greek manuscripts of John.
+
+### [Interfaith marriage](https://babel.ac/holy/books/contradictions/interfaith-marriage)
+
+Should a believer leave a spouse from outside the community?
+
+**Old Testament** · After the exile, Ezra’s community proposes sending away foreign wives and their children as part of renewing the covenant. [Ezra 10:2–5](https://bible.usccb.org/bible/ezra/10) · [Ezra 10:10–12](https://bible.usccb.org/bible/ezra/10)
+
+**New Testament** · Paul tells a Christian to stay with an unbelieving spouse who is willing to live together. [1 Corinthians 7:12–16](https://bible.usccb.org/bible/1corinthians/7)
+
+**Babel** · One community calls for separation and the other counsels staying. Foreign origin in Ezra and religious belief in Corinth are different criteria, so the two cases overlap only partly.
+
+### [Polygamy](https://babel.ac/holy/books/contradictions/polygamy)
+
+Does a law about two wives conflict with a two-person marriage ideal?
+
+**Old Testament** · If a man has two wives, the law protects the firstborn’s inheritance even when his mother is the less favored wife. [Deuteronomy 21:15–17](https://bible.usccb.org/bible/deuteronomy/21)
+
+**New Testament** · Jesus speaks of two becoming one when debating divorce. First Timothy gives marriage requirements for a church overseer. [Mark 10:6–9](https://bible.usccb.org/bible/mark/10) · [1 Timothy 3:2](https://bible.usccb.org/bible/1timothy/3)
+
+**Babel** · The inheritance rule assumes a household already exists. The later texts describe an ideal and eligibility for office. Neither directly revises the firstborn’s rights.
+
+### [Gender identity](https://babel.ac/holy/books/contradictions/gender-identity)
+
+Do clothing rules and equality in baptism address the same issue?
+
+**Old Testament** · Genesis uses male and female language for creation. Deuteronomy forbids wearing clothing associated with the other sex. [Genesis 1:27](https://bible.usccb.org/bible/genesis/1) · [Deuteronomy 22:5](https://bible.usccb.org/bible/deuteronomy/22)
+
+**New Testament** · Paul describes baptized people as united in Christ across distinctions of sex, social status and ancestry. [Galatians 3:26–29](https://bible.usccb.org/bible/galatians/3)
+
+**Babel** · Paul discusses who belongs and inherits the promise. He gives no ruling on the clothing law here. Neither text directly addresses the modern concept of transgender identity.
+
+### [Women in leadership](https://babel.ac/holy/books/contradictions/women-leaders)
+
+Can women speak and exercise authority?
+
+**Old Testament** · Deborah is a prophet and judge. Israelites come to her to resolve disputes. [Judges 4:4–5](https://bible.usccb.org/bible/judges/4)
+
+**New Testament** · First Corinthians assumes women pray and prophesy. First Timothy restricts women teaching or exercising authority over men. [1 Corinthians 11:5](https://bible.usccb.org/bible/1corinthians/11) · [1 Timothy 2:11–12](https://bible.usccb.org/bible/1timothy/2)
+
+**Babel** · Even the New Testament gives different examples. Prophecy, judging Israel and teaching in a congregation are distinct roles. Readers disagree on how broadly the restriction applies.
+
+### [Slavery](https://babel.ac/holy/books/contradictions/slavery)
+
+Does the New Testament abolish slavery?
+
+**Old Testament** · Leviticus allows Israelites to acquire enslaved people from other nations and pass them to their children as property. [Leviticus 25:44–46](https://bible.usccb.org/bible/leviticus/25)
+
+**New Testament** · Paul asks Philemon to welcome Onesimus as a brother. Galatians affirms unity in Christ. Ephesians still directs enslaved people to obey and tells masters to stop threatening them. [Philemon 1:15–16](https://bible.usccb.org/bible/philemon/1) · [Galatians 3:28](https://bible.usccb.org/bible/galatians/3) · [Ephesians 6:5–9](https://bible.usccb.org/bible/ephesians/6)
+
+**Babel** · Spiritual equality sits alongside instructions that assume slavery continues. These passages never order a general emancipation.
+
+### [Racism and ethnicity](https://babel.ac/holy/books/contradictions/ethnicity)
+
+Does a person’s origin determine their standing before God?
+
+**Old Testament** · God judges impartially and cares for the foreign resident. Israel must love that person too. [Deuteronomy 10:17–19](https://bible.usccb.org/bible/deuteronomy/10)
+
+**New Testament** · Speaking in the home of a Roman officer, Peter says that God shows no favoritism among nations. Paul speaks of unity between Jews and Greeks. [Acts 10:34–35](https://bible.usccb.org/bible/acts/10) · [Galatians 3:26–29](https://bible.usccb.org/bible/galatians/3)
+
+**Babel** · The later passages extend an existing principle of impartiality. Ancient categories of nation and ancestry do not map neatly onto modern ideas of race.
+
+### [Immigration](https://babel.ac/holy/books/contradictions/migration)
+
+Does welcoming strangers begin in the Gospels?
+
+**Old Testament** · Leviticus tells Israel to treat a resident foreigner like a native and to remember its own experience in Egypt. [Leviticus 19:33–34](https://bible.usccb.org/bible/leviticus/19)
+
+**New Testament** · In the judgment scene, the king identifies himself with those who needed food, shelter and welcome. [Matthew 25:35–40](https://bible.usccb.org/bible/matthew/25)
+
+**Babel** · Both value hospitality. The Gospel changes the reason given for it. Neither passage sets a modern border or visa policy.
+
+### [Death penalty](https://babel.ac/holy/books/contradictions/death-penalty)
+
+Does the New Testament prohibit executions?
+
+**Old Testament** · In the covenant with Noah, shedding human blood carries the prospect of death at human hands. The text invokes the image of God. [Genesis 9:5–6](https://bible.usccb.org/bible/genesis/9)
+
+**New Testament** · Paul forbids private revenge. In the next chapter he describes a governing authority that bears a sword to punish wrongdoing. [Romans 12:17–21](https://bible.usccb.org/bible/romans/12) · [Romans 13:1–4](https://bible.usccb.org/bible/romans/13)
+
+**Babel** · Paul distinguishes personal conduct from public authority. The sword passage neither commands executions nor announces a general ban.
+
+[Catechism §2267](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/08/02/180802a.html) · In 2018 the Church revised this paragraph to declare the death penalty inadmissible and support its abolition worldwide.
+
+### [Retaliation](https://babel.ac/holy/books/contradictions/retaliation)
+
+Does turning the other cheek reverse an eye for an eye?
+
+**Old Testament** · A law about injuries sets out a scale of consequences corresponding to the harm done. [Exodus 21:22–25](https://bible.usccb.org/bible/exodus/21)
+
+**New Testament** · Jesus cites the rule, then tells listeners to turn the other cheek, give more than a lawsuit demands and go an extra mile. [Matthew 5:38–42](https://bible.usccb.org/bible/matthew/5)
+
+**Babel** · Jesus calls for a personal response that goes beyond proportionate repayment. Whether a court must also give up proportional punishment is a separate question.
+
+### [War and peacemaking](https://babel.ac/holy/books/contradictions/war)
+
+Does loving enemies rule out going to war?
+
+**Old Testament** · Deuteronomy gives Israel instructions for battle and for approaching a city. Some commands call for the destruction of entire populations. [Deuteronomy 20:1–4](https://bible.usccb.org/bible/deuteronomy/20) · [Deuteronomy 20:10–18](https://bible.usccb.org/bible/deuteronomy/20)
+
+**New Testament** · Jesus tells disciples to love enemies and pray for persecutors. At his arrest he tells a companion to put away his sword. [Matthew 5:43–48](https://bible.usccb.org/bible/matthew/5) · [Matthew 26:51–52](https://bible.usccb.org/bible/matthew/26)
+
+**Babel** · The contrast in treatment of enemies is real. Commands to ancient Israel and instructions to disciples address different audiences. Matthew gives no complete policy for a state at war.
+
+### [Assisted dying](https://babel.ac/holy/books/contradictions/assisted-dying)
+
+Does a wish to die amount to permission to end a life?
+
+**Old Testament** · Exhausted and afraid, Elijah asks God to take his life. An angel brings him food and water for the journey. [1 Kings 19:4–8](https://bible.usccb.org/bible/1kings/19)
+
+**New Testament** · Paul weighs his desire to be with Christ against the help his continued life could give his community. [Philippians 1:20–26](https://bible.usccb.org/bible/philippians/1)
+
+**Babel** · Both speakers express deeply personal wishes. Neither passage gives instructions about medical assistance in dying or ending treatment.
+
+[Catechism §2276–2279](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html) · The Catechism distinguishes direct euthanasia from declining disproportionate treatment and providing comfort care.
+
+### [Wealth and poverty](https://babel.ac/holy/books/contradictions/poverty)
+
+Does the persistence of poverty excuse inaction?
+
+**Old Testament** · The text expects poverty to persist and makes that a reason to lend generously to people in need. [Deuteronomy 15:7–11](https://bible.usccb.org/bible/deuteronomy/15)
+
+**New Testament** · Jesus tells of a man who hoards a surplus and then dies. Another scene measures care by whether hungry people were fed. [Luke 12:15–21](https://bible.usccb.org/bible/luke/12) · [Matthew 25:35–40](https://bible.usccb.org/bible/matthew/25)
+
+**Babel** · The legal duty and the parables both press those with resources to respond. They leave the design of public assistance open.
+
+### [Workers’ pay](https://babel.ac/holy/books/contradictions/workers)
+
+Does delaying wages still count as injustice?
+
+**Old Testament** · Workers who depend on the day’s earnings must receive their pay before sundown. [Leviticus 19:13](https://bible.usccb.org/bible/leviticus/19) · [Deuteronomy 24:14–15](https://bible.usccb.org/bible/deuteronomy/24)
+
+**New Testament** · James accuses rich landowners of withholding harvest workers’ pay and says their cries have reached God. [James 5:1–6](https://bible.usccb.org/bible/james/5)
+
+**Babel** · The letter condemns the same abuse without restating the payment deadline. It does not set a wage amount.
+
+### [Loans and interest](https://babel.ac/holy/books/contradictions/interest)
+
+Who deserves a loan without an expected return?
+
+**Old Testament** · Deuteronomy prohibits charging interest to a fellow Israelite but allows it when lending to a foreigner. [Deuteronomy 23:20–21](https://bible.usccb.org/bible/deuteronomy/23)
+
+**New Testament** · Jesus asks listeners to lend without counting on repayment, even in the context of loving enemies. [Luke 6:32–35](https://bible.usccb.org/bible/luke/6)
+
+**Babel** · The teaching widens generosity beyond one’s own group and goes beyond interest to repayment itself. It gives no rate for a commercial loan.
+
+### [Taxes](https://babel.ac/holy/books/contradictions/taxes)
+
+Is warning against royal taxes the same as opposing payment?
+
+**Old Testament** · Samuel warns the people that a king will take a tenth of their harvests and flocks and demand their labor. [1 Samuel 8:10–18](https://bible.usccb.org/bible/1samuel/8)
+
+**New Testament** · Asked about the Roman tax, Jesus distinguishes what belongs to Caesar from what belongs to God. Paul explicitly calls for taxes owed to be paid. [Mark 12:13–17](https://bible.usccb.org/bible/mark/12) · [Romans 13:6–7](https://bible.usccb.org/bible/romans/13)
+
+**Babel** · Samuel describes the cost of choosing a king. Paul addresses obligations under an existing government. Neither sets a universal tax rate.
+
+### [Alcohol](https://babel.ac/holy/books/contradictions/alcohol)
+
+Does the wine at Cana contradict warnings about drinking?
+
+**Old Testament** · Proverbs describes the injuries, confusion and repeated craving of a person lingering over wine. [Proverbs 23:29–35](https://bible.usccb.org/bible/proverbs/23)
+
+**New Testament** · John tells of Jesus providing wine at a wedding. Ephesians warns against getting drunk on wine. [John 2:1–11](https://bible.usccb.org/bible/john/2) · [Ephesians 5:18](https://bible.usccb.org/bible/ephesians/5)
+
+**Babel** · Providing wine at a celebration can coexist with a warning against intoxication. Neither story sets a safe quantity.
+
+### [Oaths](https://babel.ac/holy/books/contradictions/oaths)
+
+Should a person keep an oath or avoid making it?
+
+**Old Testament** · Numbers makes a vow or sworn pledge binding on the person who makes it. [Numbers 30:3](https://bible.usccb.org/bible/numbers/30)
+
+**New Testament** · Jesus tells hearers to avoid swearing oaths and speak plainly. James repeats that instruction. [Matthew 5:33–37](https://bible.usccb.org/bible/matthew/5) · [James 5:12](https://bible.usccb.org/bible/james/5)
+
+**Babel** · The later instruction changes the expected practice while preserving the demand for honesty. It does not give permission to break a promise.
+
+### [Food restrictions](https://babel.ac/holy/books/contradictions/food)
+
+Can Christians eat what Leviticus calls unclean?
+
+**Old Testament** · Leviticus tells Israelites to avoid eating certain animals, including pigs. [Leviticus 11:4–8](https://bible.usccb.org/bible/leviticus/11)
+
+**New Testament** · In the NABRE, Mark interprets Jesus’ words about defilement as declaring all foods clean. Acts still asks Gentile believers to avoid blood, strangled animals and food offered to idols. [Mark 7:14–23](https://bible.usccb.org/bible/mark/7) · [Acts 15:28–29](https://bible.usccb.org/bible/acts/15)
+
+**Babel** · Mark’s conclusion conflicts with continuing the same food classification. Acts preserves specific limits for Gentile communities. Even within the New Testament the practical advice varies.
+
+### [Circumcision](https://babel.ac/holy/books/contradictions/circumcision)
+
+Must every male convert be circumcised?
+
+**Old Testament** · The covenant with Abraham requires circumcision for the males of his household, including those born elsewhere and purchased. [Genesis 17:9–14](https://bible.usccb.org/bible/genesis/17)
+
+**New Testament** · The Jerusalem meeting considers whether Gentiles must undergo circumcision to be saved. Its letter gives other requirements and leaves circumcision out. [Acts 15:1–11](https://bible.usccb.org/bible/acts/15) · [Acts 15:22–29](https://bible.usccb.org/bible/acts/15)
+
+**Babel** · The decision removes a proposed requirement for Gentile converts. It does not tell Jewish families to stop circumcising their sons.
+
+### [Sabbath observance](https://babel.ac/holy/books/contradictions/sabbath)
+
+Did Jesus abolish the Sabbath?
+
+**Old Testament** · Exodus makes Sabbath rest a sign of the covenant with Israel and prescribes severe penalties for working that day. [Exodus 31:12–17](https://bible.usccb.org/bible/exodus/31)
+
+**New Testament** · Jesus defends his disciples for picking grain on the Sabbath by appealing to human need. Paul allows believers to differ over which days they honor. [Mark 2:23–28](https://bible.usccb.org/bible/mark/2) · [Romans 14:5–6](https://bible.usccb.org/bible/romans/14)
+
+**Babel** · Mark disputes how to observe the day. Romans leaves the days unnamed. Neither passage explicitly replaces Saturday with Sunday.
+
+### [Animal sacrifice](https://babel.ac/holy/books/contradictions/sacrifice)
+
+Must sacrifices for sin be repeated?
+
+**Old Testament** · Leviticus prescribes an annual rite of atonement for Israel, with the priest making atonement for the people and sanctuary. [Leviticus 16:29–34](https://bible.usccb.org/bible/leviticus/16)
+
+**New Testament** · Hebrews contrasts repeated sacrifices with Jesus’ single offering and argues that forgiveness ends the need for another offering for sin. [Hebrews 10:1–18](https://bible.usccb.org/bible/hebrews/10)
+
+**Babel** · Hebrews explicitly gives Christians a new account of atonement. That theological claim speaks for the letter’s community and does not describe how Judaism understands its own rites.
+
+### [Exclusion and baptism](https://babel.ac/holy/books/contradictions/belonging)
+
+Who can enter the religious community?
+
+**Old Testament** · Deuteronomy excludes men with specified genital injuries from the assembly. Isaiah already promises a lasting place to eunuchs who keep the covenant. [Deuteronomy 23:2](https://bible.usccb.org/bible/deuteronomy/23) · [Isaiah 56:3–5](https://bible.usccb.org/bible/isaiah/56)
+
+**New Testament** · Philip explains Scripture to an Ethiopian court official identified as a eunuch and baptizes him on the journey. [Acts 8:26–39](https://bible.usccb.org/bible/acts/8)
+
+**Babel** · The movement toward inclusion begins within the Old Testament itself. Baptism and membership in Israel’s assembly are different institutions. Acts gives no account of the official’s anatomy.
 
 ## Interpretation
 
@@ -3795,6 +4117,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/collections.json](data/collections.json)
 - [data/constitutional-codes.json](data/constitutional-codes.json)
 - [data/constitutional-series.json](data/constitutional-series.json)
+- [data/contradictions.json](data/contradictions.json)
 - [data/curia.json](data/curia.json)
 - [data/dialogue-times.json](data/dialogue-times.json)
 - [data/east.json](data/east.json)

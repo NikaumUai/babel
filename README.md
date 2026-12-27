@@ -34,6 +34,8 @@ Our translation research follows seven concepts across 20 passages. The manuscri
 
 [Dispute](https://babel.ac/holy/books/dispute) compares the 73-book Catholic canon with the 66-book Protestant canon. Explore the seven disputed books and the longer versions of Esther and Daniel, then follow the [sources](manuscripts.md#the-disputed-books) from early Greek manuscripts to later printing decisions.
 
+[Contradictions](https://babel.ac/holy/books/contradictions) places Old and New Testament passages side by side on questions such as [abortion](https://babel.ac/holy/books/contradictions/abortion), [divorce](https://babel.ac/holy/books/contradictions/divorce) and [slavery](https://babel.ac/holy/books/contradictions/slavery). Compare the wording in the linked chapters, Babel’s assessment and, where cited, later Catholic teaching. [Passages and method](manuscripts.md#contradictions-by-topic)
+
 The [Authors index](https://babel.ac/holy/authors) under Books separates traditional attributions from what each of the 73 books says about itself and how researchers assess the evidence.
 
 The [Interpretations view](https://babel.ac/holy/interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes.

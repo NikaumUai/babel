@@ -132,7 +132,7 @@ let concept = Object.hasOwn(texts(), startTopic) ? startTopic : "hell",
 const rows = () => db.passages.filter((p) => p.concept === concept);
 const page = () => {
   const [section, view] = Site.parts();
-  if (section === "books" && view === "dispute") return "dispute";
+  if (section === "books" && ["dispute", "contradictions"].includes(view)) return view;
   return section || "translations";
 };
 const refs = (sources) =>
@@ -215,13 +215,14 @@ function editionLink(ed) {
 function subviews(books, key) {
   const author = page() === "authors",
     dispute = page() === "dispute",
+    contradictions = page() === "contradictions",
     reading = page() === "interpret";
   const choices = books
     ? [
         [
           (author || dispute) && key ? "books/catholic/" + key : "books",
           T("Timeline", "Cronologia"),
-          !author && !dispute,
+          !author && !dispute && !contradictions,
         ],
         [
           author || !key ? "authors" : "authors/" + key,
@@ -232,6 +233,11 @@ function subviews(books, key) {
           CanonDispute.path(dispute ? null : key),
           T("Dispute", "Disputa"),
           dispute,
+        ],
+        [
+          "books/contradictions",
+          T("Contradictions", "Contradições"),
+          contradictions,
         ],
       ]
     : [
@@ -254,7 +260,7 @@ function headerHTML() {
     sources: T("Sources", "Fontes"),
   };
   const current =
-    page() === "authors" || page() === "dispute"
+    ["authors", "dispute", "contradictions"].includes(page())
       ? "books"
       : page() === "interpret"
         ? "connections"
@@ -1389,6 +1395,7 @@ function pageHTML() {
         connections: ConnectionMap.pageHTML,
         authors: Authorship.html,
         dispute: CanonDispute.html,
+        contradictions: Contradictions.html,
         interpret: Interpret.html,
         prayers: Church.prayers,
         religions: Religions.html,
@@ -1425,6 +1432,7 @@ function applyRoute() {
 function render() {
   applyRoute();
   MassAudio.stop();
+  const topicState = Contradictions.state();
   const authorState = $(".author-list")
     ? { query: $("#find-author").value, y: $(".author-list").scrollTop }
     : null;
@@ -1446,6 +1454,7 @@ function render() {
   if (page() === "religions") Religions.bind();
   if (page() === "homily") Liturgy.bind();
   if (page() === "authors") Authorship.bind(authorState);
+  if (page() === "contradictions") Contradictions.bind(topicState);
   if (page() === "books") {
     bindBookTrail();
     const next = $(".book-scroll");

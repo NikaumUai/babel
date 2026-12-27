@@ -91,12 +91,13 @@ const {
   sections,
   Organization,
   Interpret,
+  Contradictions,
   headerHTML,
   pageHTML,
   applyRoute,
   metadata,
 } = run(
-  "({db,Site,sections,Organization,Interpret,headerHTML,pageHTML,applyRoute,metadata})",
+  "({db,Site,sections,Organization,Interpret,Contradictions,headerHTML,pageHTML,applyRoute,metadata})",
 );
 assert.equal(Site.origin, location.origin, "Canonical origin differs from the Worker domain");
 assert(read("public/llms.txt").includes(Site.origin + "/sitemap.xml"));
@@ -119,6 +120,7 @@ for (const key of Object.keys(env.window.Constitutions))
 for (const key of Object.keys(db.lexicon)) add(Site.topic(key));
 for (const w of db.witnesses) add(Site.witness(w.id));
 for (const key of Object.keys(db.authors)) add("/holy/authors/" + key);
+for (const key of Object.keys(db.contradictions)) add(Contradictions.path(key));
 for (const [code, set] of Object.entries(db.collections.sets)) {
   const base = "/holy/books/" + code;
   add(base);

@@ -49,18 +49,36 @@ const CanonDispute = (() => {
 
   function group(items, active) {
     return Object.entries(items)
-      .map(
-        ([key, item]) =>
-          `<details class="canon-book" id="canon-${key}" ${active === key ? "open" : ""}>
-        <summary><strong>${tr(db["books-ot"][key])}</strong><span>${tr(item.heading)}</span>${arrow}</summary>
+      .map(([key, item]) => {
+        const dates = item.setting && db["book-dates"][key];
+        const copy =
+          dates &&
+          db["book-evidence"].events.find(
+            (e) => e.kind === "copy" && e.books.includes(key),
+          );
+        const sources = [
+          ...item.sources,
+          ...(dates?.sources || []),
+          ...(copy?.sources || []),
+        ];
+        const unique = [
+          ...new Map(sources.map((s) => [s.url.split("?bk=")[0], s])).values(),
+        ];
+        const summary = dates
+          ? `<span>${tr(item.setting)}</span><span>${item.circa ? "c. " + years([item.circa]) : years(dates.range)}</span>`
+          : `<span>${tr(item.heading)}</span>`;
+        return `<details class="canon-book" id="canon-${key}" ${active === key ? "open" : ""}>
+        <summary class="${dates ? "canon-dated" : ""}"><strong>${tr(db["books-ot"][key])}</strong>${summary}${arrow}</summary>
+        ${dates ? `<p>${tr(dates)}</p><h4>${tr(item.heading)}</h4>` : ""}
         <p>${tr(item)}</p>
+        ${copy ? `<p>${tr(copy)}</p>` : ""}
         <div class="canon-links">
           <a href="/holy/books/catholic/${key}">${T("Book timeline", "Cronologia")} →</a>
           <a href="/holy/authors/${key}">${T("Authorship", "Autoria")} →</a>
         </div>
-        ${citations(item)}
-      </details>`,
-      )
+        ${citations({ sources: unique })}
+      </details>`;
+      })
       .join("");
   }
 
@@ -85,6 +103,8 @@ const CanonDispute = (() => {
       <div class="canon-grid canon-body">
         <div>
           <h3>${T("Seven disputed books", "Sete livros em disputa")}</h3>
+          <p>${T("Most were written before Jesus was born. Wisdom could fall on either side of his birth. The date for Baruch covers chapters 1–5, and later editing is possible.", "A maioria foi escrita antes do nascimento de Jesus. Sabedoria pode ser anterior ou posterior a ele. A data de Baruc vale para os capítulos 1–5, com possíveis revisões posteriores.")}</p>
+          <div class="canon-dated canon-labels"><span>${T("Book", "Livro")}</span><span>${T("Setting or voice", "Época ou voz")}</span><span>${T("Est. writing date", "Redação estimada")}</span></div>
           ${group(books, key)}
           <h3>${T("Two longer versions", "Duas versões mais longas")}</h3>
           <p>${T("Both lists include these books. The Catholic versions contain additional passages preserved in Greek.", "As duas listas incluem estes livros. As versões católicas trazem trechos adicionais preservados em grego.")}</p>

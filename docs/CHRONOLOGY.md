@@ -4,6 +4,10 @@
 
 When did a book enter the Bible? A work could circulate for centuries before a community recorded its status in a surviving list. Even the boundaries of a work can change. One tradition counts Samuel as a single book, another as two. The project keeps three questions separate.
 
+## When does the story take place?
+
+[Dispute](https://babel.ac/holy/books/dispute) pairs the setting or literary voice with an estimate for composition. The Assyrian setting of Tobit, its proposed writing date and the handwriting of Qumran copy 4Q196 answer different questions. A surviving copy shows that a version existed by the time the scribe wrote it. Judith combines incompatible historical details. Wisdom adopts Solomon’s voice, and Sirach presents a teacher addressing his own time. The dates for the Greek additions to Esther and Daniel are considered separately from the dates of the underlying books.
+
 ## When did the text take shape?
 
 The [composition records](../data/book-dates.json) follow one proposal or a range of proposals per work. Each record gives the reasoning and the sources. A reference to a historical event, a loanword or the use of an earlier text may constrain the date of a passage. Editors could incorporate older material or update it later. The event described in a narrative can predate the act of writing by centuries.

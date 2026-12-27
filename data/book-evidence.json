@@ -273,6 +273,53 @@
     },
     {
       "books": [
+        "sir"
+      ],
+      "range": [
+        -100,
+        -1
+      ],
+      "kind": "copy",
+      "date": {
+        "en": "1st century BC",
+        "pt": "Século I AC"
+      },
+      "en": "A Hebrew scroll from Masada preserves parts of Sirach 39–44. Its handwriting places this copy in the first century BC.",
+      "pt": "Um rolo hebraico de Massada preserva partes de Eclesiástico 39–44. A escrita situa a cópia no século I AC.",
+      "sources": [
+        {
+          "title": "Masada · UNESCO nomination dossier, Ben-Sira, p. 983",
+          "url": "https://whc.unesco.org/uploads/nominations/1040.pdf#page=117"
+        }
+      ]
+    },
+    {
+      "books": [
+        "tob"
+      ],
+      "range": [
+        -50
+      ],
+      "kind": "copy",
+      "date": {
+        "en": "c. 50 BC",
+        "pt": "c. 50 AC"
+      },
+      "en": "Qumran papyrus 4Q196 preserves Tobit in Aramaic. Joseph Fitzmyer dated the handwriting to about 50 BC. This shows that the text already circulated by then.",
+      "pt": "O papiro 4Q196 de Qumran preserva Tobias em aramaico. Joseph Fitzmyer datou a escrita por volta de 50 AC. Isso indica que o texto já circulava nessa época.",
+      "sources": [
+        {
+          "title": "Israel Antiquities Authority · 4Q196",
+          "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q196-1?locale=en_US"
+        },
+        {
+          "title": "The Book of Tobit · Introduction, p. 30, A1 (4Q196)",
+          "url": "https://api.pageplace.de/preview/DT0400.9783110897029_A21695458/preview-9783110897029_A21695458.pdf#page=42"
+        }
+      ]
+    },
+    {
+      "books": [
         "jonah",
         "mic",
         "nah",

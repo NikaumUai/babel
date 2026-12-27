@@ -199,6 +199,11 @@ def catalog():
     def dispute_entry(label, row):
         add("**"+label+"** · "+row["en"]+"\n\n"+" · ".join(link(s["title"],s["url"]) for s in row["sources"]))
     dispute_entry(dispute["overview"]["heading"]["en"], dispute["overview"])
+    dates = read("data/book-dates.json")
+    comparison = ["| Book | Setting or voice | Estimated composition and evidence |", "| --- | --- | --- |"]
+    for k,row in dispute["books"].items():
+        comparison.append("| "+books[k]["en"]+" | "+row["setting"]["en"]+" | "+link(dates[k]["en"],"#dating-the-books")+" |")
+    add("\n".join(comparison))
     for group in ("books", "passages"):
         for key,row in dispute[group].items():
             dispute_entry(books[key]["en"]+" · "+row["heading"]["en"],row)
@@ -230,6 +235,25 @@ def catalog():
     add("[Approach and limitations](docs/RECEPTION.md) · [All records](data/authors.json)")
     for k,item in read("data/authors.json").items():
         add("**"+books[k]["en"]+"** · "+book_citations(item))
+    add("## Contradictions by topic")
+    add("[Compare passages](https://babel.ac/holy/books/contradictions) · [Research records in both languages](data/contradictions.json)")
+    add("We summarize the Catholic New American Bible, Revised Edition (NABRE). Links identify chapters, and references follow that edition’s verse numbers. We check whether the passages make incompatible claims about the same action, audience and circumstances. A narrative can describe conduct without prescribing it. Silence alone cannot settle a dispute. Findings are editorial readings of selected passages. Catechism references document later Catholic positions.")
+    for key,case in read("data/contradictions.json").items():
+        path = "https://babel.ac/holy/books/contradictions" + ("" if key=="homosexuality" else "/"+key)
+        add("### "+link(case["topic"]["en"], path))
+        add(case["question"]["en"])
+        for section,title in [("old","Old Testament"),("new","New Testament")]:
+            links = []
+            for verse in case[section]["verses"]:
+                book,chapter,part = verse.split(".")
+                links.append(link(books[book]["en"]+" "+chapter+":"+part, books[book]["url"].rsplit("/",1)[0]+"/"+chapter))
+            add("**"+title+"** · "+case[section]["en"]+" "+" · ".join(links))
+        add("**Babel** · "+case["reading"]["en"])
+        if case.get("sources"):
+            add(book_citations(case))
+        if "church" in case:
+            c=case["church"]
+            add(link("Catechism §"+c["paragraphs"], c["url"])+" · "+c["en"])
     add("## Interpretation")
     add("[Search, selection, votes and licenses](docs/RECEPTION.md#interpretation) · [Snapshot and adaptations](data/interpretations.json)")
     for case in read("data/interpretations.json")["cases"]:

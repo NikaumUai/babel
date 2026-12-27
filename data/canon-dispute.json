@@ -35,8 +35,8 @@
         "en": "The Dead Sea Scrolls",
         "pt": "Os Manuscritos do Mar Morto"
       },
-      "en": "At Qumran, archaeologists found fragments of four Aramaic copies and one Hebrew copy of Tobit. They closely resemble the longer Greek text in Codex Sinaiticus. A work could circulate in Hebrew and still fall outside the Jewish canon.",
-      "pt": "Em Qumran, arqueólogos encontraram fragmentos de quatro cópias em aramaico e uma em hebraico. O texto se aproxima da versão grega mais longa do Códice Sinaítico. Uma obra podia circular em hebraico e ficar fora do cânon judaico.",
+      "en": "The story opens with the Assyrian exile, centuries before the likely writing date. Fragments of four Aramaic copies and one Hebrew copy survive from Qumran.",
+      "pt": "A narrativa começa no exílio assírio, séculos antes da provável redação. Em Qumran, restaram fragmentos de quatro cópias em aramaico e uma em hebraico.",
       "sources": [
         {
           "title": "USCCB · Tobit · Introduction",
@@ -45,16 +45,24 @@
         {
           "title": "Sefaria · Tanakh",
           "url": "https://www.sefaria.org/texts/Tanakh"
+        },
+        {
+          "title": "HTS · The Book of Tobit in early Christianity",
+          "url": "https://hts.org.za/index.php/hts/article/view/6138/16616"
         }
-      ]
+      ],
+      "setting": {
+        "en": "8th c. BC",
+        "pt": "Século VIII AC"
+      }
     },
     "jdt": {
       "heading": {
         "en": "A book for new believers",
         "pt": "Leitura para novos fiéis"
       },
-      "en": "Judith survives in several early Greek Bibles, including Codex Sinaiticus. In 367 AD, Athanasius recommended it to new Christians while leaving it outside his canon. Augustine later counted it as Scripture.",
-      "pt": "Várias Bíblias gregas antigas, entre elas o Códice Sinaítico, preservam Judite. Em 367 DC, Atanásio recomendou sua leitura aos novos cristãos, mas deixou o livro fora de seu cânon. Mais tarde, Agostinho o incluiu nas Escrituras.",
+      "en": "Judith puts Nebuchadnezzar in charge of Assyria, although he ruled Babylon. It combines details from several centuries. Athanasius recommended it to new Christians. Augustine counted it as Scripture.",
+      "pt": "Judite apresenta Nabucodonosor como rei da Assíria, embora ele tenha reinado na Babilônia. O relato mistura épocas distantes. Atanásio recomendou o livro aos novos cristãos. Agostinho o incluiu nas Escrituras.",
       "sources": [
         {
           "title": "USCCB · Judith · Introduction",
@@ -72,7 +80,12 @@
           "title": "Augustine · On Christian Doctrine II.8, §§12–13",
           "url": "https://www.newadvent.org/fathers/12022.htm"
         }
-      ]
+      ],
+      "setting": {
+        "en": "Mixed eras",
+        "pt": "Épocas distintas"
+      },
+      "circa": -100
     },
     "1macc": {
       "heading": {
@@ -94,7 +107,12 @@
           "title": "Catechism of the Catholic Church · §120",
           "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html"
         }
-      ]
+      ],
+      "setting": {
+        "en": "175–134 BC",
+        "pt": "175–134 AC"
+      },
+      "circa": -100
     },
     "2macc": {
       "heading": {
@@ -119,8 +137,16 @@
         {
           "title": "Church of England · Articles of Religion, VI",
           "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion"
+        },
+        {
+          "title": "NABRE · 2 Maccabees, introduction",
+          "url": "https://www.biblegateway.com/passage/intro/?search=2+Maccabees&version=NABRE"
         }
-      ]
+      ],
+      "setting": {
+        "en": "c. 180–161 BC",
+        "pt": "c. 180–161 AC"
+      }
     },
     "wis": {
       "heading": {
@@ -138,15 +164,19 @@
           "title": "Augustine · On Christian Doctrine II.8, §§12–13",
           "url": "https://www.newadvent.org/fathers/12022.htm"
         }
-      ]
+      ],
+      "setting": {
+        "en": "Solomon’s voice",
+        "pt": "Voz de Salomão"
+      }
     },
     "sir": {
       "heading": {
         "en": "A grandson’s translation",
         "pt": "A tradução do neto"
       },
-      "en": "Ben Sira wrote in Hebrew. His grandson translated the work into Greek and added a foreword. The book appears as Ecclesiasticus in older Christian lists, distinct from Ecclesiastes, which both canons include.",
-      "pt": "Ben Sira escreveu em hebraico. Seu neto traduziu a obra para o grego e acrescentou um prólogo. O livro se chama Eclesiástico em listas cristãs antigas. É diferente de Eclesiastes, que faz parte dos dois cânones.",
+      "en": "Ben Sira taught his contemporaries in Hebrew. His grandson translated the book into Greek. Older lists call it Ecclesiasticus, distinct from Ecclesiastes.",
+      "pt": "Ben Sira ensinava seus contemporâneos em hebraico. Seu neto traduziu o livro para o grego. É o Eclesiástico das listas antigas, diferente de Eclesiastes.",
       "sources": [
         {
           "title": "USCCB · Sirach · Introduction and foreword",
@@ -160,15 +190,19 @@
           "title": "Catechism of the Catholic Church · §120",
           "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html"
         }
-      ]
+      ],
+      "setting": {
+        "en": "Ben Sira’s time",
+        "pt": "Época do autor"
+      }
     },
     "bar": {
       "heading": {
         "en": "A letter becomes a chapter",
         "pt": "Uma carta vira capítulo"
       },
-      "en": "Some Greek manuscripts transmit the Letter of Jeremiah separately. In the New American Bible it closes Baruch as chapter 6. Athanasius counted Baruch, the Letter, Jeremiah and Lamentations together as one book.",
-      "pt": "Alguns manuscritos gregos trazem a Carta de Jeremias em separado. Na New American Bible, ela encerra Baruc como capítulo 6. Atanásio contou Baruc, a Carta, Jeremias e Lamentações como um só livro.",
+      "en": "The opening places Baruch in exile in Babylon. The estimate here concerns chapters 1–5. Some researchers allow editing as late as the first century AD. The Letter of Jeremiah circulated separately before becoming chapter 6 in some Bibles.",
+      "pt": "A abertura situa Baruc no exílio na Babilônia. A estimativa aqui se refere aos capítulos 1–5. Alguns pesquisadores admitem uma redação até o século I DC. A Carta de Jeremias circulou separadamente antes de virar o capítulo 6 em algumas Bíblias.",
       "sources": [
         {
           "title": "USCCB · Baruch · Introduction",
@@ -181,8 +215,20 @@
         {
           "title": "Athanasius · Festal Letter 39, §§4–7",
           "url": "https://www.newadvent.org/fathers/2806039.htm"
+        },
+        {
+          "title": "TheTorah · Deportations to Babylon, 597 and 586 BC",
+          "url": "https://thetorah.com/article/assyrian-deportation-and-resettlement-the-story-of-samaria"
+        },
+        {
+          "title": "1 Baruch · Date and place of composition, p. 3",
+          "url": "https://cpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/c/1118/files/2015/09/1-Baruch-1g3i9n1.pdf#page=3"
         }
-      ]
+      ],
+      "setting": {
+        "en": "6th c. BC",
+        "pt": "Século VI AC"
+      }
     }
   },
   "passages": {
@@ -191,8 +237,8 @@
         "en": "Esther’s prayer",
         "pt": "A oração de Ester"
       },
-      "en": "The Hebrew story never names God. The Greek version adds six sections, including prayers by Mordecai and Esther before she faces the king. In the New American Bible these prayers follow Esther 4:17.",
-      "pt": "O relato hebraico não menciona Deus. A versão grega acrescenta seis seções, entre elas as orações de Mardoqueu e Ester antes de ela se apresentar ao rei. Na New American Bible, essas orações vêm depois de Ester 4,17.",
+      "en": "The Hebrew story never names God. The Greek version adds six sections, including prayers by Mordecai and Esther before she faces the king. In the New American Bible these prayers follow Esther 4:17. The story takes place at the Persian court. Scholars have dated additions B and E anywhere from the second century BC to the first century AD.",
+      "pt": "O relato hebraico não menciona Deus. A versão grega acrescenta seis seções, entre elas as orações de Mardoqueu e Ester antes de ela se apresentar ao rei. Na New American Bible, essas orações vêm depois de Ester 4,17. A história se passa na corte persa. As datas propostas para os acréscimos B e E vão do século II AC ao século I DC.",
       "sources": [
         {
           "title": "USCCB · Esther · Introduction",
@@ -205,6 +251,10 @@
         {
           "title": "Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon",
           "url": "https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2"
+        },
+        {
+          "title": "N. Domazakis · Dating additions B and E, Journal for the Study of Judaism (2021)",
+          "url": "https://portal.research.lu.se/en/publications/on-the-date-of-composition-of-additions-b-and-e-to-lxx-esther/"
         }
       ]
     },
@@ -213,8 +263,8 @@
         "en": "The furnace and two stories",
         "pt": "A fornalha e dois relatos"
       },
-      "en": "The Greek version adds the Prayer of Azariah and the Song of the Three in the furnace. In the New American Bible these appear at Daniel 3:24–90. Susanna and Bel and the Dragon form chapters 13 and 14.",
-      "pt": "A versão grega acrescenta a oração de Azarias e o cântico dos três jovens na fornalha. Na New American Bible, esses trechos aparecem em Daniel 3,24–90. A história de Susana e a de Bel e o dragão formam os capítulos 13 e 14.",
+      "en": "The Greek version adds the Prayer of Azariah and the Song of the Three in the furnace. In the New American Bible these appear at Daniel 3:24–90. Susanna and Bel and the Dragon form chapters 13 and 14. The stories are set in Babylon. The earliest Greek translation is often dated to the late second century BC. Each addition has its own history, so that estimate cannot date them all.",
+      "pt": "A versão grega acrescenta a oração de Azarias e o cântico dos três jovens na fornalha. Na New American Bible, esses trechos aparecem em Daniel 3,24–90. A história de Susana e a de Bel e o dragão formam os capítulos 13 e 14. As histórias se passam na Babilônia. A primeira tradução grega costuma ser datada do fim do século II AC. Cada acréscimo tem uma história própria, e essa estimativa não vale para todos.",
       "sources": [
         {
           "title": "USCCB · Daniel 3:24–90",
@@ -231,6 +281,10 @@
         {
           "title": "Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon",
           "url": "https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2"
+        },
+        {
+          "title": "The Bible and Interpretation · Daniel in Greek",
+          "url": "https://bibleinterp.arizona.edu/articles/redating-dead-sea-scrolls-and-book-daniel"
         }
       ]
     }
