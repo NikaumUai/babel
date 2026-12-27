@@ -28,6 +28,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       ["/holy/translations/christ", "Christ"],
       ["/holy/books/catholic/dan", "Daniel"],
       ["/holy/authors/rom", "Paul"],
+      ["/holy/books/dispute", "Council of Florence"],
       ["/holy/religions", "Qafzeh"],
       ["/holy/religions/orthodox", "Constantinople"],
       ["/holy/religions/restoration", "Joseph Smith"],
@@ -188,6 +189,64 @@ fs.mkdirSync("raw/review", { recursive: true });
       await check("/holy/authors/dan");
       await p.reload();
       await check("/holy/authors/dan");
+      const dispute = "/holy/books/dispute";
+      await p.click('.section-switch a[href$="dispute?book=dan"]');
+      await check(dispute);
+      await p.waitForSelector("#canon-dan[open]");
+      assert(
+        await p
+          .locator("#canon-dan")
+          .evaluate((el) => el.getBoundingClientRect().top < innerHeight),
+      );
+      await p.reload();
+      await check(dispute);
+      await p.waitForSelector("#canon-dan[open]");
+      await p.click('#canon-dan a[href^="/holy/books/"]');
+      await check("/holy/books/catholic/dan");
+      await p.click('.section-switch a[href$="dispute?book=dan"]');
+      await check(dispute);
+      await p.click(".section-switch a[aria-current]");
+      await check(dispute);
+      assert.equal(new URL(p.url()).searchParams.get("book"), null);
+      assert.equal(await p.locator(".canon-book").count(), 9);
+      assert.equal(await p.locator(".canon-history li").count(), 11);
+      assert.deepEqual(
+        await p.locator(".canon-shelf strong").allTextContents(),
+        ["73", "66"],
+      );
+      assert.deepEqual(
+        await p
+          .locator(".canon-spines")
+          .evaluateAll((rows) =>
+            rows.map(
+              (row) => row.querySelectorAll("span:not(.canon-gap) i").length,
+            ),
+          ),
+        [73, 66],
+      );
+      assert.equal(
+        await p.locator(".section-switch a[aria-current]").textContent(),
+        lang === "en" ? "Dispute" : "Disputa",
+      );
+      await shot("dispute");
+      await p.click("#canon-2macc > summary");
+      await p.click("#canon-2macc .citations summary");
+      assert(
+        await p.locator('#canon-2macc a[href$="/2maccabees/12"]').isVisible(),
+      );
+      await p.click('#canon-2macc a[href^="/holy/authors/"]');
+      await check("/holy/authors/2macc");
+      await p.goBack();
+      await check(dispute);
+      if (width <= 800) {
+        await p.click(".canon-skip");
+        assert.equal(new URL(p.url()).hash, "#canon-history");
+        await p.waitForFunction(
+          () =>
+            document.getElementById("canon-history").getBoundingClientRect()
+              .top < 40,
+        );
+      }
       await go("/holy/church");
       await p.waitForSelector(".org-pope");
       assert.equal(

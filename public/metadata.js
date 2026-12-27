@@ -42,6 +42,10 @@ const sections = {
     "Books of the Bible and their dates",
     "Compare the Torah, Tanakh, Protestant and Catholic collections. Follow the evidence for when each book was written, copied and included.",
   ],
+  "/holy/books/dispute": [
+    "Why do Catholic Bibles have 73 books and most Protestant Bibles 66?",
+    "Compare the seven deuterocanonical books and the longer forms of Esther and Daniel. Trace how councils, reformers and publishers treated the Apocrypha.",
+  ],
   "/holy/authors": [
     "Who wrote the books of the Bible?",
     "Compare traditional authorship with textual clues and scholarly proposals for 73 biblical books, with sources for each assessment.",

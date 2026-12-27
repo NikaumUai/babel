@@ -26,9 +26,17 @@ document.addEventListener("pointerover", (e) => {
       ),
     );
 });
+function showDisputedBook() {
+  const book = $(".canon-book[open]");
+  if (!book) return false;
+  book.scrollIntoView({ block: "center" });
+  book.querySelector("summary").focus({ preventScroll: true });
+  return true;
+}
 function onPageChange(previous) {
   Site.remember?.();
   render();
+  if (page() === "dispute" && showDisputedBook()) return;
   if (page() === "authors" && Site.parts()[1]) {
     if (innerWidth <= 700) $("#author-detail").scrollIntoView();
     else if (previous[0] !== "authors") window.scrollTo(0, 0);
@@ -64,6 +72,7 @@ document.fonts.ready.then(() => {
     document.getElementById(location.hash.slice(1))?.scrollIntoView();
     return;
   }
+  if (page() === "dispute" && !window.scrollY) showDisputedBook();
   if (
     page() === "authors" &&
     innerWidth <= 700 &&

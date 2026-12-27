@@ -465,6 +465,100 @@ The tiny Rylands fragment P52 preserves parts of John 18. Handwriting gives a br
 | [Jude](https://bible.usccb.org/bible/jude/0) | Jude draws on stories of divine judgment to warn readers about misconduct within their community. | [Jude 5 · textual note](https://www.biblegateway.com/passage/?search=Jude+5&version=NET) |
 | [Revelation](https://bible.usccb.org/bible/revelation/0) | John’s visions use symbolic images of beasts and cities to confront imperial power and imagine renewal. |  |
 
+### The disputed books
+
+[Dispute](https://babel.ac/holy/books/dispute) · [Research records](data/canon-dispute.json)
+
+**Why 73 books or 66?** · A canon is a community’s list of sacred books. Catholics look to Church tradition. The Council of Florence listed all seven disputed books in 1442 AD, before the Reformation. Many reformers followed the Hebrew Bible’s list and printed the other books separately as Apocrypha. Both canons share the same 27 New Testament books.
+
+[USCCB · Questions about the Bible](https://www.usccb.org/faq) · [Catechism of the Catholic Church · §120](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html) · [Gerald Bray · The Protestant Reformation on the Biblical Canon and the Apocrypha](https://academic.oup.com/edited-volume/58970/chapter-abstract/494427922) · [Council of Florence · Session 11, 4 February 1442](https://www.papalencyclicals.net/councils/ecum17.htm) · [David deSilva · Does Your Bible Have the Apocrypha?](https://www.museumofthebible.org/events/does-your-bible-have-the-apocrypha)
+
+**Tobit · The Dead Sea Scrolls** · At Qumran, archaeologists found fragments of four Aramaic copies and one Hebrew copy of Tobit. They closely resemble the longer Greek text in Codex Sinaiticus. A work could circulate in Hebrew and still fall outside the Jewish canon.
+
+[USCCB · Tobit · Introduction](https://bible.usccb.org/bible/tobit/0) · [Sefaria · Tanakh](https://www.sefaria.org/texts/Tanakh)
+
+**Judith · A book for new believers** · Judith survives in several early Greek Bibles, including Codex Sinaiticus. In 367 AD, Athanasius recommended it to new Christians while leaving it outside his canon. Augustine later counted it as Scripture.
+
+[USCCB · Judith · Introduction](https://bible.usccb.org/bible/judith/0) · [British Library · Codex Sinaiticus, Add MS 43725, ff. 1r–199v](https://searcharchives.bl.uk/catalog/040-002169712) · [Athanasius · Festal Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm) · [Augustine · On Christian Doctrine II.8, §§12–13](https://www.newadvent.org/fathers/12022.htm)
+
+**1 Maccabees · The Temple rededicated** · Judas and his brothers call for eight days of celebration every year to mark the rededication of the altar. The surviving pages of Codex Sinaiticus include 1 and 4 Maccabees. The Catholic list includes 1 and 2.
+
+[USCCB · 1 Maccabees 4:36–59](https://bible.usccb.org/bible/1maccabees/4) · [British Library · Codex Sinaiticus, Add MS 43725, ff. 1r–199v](https://searcharchives.bl.uk/catalog/040-002169712) · [Catechism of the Catholic Church · §120](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html)
+
+**2 Maccabees · Five volumes in one** · The narrator says this book condenses five volumes by Jason of Cyrene. One episode became a point of debate over prayer for the dead. In chapter 12, Judas collects silver for a sacrifice in Jerusalem on behalf of fallen soldiers.
+
+[USCCB · 2 Maccabees 2:19–32](https://bible.usccb.org/bible/2maccabees/2) · [USCCB · 2 Maccabees 12:39–46](https://bible.usccb.org/bible/2maccabees/12) · [Catechism of the Catholic Church · §1032](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html) · [Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion)
+
+**Wisdom · Solomon’s voice** · An unnamed Jewish writer sometimes speaks as King Solomon in this Greek work. Augustine counted Wisdom as Scripture even though he doubted that Solomon wrote it. Authorship and authority were separate questions for him.
+
+[USCCB · Wisdom · Introduction](https://bible.usccb.org/bible/wisdom/0) · [Augustine · On Christian Doctrine II.8, §§12–13](https://www.newadvent.org/fathers/12022.htm)
+
+**Sirach · A grandson’s translation** · Ben Sira wrote in Hebrew. His grandson translated the work into Greek and added a foreword. The book appears as Ecclesiasticus in older Christian lists, distinct from Ecclesiastes, which both canons include.
+
+[USCCB · Sirach · Introduction and foreword](https://bible.usccb.org/bible/sirach/0) · [Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion) · [Catechism of the Catholic Church · §120](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html)
+
+**Baruch · A letter becomes a chapter** · Some Greek manuscripts transmit the Letter of Jeremiah separately. In the New American Bible it closes Baruch as chapter 6. Athanasius counted Baruch, the Letter, Jeremiah and Lamentations together as one book.
+
+[USCCB · Baruch · Introduction](https://bible.usccb.org/bible/baruch/0) · [USCCB · Baruch 6](https://bible.usccb.org/bible/baruch/6) · [Athanasius · Festal Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm)
+
+**Esther · Esther’s prayer** · The Hebrew story never names God. The Greek version adds six sections, including prayers by Mordecai and Esther before she faces the king. In the New American Bible these prayers follow Esther 4:17.
+
+[USCCB · Esther · Introduction](https://bible.usccb.org/bible/esther/0) · [USCCB · Esther 4 · Addition C](https://bible.usccb.org/bible/esther/4) · [Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon](https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2)
+
+**Daniel · The furnace and two stories** · The Greek version adds the Prayer of Azariah and the Song of the Three in the furnace. In the New American Bible these appear at Daniel 3:24–90. Susanna and Bel and the Dragon form chapters 13 and 14.
+
+[USCCB · Daniel 3:24–90](https://bible.usccb.org/bible/daniel/3) · [USCCB · Daniel 13](https://bible.usccb.org/bible/daniel/13) · [USCCB · Daniel 14](https://bible.usccb.org/bible/daniel/14) · [Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon](https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2)
+
+**Can a book establish doctrine?** · In 2 Maccabees 12, Judas sends an offering for soldiers who died in battle. The narrator connects prayer for them with hope in the resurrection. Catholic Catechism · Paragraph 1032 cites this passage in support of prayer for the dead in its teaching on purgatory. Church of England · Article VI names 2 Maccabees among the books that can guide conduct but cannot establish a doctrine.
+
+[USCCB · 2 Maccabees 12:39–46](https://bible.usccb.org/bible/2maccabees/12) · [Catechism of the Catholic Church · §1032](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html) · [Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion)
+
+The dates below identify copies, opinions, decisions and publishing practices. A manuscript’s surviving contents alone cannot establish what a community accepted as Scripture. The comparison uses the two Christian lists in [the collection map](data/collections.json).
+
+**c. 350 AD · A different collection in Greek** · The surviving pages of Codex Sinaiticus include Tobit, Judith, Wisdom, Sirach and 1 Maccabees. They also contain 4 Maccabees, which falls outside today’s Catholic canon.
+
+[British Library · Codex Sinaiticus, Add MS 43725, ff. 1r–199v](https://searcharchives.bl.uk/catalog/040-002169712) · [Catechism of the Catholic Church · §120](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html)
+
+**367 AD · Athanasius distinguishes two kinds of reading** · He groups Baruch with Jeremiah in his canon. He recommends Tobit, Judith, Wisdom, Sirach and Esther for instruction outside that list.
+
+[Athanasius · Festal Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm)
+
+**c. 397–398 AD · Augustine and Jerome disagree** · Augustine weighs which books the churches accept. He counts Tobit, Judith, Wisdom, Sirach and both Maccabees as Scripture. Jerome says the Church reads these works for instruction without using them to establish doctrine.
+
+[Augustine · On Christian Doctrine II.8, §§12–13](https://www.newadvent.org/fathers/12022.htm) · [Georgetown · On Christian Doctrine, date of Book II](https://faculty.georgetown.edu/jod/augustine/ddc.html) · [Jerome · Preface to the Books of Solomon](https://www.fourthcentury.com/jeromes-preface-to-the-books-of-solomon-c-a-d-387/)
+
+**1442 AD · Florence lists all seven** · The Council of Florence names all seven in its decree of union with the Copts. The list predates the Protestant Reformation by decades.
+
+[Council of Florence · Session 11, 4 February 1442](https://www.papalencyclicals.net/councils/ecum17.htm)
+
+**1534 AD · Luther prints a separate section** · Luther’s German Bible places the Apocrypha between the Testaments. The section opens by recommending these books for reading while giving them less authority than Scripture.
+
+[Lutheran School of Theology at Chicago · Luther Bible, Apocrypha title page](https://gruber.lstc.edu/luthers_bible/1534.php) · [David deSilva · Does Your Bible Have the Apocrypha?](https://www.museumofthebible.org/events/does-your-bible-have-the-apocrypha)
+
+**1546 AD · Trent confirms the Catholic canon** · The council names all seven again. It accepts the books in full, including the passages read in the Church and preserved in the Latin Vulgate. This covers the longer Esther and Daniel.
+
+[Council of Trent · Session IV, 8 April 1546](https://www.papalencyclicals.net/councils/trent/fourth-session.htm) · [USCCB · Questions about the Bible](https://www.usccb.org/faq)
+
+**1571 AD · Anglicans retain a role for public reading** · Article VI of the Church of England names the seven books and the additional passages. It follows Jerome in allowing them to teach conduct while reserving doctrine for canonical books.
+
+[Church of England · Articles of Religion, VI](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion)
+
+**1611 AD · The King James Bible prints the Apocrypha** · Readers of the first King James Bible could still turn to the Apocrypha in a separate section. A printed Bible could contain more books than its church recognized as Scripture.
+
+[David deSilva · Does Your Bible Have the Apocrypha?](https://www.museumofthebible.org/events/does-your-bible-have-the-apocrypha)
+
+**1646 AD · Westminster excludes the Apocrypha** · The Reformed confession explicitly denies these books scriptural authority. It ranks them with other human writings.
+
+[Westminster Confession of Faith · I.2–3](https://www.westminsterconfession.org/resources/confessional-standards/the-confession-of-faith-of-the-westminster-assembly-of-divines/) · [Westminster Assembly Project · Facsimile editions](https://westminsterassembly.org/principal-documents-of-the-assembly-facsimile-editions/)
+
+**1826 AD · A Bible society drops the section** · The British and Foreign Bible Society stops including the Apocrypha in its editions. The Danish Bible Society opposes the change.
+
+[Polar Record · Blubber for Bibles, discussion of the 1826 split](https://www.cambridge.org/core/journals/polar-record/article/blubber-for-bibles-translating-colonialism-in-inuit-missions-c-17501850/DD91D5233C80CAE41EBDD39458292EDE)
+
+**1987 AD · One edition can carry both versions** · Joint Catholic and United Bible Societies guidelines propose printing Hebrew Esther in the Old Testament and Greek Esther in a separate section before the New Testament, alongside the additional passages of Daniel.
+
+[Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon](https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2)
+
 ### Dating the books
 
 [How to interpret the ranges](docs/CHRONOLOGY.md) · [Estimates](data/book-dates.json) · [Manuscripts and lists](data/book-evidence.json)
@@ -3685,6 +3779,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/book-keys.json](data/book-keys.json)
 - [data/books-nt.json](data/books-nt.json)
 - [data/books-ot.json](data/books-ot.json)
+- [data/canon-dispute.json](data/canon-dispute.json)
 - [data/church-atlas.json](data/church-atlas.json)
 - [data/church-cardinals.json](data/church-cardinals.json)
 - [data/church-changes.json](data/church-changes.json)

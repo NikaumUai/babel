@@ -19,7 +19,7 @@ def local_photos(records):
 
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
-    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','rites','mass-comparisons'):db[k]=read('data/'+k)
+    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','canon-dispute','authors','interpretations','rites','mass-comparisons'):db[k]=read('data/'+k)
     for key in ('history-pairs','church-history','church-ordinations','church-atlas','church-photos','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
         db[key]=read('data/'+key)
     for key in ('church-history','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
@@ -115,6 +115,21 @@ def build():
     for k,item in db['authors'].items():
         assert all(item[field][lang].strip() for field in ('name','tradition','text','assessment') for lang in ('en','pt')), k
         assert item['sources'] and all(s['url'].startswith('https://') and s['title'] for s in item['sources']), k
+    dispute = db['canon-dispute']
+    def titles(code):
+        return {book for group in db['collections']['sets'][code]['groups'] for book in group['books']}
+    catholic, protestant = titles('catholic'), titles('protestant')
+    assert catholic == books and protestant < catholic and set(db['books-nt']) <= protestant
+    assert set(dispute['books']) == catholic - protestant and len(dispute['books']) == 7
+    assert set(dispute['passages']) == {'esth', 'dan'} <= protestant
+    previous = 0
+    for event in dispute['events']:
+        assert previous < event['year'] <= event.get('end', event['year'])
+        previous = event.get('end', event['year'])
+    for item in [dispute['overview'], dispute['example'], *dispute['books'].values(), *dispute['passages'].values(), *dispute['events']]:
+        for entry in [item, *item.get('views', [])]:
+            assert all(field[lang].strip() for field in (entry, entry['heading']) for lang in ('en', 'pt'))
+        assert item['sources'] and all(s['url'].startswith('https://') and s['title'] for s in item['sources'])
     evidence = db['book-evidence']
     mapped = [k for volume in evidence['volumes'].values() for k in volume['folios']]
     assert len(mapped)==len(books) and set(mapped)==books==db['book-dates'].keys()

@@ -193,6 +193,22 @@ def catalog():
         more = " · ".join(link(r["title"],r["url"]) for r in note.get("sources",[]))
         table.append("| "+link(b["en"],b["url"])+" | "+b["about"]["en"]+" | "+more+" |")
     add("\n".join(table))
+    add("### The disputed books")
+    dispute = read("data/canon-dispute.json")
+    add("[Dispute](https://babel.ac/holy/books/dispute) · [Research records](data/canon-dispute.json)")
+    def dispute_entry(label, row):
+        add("**"+label+"** · "+row["en"]+"\n\n"+" · ".join(link(s["title"],s["url"]) for s in row["sources"]))
+    dispute_entry(dispute["overview"]["heading"]["en"], dispute["overview"])
+    for group in ("books", "passages"):
+        for key,row in dispute[group].items():
+            dispute_entry(books[key]["en"]+" · "+row["heading"]["en"],row)
+    example = dispute["example"]
+    positions = " ".join(v["heading"]["en"]+" · "+v["en"] for v in example["views"])
+    dispute_entry(example["heading"]["en"], {**example, "en":example["en"]+" "+positions})
+    add("The dates below identify copies, opinions, decisions and publishing practices. A manuscript’s surviving contents alone cannot establish what a community accepted as Scripture. The comparison uses the two Christian lists in [the collection map](data/collections.json).")
+    for row in dispute["events"]:
+        date = ("c. " if row.get("approx") else "")+str(row["year"])+("–"+str(row["end"]) if "end" in row else "")+" AD"
+        dispute_entry(date+" · "+row["heading"]["en"],row)
     add("### Dating the books")
     add("[How to interpret the ranges](docs/CHRONOLOGY.md) · [Estimates](data/book-dates.json) · [Manuscripts and lists](data/book-evidence.json)")
     evidence = read("data/book-evidence.json")

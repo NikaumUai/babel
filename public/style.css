@@ -2887,3 +2887,299 @@ dialog.image-viewer {
 .image-viewer.enlarged svg path:last-child {
   display: none;
 }
+
+/* Books and authors · canon comparison */
+.canon-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  column-gap: 6%;
+  row-gap: 30px;
+}
+.canon-intro {
+  padding: 18px 0 30px;
+  align-items: center;
+  border-bottom: 1px solid var(--hair);
+}
+.canon p {
+  color: var(--secondary);
+}
+.canon-intro p {
+  margin-top: 12px;
+}
+.canon-figure {
+  margin: 0;
+  min-width: 0;
+}
+.canon-shelf + .canon-shelf {
+  margin-top: 19px;
+}
+.canon-shelf > div:first-child {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: 12px;
+}
+.canon-shelf a {
+  font-weight: 550;
+  text-decoration: none;
+}
+.canon-shelf a:hover {
+  text-decoration: underline;
+}
+.canon-shelf span,
+.canon-figure figcaption {
+  color: var(--secondary);
+  font-size: 14px;
+}
+.canon-shelf strong {
+  color: var(--ink);
+  font-weight: 650;
+}
+.canon-spines {
+  display: flex;
+  gap: 2px;
+  margin-top: 7px;
+  height: 32px;
+}
+.canon-spines span {
+  display: flex;
+  gap: 2px;
+}
+.canon-spines i {
+  flex: 1;
+  border-radius: 1px;
+  background: var(--river-1);
+}
+.canon-spines .canon-seven i,
+.canon-figure figcaption::before {
+  background: var(--river-2);
+}
+.canon-spines .canon-gap i {
+  background: var(--hair);
+}
+.canon-spines .canon-new i {
+  background: var(--river-3);
+}
+.canon-figure figcaption {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 15px;
+}
+.canon-figure figcaption::before {
+  content: "";
+  display: block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+.canon-body {
+  margin-top: 30px;
+}
+.canon-body h3 {
+  font-size: clamp(25px, 2.4vw, 30px);
+  margin-bottom: 20px;
+}
+.canon-book + h3 {
+  margin-top: 36px;
+}
+.canon-body h3 + p {
+  margin: -8px 0 16px;
+}
+.canon-book {
+  margin: 0;
+  padding: 0;
+  border-top: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.canon-book > summary {
+  display: grid;
+  grid-template-columns: auto 1fr 16px;
+  gap: 12px;
+  align-items: center;
+  padding: 13px 0;
+  list-style: none;
+  color: var(--blue);
+}
+.canon-book > summary::-webkit-details-marker {
+  display: none;
+}
+.canon-book > summary strong {
+  font-weight: 550;
+}
+.canon-book > summary span {
+  font-size: 14px;
+  color: var(--secondary);
+  font-weight: 400;
+  text-align: right;
+}
+.canon-book > summary:hover strong {
+  text-decoration: underline;
+}
+.canon-book[open] > summary {
+  margin: 0;
+}
+.canon-book[open] > summary svg {
+  transform: rotate(180deg);
+}
+.canon-book[open] {
+  padding-bottom: 18px;
+}
+.canon-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.canon-example {
+  margin: 0 0 14px;
+}
+.canon-example dt {
+  font-weight: 580;
+  margin-top: 14px;
+}
+.canon-example dd {
+  margin: 3px 0 0;
+  color: var(--secondary);
+}
+.canon-skip {
+  display: none;
+}
+#canon-history {
+  scroll-margin-top: 24px;
+}
+.canon-history {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.canon-history li {
+  --rail: 120px;
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+}
+.canon-date {
+  font-size: 14px;
+  color: var(--blue);
+  font-variant-numeric: tabular-nums;
+  max-width: 113px;
+}
+.canon-history li > div {
+  padding: 0 0 22px 22px;
+  border-left: 1px solid var(--outline);
+  position: relative;
+}
+.canon-history li:last-child > div {
+  border-color: transparent;
+}
+.canon-history li > div::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  background: var(--river-1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--paper);
+}
+.canon-history h4 {
+  font-size: 16px;
+  font-weight: 580;
+  line-height: 1.45;
+  margin: 0 0 4px;
+}
+.canon .citations {
+  margin-top: 6px;
+}
+.canon .citations summary {
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: 450;
+}
+@media (max-width: 980px) {
+  .canon-grid {
+    column-gap: 4%;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 4fr);
+  }
+  .canon-history li {
+    --rail: 90px;
+  }
+  .canon-history li > div {
+    padding-left: 16px;
+  }
+  .canon-date {
+    max-width: 80px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 800px) {
+  .canon-skip {
+    display: block;
+    width: fit-content;
+    font-size: 14px;
+  }
+  .canon-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 22px;
+  }
+  .canon-body {
+    row-gap: 36px;
+  }
+  .canon-intro {
+    padding: 10px 0 24px;
+  }
+  .canon-figure {
+    max-width: 580px;
+  }
+  .canon-spines {
+    height: 27px;
+  }
+}
+@media (max-width: 540px) {
+  .canon-spines,
+  .canon-spines span {
+    gap: 1px;
+  }
+  .canon-shelf span,
+  .canon-figure figcaption {
+    font-size: 13px;
+  }
+  .canon-book > summary {
+    gap: 9px;
+  }
+  .canon-history li {
+    display: block;
+    position: relative;
+    padding-left: 16px;
+  }
+  .canon-date {
+    display: block;
+    max-width: none;
+    margin-bottom: 3px;
+  }
+  .canon-history li > div {
+    position: static;
+    border: 0;
+    padding: 0 0 24px;
+  }
+  .canon-history li:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: -8px;
+    border-left: 1px solid var(--outline);
+  }
+  .canon-history li > div::before {
+    left: -4px;
+  }
+}
+@media (max-width: 370px) {
+  :is(.books-top, .authors, .canon) .section-switch {
+    gap: 16px;
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "overview": {
+    "heading": {
+      "en": "Why 73 books or 66?",
+      "pt": "Por que 73 livros ou 66?"
+    },
+    "en": "A canon is a community’s list of sacred books. Catholics look to Church tradition. The Council of Florence listed all seven disputed books in 1442 AD, before the Reformation. Many reformers followed the Hebrew Bible’s list and printed the other books separately as Apocrypha. Both canons share the same 27 New Testament books.",
+    "pt": "O cânon é a lista de livros sagrados de uma comunidade. Os católicos se orientam pela tradição da Igreja. Em 1442 DC, antes da Reforma, o Concílio de Florença já listava os sete livros. Muitos reformadores seguiram a lista da Bíblia hebraica e publicaram os demais à parte, entre os Apócrifos. Os 27 livros do Novo Testamento são os mesmos.",
+    "sources": [
+      {
+        "title": "USCCB · Questions about the Bible",
+        "url": "https://www.usccb.org/faq"
+      },
+      {
+        "title": "Catechism of the Catholic Church · §120",
+        "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html"
+      },
+      {
+        "title": "Gerald Bray · The Protestant Reformation on the Biblical Canon and the Apocrypha",
+        "url": "https://academic.oup.com/edited-volume/58970/chapter-abstract/494427922"
+      },
+      {
+        "title": "Council of Florence · Session 11, 4 February 1442",
+        "url": "https://www.papalencyclicals.net/councils/ecum17.htm"
+      },
+      {
+        "title": "David deSilva · Does Your Bible Have the Apocrypha?",
+        "url": "https://www.museumofthebible.org/events/does-your-bible-have-the-apocrypha"
+      }
+    ]
+  },
+  "books": {
+    "tob": {
+      "heading": {
+        "en": "The Dead Sea Scrolls",
+        "pt": "Os Manuscritos do Mar Morto"
+      },
+      "en": "At Qumran, archaeologists found fragments of four Aramaic copies and one Hebrew copy of Tobit. They closely resemble the longer Greek text in Codex Sinaiticus. A work could circulate in Hebrew and still fall outside the Jewish canon.",
+      "pt": "Em Qumran, arqueólogos encontraram fragmentos de quatro cópias em aramaico e uma em hebraico. O texto se aproxima da versão grega mais longa do Códice Sinaítico. Uma obra podia circular em hebraico e ficar fora do cânon judaico.",
+      "sources": [
+        {
+          "title": "USCCB · Tobit · Introduction",
+          "url": "https://bible.usccb.org/bible/tobit/0"
+        },
+        {
+          "title": "Sefaria · Tanakh",
+          "url": "https://www.sefaria.org/texts/Tanakh"
+        }
+      ]
+    },
+    "jdt": {
+      "heading": {
+        "en": "A book for new believers",
+        "pt": "Leitura para novos fiéis"
+      },
+      "en": "Judith survives in several early Greek Bibles, including Codex Sinaiticus. In 367 AD, Athanasius recommended it to new Christians while leaving it outside his canon. Augustine later counted it as Scripture.",
+      "pt": "Várias Bíblias gregas antigas, entre elas o Códice Sinaítico, preservam Judite. Em 367 DC, Atanásio recomendou sua leitura aos novos cristãos, mas deixou o livro fora de seu cânon. Mais tarde, Agostinho o incluiu nas Escrituras.",
+      "sources": [
+        {
+          "title": "USCCB · Judith · Introduction",
+          "url": "https://bible.usccb.org/bible/judith/0"
+        },
+        {
+          "title": "British Library · Codex Sinaiticus, Add MS 43725, ff. 1r–199v",
+          "url": "https://searcharchives.bl.uk/catalog/040-002169712"
+        },
+        {
+          "title": "Athanasius · Festal Letter 39, §§4–7",
+          "url": "https://www.newadvent.org/fathers/2806039.htm"
+        },
+        {
+          "title": "Augustine · On Christian Doctrine II.8, §§12–13",
+          "url": "https://www.newadvent.org/fathers/12022.htm"
+        }
+      ]
+    },
+    "1macc": {
+      "heading": {
+        "en": "The Temple rededicated",
+        "pt": "A rededicação do Templo"
+      },
+      "en": "Judas and his brothers call for eight days of celebration every year to mark the rededication of the altar. The surviving pages of Codex Sinaiticus include 1 and 4 Maccabees. The Catholic list includes 1 and 2.",
+      "pt": "Judas e seus irmãos propõem oito dias de festa a cada ano em memória da rededicação do altar. As páginas preservadas do Códice Sinaítico incluem 1 e 4 Macabeus. A lista católica inclui 1 e 2.",
+      "sources": [
+        {
+          "title": "USCCB · 1 Maccabees 4:36–59",
+          "url": "https://bible.usccb.org/bible/1maccabees/4"
+        },
+        {
+          "title": "British Library · Codex Sinaiticus, Add MS 43725, ff. 1r–199v",
+          "url": "https://searcharchives.bl.uk/catalog/040-002169712"
+        },
+        {
+          "title": "Catechism of the Catholic Church · §120",
+          "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html"
+        }
+      ]
+    },
+    "2macc": {
+      "heading": {
+        "en": "Five volumes in one",
+        "pt": "Cinco volumes em um"
+      },
+      "en": "The narrator says this book condenses five volumes by Jason of Cyrene. One episode became a point of debate over prayer for the dead. In chapter 12, Judas collects silver for a sacrifice in Jerusalem on behalf of fallen soldiers.",
+      "pt": "Segundo o narrador, o livro resume cinco volumes de Jasão de Cirene. Um episódio ganhou destaque no debate sobre a oração pelos mortos. No capítulo 12, Judas recolhe prata para um sacrifício em Jerusalém pelos soldados que morreram.",
+      "sources": [
+        {
+          "title": "USCCB · 2 Maccabees 2:19–32",
+          "url": "https://bible.usccb.org/bible/2maccabees/2"
+        },
+        {
+          "title": "USCCB · 2 Maccabees 12:39–46",
+          "url": "https://bible.usccb.org/bible/2maccabees/12"
+        },
+        {
+          "title": "Catechism of the Catholic Church · §1032",
+          "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html"
+        },
+        {
+          "title": "Church of England · Articles of Religion, VI",
+          "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion"
+        }
+      ]
+    },
+    "wis": {
+      "heading": {
+        "en": "Solomon’s voice",
+        "pt": "A voz de Salomão"
+      },
+      "en": "An unnamed Jewish writer sometimes speaks as King Solomon in this Greek work. Augustine counted Wisdom as Scripture even though he doubted that Solomon wrote it. Authorship and authority were separate questions for him.",
+      "pt": "Nessa obra em grego, um autor judeu anônimo às vezes fala como o rei Salomão. Agostinho incluiu Sabedoria nas Escrituras mesmo duvidando que Salomão a tivesse escrito. Para ele, autoria e autoridade eram questões distintas.",
+      "sources": [
+        {
+          "title": "USCCB · Wisdom · Introduction",
+          "url": "https://bible.usccb.org/bible/wisdom/0"
+        },
+        {
+          "title": "Augustine · On Christian Doctrine II.8, §§12–13",
+          "url": "https://www.newadvent.org/fathers/12022.htm"
+        }
+      ]
+    },
+    "sir": {
+      "heading": {
+        "en": "A grandson’s translation",
+        "pt": "A tradução do neto"
+      },
+      "en": "Ben Sira wrote in Hebrew. His grandson translated the work into Greek and added a foreword. The book appears as Ecclesiasticus in older Christian lists, distinct from Ecclesiastes, which both canons include.",
+      "pt": "Ben Sira escreveu em hebraico. Seu neto traduziu a obra para o grego e acrescentou um prólogo. O livro se chama Eclesiástico em listas cristãs antigas. É diferente de Eclesiastes, que faz parte dos dois cânones.",
+      "sources": [
+        {
+          "title": "USCCB · Sirach · Introduction and foreword",
+          "url": "https://bible.usccb.org/bible/sirach/0"
+        },
+        {
+          "title": "Church of England · Articles of Religion, VI",
+          "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion"
+        },
+        {
+          "title": "Catechism of the Catholic Church · §120",
+          "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html"
+        }
+      ]
+    },
+    "bar": {
+      "heading": {
+        "en": "A letter becomes a chapter",
+        "pt": "Uma carta vira capítulo"
+      },
+      "en": "Some Greek manuscripts transmit the Letter of Jeremiah separately. In the New American Bible it closes Baruch as chapter 6. Athanasius counted Baruch, the Letter, Jeremiah and Lamentations together as one book.",
+      "pt": "Alguns manuscritos gregos trazem a Carta de Jeremias em separado. Na New American Bible, ela encerra Baruc como capítulo 6. Atanásio contou Baruc, a Carta, Jeremias e Lamentações como um só livro.",
+      "sources": [
+        {
+          "title": "USCCB · Baruch · Introduction",
+          "url": "https://bible.usccb.org/bible/baruch/0"
+        },
+        {
+          "title": "USCCB · Baruch 6",
+          "url": "https://bible.usccb.org/bible/baruch/6"
+        },
+        {
+          "title": "Athanasius · Festal Letter 39, §§4–7",
+          "url": "https://www.newadvent.org/fathers/2806039.htm"
+        }
+      ]
+    }
+  },
+  "passages": {
+    "esth": {
+      "heading": {
+        "en": "Esther’s prayer",
+        "pt": "A oração de Ester"
+      },
+      "en": "The Hebrew story never names God. The Greek version adds six sections, including prayers by Mordecai and Esther before she faces the king. In the New American Bible these prayers follow Esther 4:17.",
+      "pt": "O relato hebraico não menciona Deus. A versão grega acrescenta seis seções, entre elas as orações de Mardoqueu e Ester antes de ela se apresentar ao rei. Na New American Bible, essas orações vêm depois de Ester 4,17.",
+      "sources": [
+        {
+          "title": "USCCB · Esther · Introduction",
+          "url": "https://bible.usccb.org/bible/esther/0"
+        },
+        {
+          "title": "USCCB · Esther 4 · Addition C",
+          "url": "https://bible.usccb.org/bible/esther/4"
+        },
+        {
+          "title": "Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon",
+          "url": "https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2"
+        }
+      ]
+    },
+    "dan": {
+      "heading": {
+        "en": "The furnace and two stories",
+        "pt": "A fornalha e dois relatos"
+      },
+      "en": "The Greek version adds the Prayer of Azariah and the Song of the Three in the furnace. In the New American Bible these appear at Daniel 3:24–90. Susanna and Bel and the Dragon form chapters 13 and 14.",
+      "pt": "A versão grega acrescenta a oração de Azarias e o cântico dos três jovens na fornalha. Na New American Bible, esses trechos aparecem em Daniel 3,24–90. A história de Susana e a de Bel e o dragão formam os capítulos 13 e 14.",
+      "sources": [
+        {
+          "title": "USCCB · Daniel 3:24–90",
+          "url": "https://bible.usccb.org/bible/daniel/3"
+        },
+        {
+          "title": "USCCB · Daniel 13",
+          "url": "https://bible.usccb.org/bible/daniel/13"
+        },
+        {
+          "title": "USCCB · Daniel 14",
+          "url": "https://bible.usccb.org/bible/daniel/14"
+        },
+        {
+          "title": "Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon",
+          "url": "https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2"
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "year": 350,
+      "heading": {
+        "en": "A different collection in Greek",
+        "pt": "Uma Bíblia grega com outra seleção"
+      },
+      "en": "The surviving pages of Codex Sinaiticus include Tobit, Judith, Wisdom, Sirach and 1 Maccabees. They also contain 4 Maccabees, which falls outside today’s Catholic canon.",
+      "pt": "As páginas preservadas do Códice Sinaítico incluem Tobias, Judite, Sabedoria, Eclesiástico e 1 Macabeus. Também trazem 4 Macabeus, que está fora do cânon católico atual.",
+      "sources": [
+        {
+          "title": "British Library · Codex Sinaiticus, Add MS 43725, ff. 1r–199v",
+          "url": "https://searcharchives.bl.uk/catalog/040-002169712"
+        },
+        {
+          "title": "Catechism of the Catholic Church · §120",
+          "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html"
+        }
+      ],
+      "approx": true
+    },
+    {
+      "year": 367,
+      "heading": {
+        "en": "Athanasius distinguishes two kinds of reading",
+        "pt": "Atanásio distingue dois tipos de leitura"
+      },
+      "en": "He groups Baruch with Jeremiah in his canon. He recommends Tobit, Judith, Wisdom, Sirach and Esther for instruction outside that list.",
+      "pt": "Ele inclui Baruc com Jeremias no cânon. Fora dessa lista, recomenda Tobias, Judite, Sabedoria, Eclesiástico e até Ester para a formação dos fiéis.",
+      "sources": [
+        {
+          "title": "Athanasius · Festal Letter 39, §§4–7",
+          "url": "https://www.newadvent.org/fathers/2806039.htm"
+        }
+      ]
+    },
+    {
+      "year": 397,
+      "heading": {
+        "en": "Augustine and Jerome disagree",
+        "pt": "Agostinho e Jerônimo discordam"
+      },
+      "en": "Augustine weighs which books the churches accept. He counts Tobit, Judith, Wisdom, Sirach and both Maccabees as Scripture. Jerome says the Church reads these works for instruction without using them to establish doctrine.",
+      "pt": "Agostinho considera quais livros as igrejas aceitam. Inclui Tobias, Judite, Sabedoria, Eclesiástico e os dois Macabeus nas Escrituras. Jerônimo diz que a Igreja os lê para instrução, sem usá-los para definir doutrinas.",
+      "sources": [
+        {
+          "title": "Augustine · On Christian Doctrine II.8, §§12–13",
+          "url": "https://www.newadvent.org/fathers/12022.htm"
+        },
+        {
+          "title": "Georgetown · On Christian Doctrine, date of Book II",
+          "url": "https://faculty.georgetown.edu/jod/augustine/ddc.html"
+        },
+        {
+          "title": "Jerome · Preface to the Books of Solomon",
+          "url": "https://www.fourthcentury.com/jeromes-preface-to-the-books-of-solomon-c-a-d-387/"
+        }
+      ],
+      "approx": true,
+      "end": 398
+    },
+    {
+      "year": 1442,
+      "heading": {
+        "en": "Florence lists all seven",
+        "pt": "Florença lista os sete livros"
+      },
+      "en": "The Council of Florence names all seven in its decree of union with the Copts. The list predates the Protestant Reformation by decades.",
+      "pt": "O Concílio de Florença menciona os sete no decreto de união com os coptas, décadas antes da Reforma Protestante.",
+      "sources": [
+        {
+          "title": "Council of Florence · Session 11, 4 February 1442",
+          "url": "https://www.papalencyclicals.net/councils/ecum17.htm"
+        }
+      ]
+    },
+    {
+      "year": 1534,
+      "heading": {
+        "en": "Luther prints a separate section",
+        "pt": "Lutero imprime uma seção à parte"
+      },
+      "en": "Luther’s German Bible places the Apocrypha between the Testaments. The section opens by recommending these books for reading while giving them less authority than Scripture.",
+      "pt": "A Bíblia alemã de Lutero põe os Apócrifos entre os dois Testamentos. A abertura da seção recomenda a leitura desses livros e lhes atribui autoridade menor que a das Escrituras.",
+      "sources": [
+        {
+          "title": "Lutheran School of Theology at Chicago · Luther Bible, Apocrypha title page",
+          "url": "https://gruber.lstc.edu/luthers_bible/1534.php"
+        },
+        {
+          "title": "David deSilva · Does Your Bible Have the Apocrypha?",
+          "url": "https://www.museumofthebible.org/events/does-your-bible-have-the-apocrypha"
+        }
+      ]
+    },
+    {
+      "year": 1546,
+      "heading": {
+        "en": "Trent confirms the Catholic canon",
+        "pt": "Trento confirma o cânon católico"
+      },
+      "en": "The council names all seven again. It accepts the books in full, including the passages read in the Church and preserved in the Latin Vulgate. This covers the longer Esther and Daniel.",
+      "pt": "O concílio volta a listar os sete. Aceita os livros completos, com os trechos lidos na Igreja e preservados na Vulgata latina. Isso inclui as versões mais longas de Ester e Daniel.",
+      "sources": [
+        {
+          "title": "Council of Trent · Session IV, 8 April 1546",
+          "url": "https://www.papalencyclicals.net/councils/trent/fourth-session.htm"
+        },
+        {
+          "title": "USCCB · Questions about the Bible",
+          "url": "https://www.usccb.org/faq"
+        }
+      ]
+    },
+    {
+      "year": 1571,
+      "heading": {
+        "en": "Anglicans retain a role for public reading",
+        "pt": "Anglicanos mantêm a leitura na igreja"
+      },
+      "en": "Article VI of the Church of England names the seven books and the additional passages. It follows Jerome in allowing them to teach conduct while reserving doctrine for canonical books.",
+      "pt": "O artigo VI da Igreja da Inglaterra enumera os sete livros e os trechos adicionais. Seguindo Jerônimo, admite seu uso na formação moral e reserva aos livros canônicos a definição de doutrina.",
+      "sources": [
+        {
+          "title": "Church of England · Articles of Religion, VI",
+          "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion"
+        }
+      ]
+    },
+    {
+      "year": 1611,
+      "heading": {
+        "en": "The King James Bible prints the Apocrypha",
+        "pt": "A Bíblia King James inclui os Apócrifos"
+      },
+      "en": "Readers of the first King James Bible could still turn to the Apocrypha in a separate section. A printed Bible could contain more books than its church recognized as Scripture.",
+      "pt": "Os leitores da primeira edição da King James ainda encontravam os Apócrifos em uma seção separada. Uma Bíblia impressa podia conter mais livros do que a igreja reconhecia como Escritura.",
+      "sources": [
+        {
+          "title": "David deSilva · Does Your Bible Have the Apocrypha?",
+          "url": "https://www.museumofthebible.org/events/does-your-bible-have-the-apocrypha"
+        }
+      ]
+    },
+    {
+      "year": 1646,
+      "heading": {
+        "en": "Westminster excludes the Apocrypha",
+        "pt": "Westminster exclui os Apócrifos"
+      },
+      "en": "The Reformed confession explicitly denies these books scriptural authority. It ranks them with other human writings.",
+      "pt": "A confissão de fé reformada nega a esses livros a autoridade de Escritura e lhes dá o mesmo estatuto que a outros escritos humanos.",
+      "sources": [
+        {
+          "title": "Westminster Confession of Faith · I.2–3",
+          "url": "https://www.westminsterconfession.org/resources/confessional-standards/the-confession-of-faith-of-the-westminster-assembly-of-divines/"
+        },
+        {
+          "title": "Westminster Assembly Project · Facsimile editions",
+          "url": "https://westminsterassembly.org/principal-documents-of-the-assembly-facsimile-editions/"
+        }
+      ]
+    },
+    {
+      "year": 1826,
+      "heading": {
+        "en": "A Bible society drops the section",
+        "pt": "Uma sociedade bíblica suprime a seção"
+      },
+      "en": "The British and Foreign Bible Society stops including the Apocrypha in its editions. The Danish Bible Society opposes the change.",
+      "pt": "A Sociedade Bíblica Britânica e Estrangeira deixa de incluir os Apócrifos nas suas edições. A Sociedade Bíblica Dinamarquesa contesta a decisão.",
+      "sources": [
+        {
+          "title": "Polar Record · Blubber for Bibles, discussion of the 1826 split",
+          "url": "https://www.cambridge.org/core/journals/polar-record/article/blubber-for-bibles-translating-colonialism-in-inuit-missions-c-17501850/DD91D5233C80CAE41EBDD39458292EDE"
+        }
+      ]
+    },
+    {
+      "year": 1987,
+      "heading": {
+        "en": "One edition can carry both versions",
+        "pt": "Uma edição pode trazer as duas versões"
+      },
+      "en": "Joint Catholic and United Bible Societies guidelines propose printing Hebrew Esther in the Old Testament and Greek Esther in a separate section before the New Testament, alongside the additional passages of Daniel.",
+      "pt": "Diretrizes conjuntas da Igreja Católica e das Sociedades Bíblicas Unidas propõem publicar a versão hebraica de Ester no Antigo Testamento e a grega em uma seção à parte antes do Novo Testamento, com os trechos adicionais de Daniel.",
+      "sources": [
+        {
+          "title": "Guidelines for Interconfessional Cooperation in Translating the Bible · §1.1.2, Canon",
+          "url": "https://www.christianunity.va/content/dam/unitacristiani/Collaborazione%20Diffusione%20Bibbia/1987%20EN%20Guidelines%20Translation%20Bible.pdf#page=2"
+        }
+      ]
+    }
+  ],
+  "example": {
+    "heading": {
+      "en": "Can a book establish doctrine?",
+      "pt": "Um livro pode fundamentar uma doutrina?"
+    },
+    "en": "In 2 Maccabees 12, Judas sends an offering for soldiers who died in battle. The narrator connects prayer for them with hope in the resurrection.",
+    "pt": "Em 2 Macabeus 12, Judas envia uma oferta pelos soldados mortos em combate. O narrador liga a oração por eles à esperança na ressurreição.",
+    "sources": [
+      {
+        "title": "USCCB · 2 Maccabees 12:39–46",
+        "url": "https://bible.usccb.org/bible/2maccabees/12"
+      },
+      {
+        "title": "Catechism of the Catholic Church · §1032",
+        "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/iii_the_final_purification%2C_or_purgatory.index.html"
+      },
+      {
+        "title": "Church of England · Articles of Religion, VI",
+        "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion"
+      }
+    ],
+    "views": [
+      {
+        "heading": {
+          "en": "Catholic Catechism",
+          "pt": "Catecismo católico"
+        },
+        "en": "Paragraph 1032 cites this passage in support of prayer for the dead in its teaching on purgatory.",
+        "pt": "Ao tratar do purgatório, o parágrafo 1032 cita essa passagem em apoio à oração pelos mortos."
+      },
+      {
+        "heading": {
+          "en": "Church of England",
+          "pt": "Igreja da Inglaterra"
+        },
+        "en": "Article VI names 2 Maccabees among the books that can guide conduct but cannot establish a doctrine.",
+        "pt": "O artigo VI inclui 2 Macabeus entre os livros que podem orientar a conduta, mas não fundamentar uma doutrina."
+      }
+    ]
+  }
+}

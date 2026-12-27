@@ -130,7 +130,11 @@ let concept = Object.hasOwn(texts(), startTopic) ? startTopic : "hell",
   spaced = false,
   reveal = false;
 const rows = () => db.passages.filter((p) => p.concept === concept);
-const page = () => Site.parts()[0] || "translations";
+const page = () => {
+  const [section, view] = Site.parts();
+  if (section === "books" && view === "dispute") return "dispute";
+  return section || "translations";
+};
 const refs = (sources) =>
   '<div class="refs">' +
   sources.map(({ url, title }) => out(url, title)).join("") +
@@ -210,18 +214,24 @@ function editionLink(ed) {
 }
 function subviews(books, key) {
   const author = page() === "authors",
+    dispute = page() === "dispute",
     reading = page() === "interpret";
   const choices = books
     ? [
         [
-          author ? "books/catholic/" + key : "books",
+          (author || dispute) && key ? "books/catholic/" + key : "books",
           T("Timeline", "Cronologia"),
-          !author,
+          !author && !dispute,
         ],
         [
-          author ? "authors" : "authors/" + key,
+          author || !key ? "authors" : "authors/" + key,
           T("Authors", "Autores"),
           author,
+        ],
+        [
+          CanonDispute.path(dispute ? null : key),
+          T("Dispute", "Disputa"),
+          dispute,
         ],
       ]
     : [
@@ -244,7 +254,7 @@ function headerHTML() {
     sources: T("Sources", "Fontes"),
   };
   const current =
-    page() === "authors"
+    page() === "authors" || page() === "dispute"
       ? "books"
       : page() === "interpret"
         ? "connections"
@@ -1378,6 +1388,7 @@ function pageHTML() {
         books,
         connections: ConnectionMap.pageHTML,
         authors: Authorship.html,
+        dispute: CanonDispute.html,
         interpret: Interpret.html,
         prayers: Church.prayers,
         religions: Religions.html,

@@ -32,6 +32,8 @@ Our translation research follows seven concepts across 20 passages. The manuscri
 
 [Books](https://babel.ac/holy/books) charts proposed dates for 73 books across four collections. Select [Daniel](https://babel.ac/holy/books/tanakh/dan) to compare a historical argument with radiocarbon measurements, or [Esther](https://babel.ac/holy/books/catholic/esth) to see how communities differed over its status. Each entry links to dating research, manuscript folios and historical lists. [How to read the dates](docs/CHRONOLOGY.md) · [Sources by book](manuscripts.md#dating-the-books)
 
+[Dispute](https://babel.ac/holy/books/dispute) compares the 73-book Catholic canon with the 66-book Protestant canon. Explore the seven disputed books and the longer versions of Esther and Daniel, then follow the [sources](manuscripts.md#the-disputed-books) from early Greek manuscripts to later printing decisions.
+
 The [Authors index](https://babel.ac/holy/authors) under Books separates traditional attributions from what each of the 73 books says about itself and how researchers assess the evidence.
 
 The [Interpretations view](https://babel.ac/holy/interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes.

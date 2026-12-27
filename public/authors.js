@@ -44,6 +44,7 @@ const Authorship = (() => {
           <button class="back-index" id="author-back">↑ ${T("All books", "Todos os livros")}</button>
           <div class="book-heading"><h2>${text(key)}</h2><a href="/holy/books/catholic/${key}">${T("Book timeline", "Cronologia")} · ${years(db["book-dates"][key].range)} →</a></div>
           ${labels.map(([field, label]) => `<h3>${label}</h3><p>${tr(item[field])}</p>`).join("")}
+          ${CanonDispute.link(key)}
           <div class="author-sources"><h3>${T("Sources", "Fontes")}</h3>${refs(item.sources)}</div>
           ${Object.hasOwn(db.openings[key], "KJV") ? `<a class="explore-link" href="/holy/connections/${key}">${T("Explore cross-references", "Explorar referências cruzadas")} →</a>` : ""}
         </article>

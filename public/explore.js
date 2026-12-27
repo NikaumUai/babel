@@ -437,6 +437,7 @@ ${split}
 ${bookTrail(key)}
 <h3>${T("Where this book appears", "Onde o livro aparece")}</h3>
 <div class="positions">${positions.join("")}</div>
+      ${CanonDispute.link(key)}
       ${notes[key] ? '<p class="relation">' + tr(notes[key]) + "</p>" : ""}
       ${more ? '<a class="explore-link" href="' + more + '">' + (key === "mark" ? T("Inspect the ending", "Ver o final") : key === "ps" ? T("Compare Psalm 110", "Comparar o Salmo 110") : T("Explore the evidence", "Examinar as evidências")) + " →</a>" : ""}
       ${citations({ sources: [{ url: record.url, title: "USCCB · " + tr(record) }, ...(notes[key]?.sources || [])] })}
