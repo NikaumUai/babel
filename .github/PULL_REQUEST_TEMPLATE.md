@@ -1,7 +1,22 @@
-## What changed and why?
+## Summary of changes
 
-## Sources and remaining uncertainties
+<!-- What changed and why? Credit collaborators and cite sources. -->
+Related issue or discussion: <!-- Refs #123, a discussion URL, or None. -->
 
-## How I checked it
+## Scope of work
 
-For interface changes, include screenshots. For data changes, note which inputs and outputs changed.
+<!-- What is affected? What stays out of scope? Cite the passage, edition, sources and uncertainties. For data changes name the inputs and outputs. List pages and languages checked. -->
+Primary model: <!-- Name and version, None, or Unknown. Note its role and what you checked yourself. -->
+
+## Verifications and paths
+
+<!-- List exact URLs or file paths, steps, commands, expected and actual results, and anything untested. For new public pages, verify canonical URLs in the sitemap. -->
+**Visual changes require images of the actual result.** Attach desktop and mobile screenshots for UI changes, or an exported image for a chart, diagram or simulation. Skip for nonvisual work.
+
+## Findings
+
+<!-- What did you learn? Include limits, failures and open questions. Link llm-thought-process.md if useful. -->
+
+Public credit
+
+<!-- Leave “Public credit” as is to use your GitHub profile. To opt out, replace it with this line: - [x] Keep me off the Tokens4Humanity homepage. -->

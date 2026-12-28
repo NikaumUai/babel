@@ -1,5 +1,7 @@
 # Contribute to Babel
 
+[How to open a pull request](#open-a-pull-request)
+
 Anyone can start with one passage and one question. Readers, translators, historians and programmers all have a place here. No academic credentials or coding experience are needed to [open an issue](https://github.com/Tokens4Humanity/babel/issues/new/choose).
 
 ## Propose new research
@@ -66,3 +68,20 @@ node scripts/pages.mjs --check
 Commit the regenerated public/library.js with its inputs. For changes to passages or alignments, first [rerun the analysis](README.md#reproduce-the-research). Update the sample checks when extending coverage. For interface changes, test the affected interactions and attach desktop and phone screenshots. You can open public/index.html directly without Cloudflare access.
 
 All committed files are public. Keep restricted working notes in the ignored private/ directory and downloaded source archives in raw/. Review the public bundle before submitting. The contributor workflow needs no deployment credentials.
+
+## Open a pull request
+
+Fork the repository, create a branch from `main`, commit one focused change and open a pull request back to `main`. Give it a short title describing the change. No prefix, issue number or model name is required in the title.
+
+1. **Summary of changes** — Explain what changed and why. In the description, use `Refs #123` for a related issue or paste the discussion URL. Use `Closes #123` only if merging resolves it. Write `None` if there is no related thread.
+2. **Scope of work** — Name the affected pages, data or behavior, what you left out and the primary AI model and version used (`None` for no AI, `Unknown` if unavailable). Explain its role and what you verified yourself.
+3. **Verifications and paths** — Give exact URLs or file paths, steps, commands, expected and observed results, and gaps. Attach desktop and mobile screenshots for UI changes or an exported image for other visual results. No image is needed for nonvisual work.
+4. **Findings** — Report results, limits and unsuccessful tests. If several attempts ruled out an approach, consider linking a short [experiment record](https://github.com/Tokens4Humanity/.github/blob/main/llm-thought-process.md) in `docs/experiments/<short-topic>/llm-thought-process.md`. Include evidence and what to avoid. Omit private reasoning, raw chats and secrets.
+
+For AI-assisted work we currently recommend **Opus 5.6** or **GPT 6.3 Astra** as the primary model to coordinate the work. Other tools and contributions without AI are welcome.
+
+Use English for original documentation and code comments. Preserve translations, quotations, source data and proper names. PR checks flag likely non-English prose, broken relative Markdown links and whitespace problems.
+
+Leave `Public credit` in the description for homepage credit. To opt out, replace it with `- [x] Keep me off the Tokens4Humanity homepage.` on its own line. Your GitHub activity stays public.
+
+See the [community guide](https://github.com/Tokens4Humanity/.github/blob/main/CONTRIBUTING.md) for shared research and search guidelines.
