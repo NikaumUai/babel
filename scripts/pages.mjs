@@ -1,6 +1,7 @@
 // Build the same page content used by the browser, without loading the interactive controls.
 import {
   readFileSync,
+  readdirSync,
   writeFileSync,
   existsSync,
   mkdirSync,
@@ -354,6 +355,19 @@ function content(path, info) {
 }
 const fileFor = (path) =>
   path === "/" ? "public/index.html" : "public" + path + ".html";
+// Compare physical pages to the registry too. Generating both HTML and XML
+// from the same route list alone would miss standalone files in public/.
+if (check) {
+  const registered = new Set(urls.map(fileFor));
+  for (const name of readdirSync("public", { recursive: true })) {
+    if (!/\.html?$/i.test(name)) continue;
+    const file = "public/" + name.replaceAll("\\", "/");
+    if (registered.has(file)) continue;
+    const html = read(file);
+    if (/<meta\b(?=[^>]*\bname=["']robots["'])[^>]*\bnoindex\b/i.test(html)) continue;
+    assert.fail("Unregistered public page " + file + ". Add a route and regenerate the sitemap.");
+  }
+}
 const save = (file, data) => {
   if (existsSync(file) && read(file) === data) return;
   if (refresh) {
