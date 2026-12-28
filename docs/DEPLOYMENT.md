@@ -1,8 +1,16 @@
 # Publishing Babel
 
-[The live site](https://babel.ac/) uses Cloudflare Workers Static Assets. [wrangler.jsonc](../wrangler.jsonc) publishes only [public/](../public/) and binds the custom domain. The workers.dev and preview URLs are disabled. Site code is released manually. Church records refresh independently through a scheduled job.
+[The live site](https://babel.ac/) uses Cloudflare Workers Static Assets. [wrangler.jsonc](../wrangler.jsonc) publishes only [public/](../public/) and binds the custom domain. The workers.dev and preview URLs are disabled. GitHub Actions publishes site code after checks pass on the current revision of `main`. Church records refresh independently through a scheduled job.
 
 Every file committed to this repository is visible on GitHub. The public directory separates the site from development files. The generated library.js includes the selected data, commentary and model output that the browser uses. Confidential notes belong in the ignored private/ directory or separate private storage. The research/ directory holds archived editions, scans and review packets. The raw/ directory contains the working cache and screenshots. Both and the root manuscripts.md index stay outside the deployed site.
+
+## Automatic releases
+
+[Page indexing and Cloudflare](https://github.com/Tokens4Humanity/babel/actions/workflows/indexing.yml) checks every push and pull request. Only the current commit on `Tokens4Humanity/babel`’s `main` branch can reach the production job. A merge to `main` triggers the same release as a direct push. To retry, choose **Run workflow** on `main`. Check [production deployments](https://github.com/Tokens4Humanity/babel/deployments/production) for the commit and the Actions summary for the Cloudflare version ID.
+
+The [workflow](../.github/workflows/indexing.yml) builds the site and tests the source register, data, page metadata, video playback, speech and Church publication before passing credentials to Wrangler. It uploads the Worker and assets together, rechecks `main` and switches traffic to that exact [version](https://developers.cloudflare.com/workers/configuration/versions-and-deployments/). Only one deployment runs at a time. Superseded commits can be skipped. The [live checks](../tests/live.py) compare the release with `babel.ac` and check that private paths return 404. A failure before activation leaves the current site live. A failure after activation requires inspection. Revert the bad commit on `main` to publish a fix or use the emergency rollback below.
+
+The [production environment](https://github.com/Tokens4Humanity/babel/settings/environments) allows only the `main` branch. Store `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` as environment secrets. For rotation, create an account API token with [Individual Workers Editor](https://developers.cloudflare.com/workers/authorization/workers/) scoped to `babel`. Update the secret, verify a manual run and revoke the old token. Keep the speech key and refresh key in their existing locations. Version deployments leave custom domains and triggers alone. Handle any changes to those separately with the domain owner.
 
 ## Daily Church refresh
 
@@ -27,7 +35,7 @@ Use ordinary links for public routes. Keep fragments for in-page targets. Old sh
 
 Use the [project skill](../.agents/skills/babel-indexing/SKILL.md) and [commit hook](../.githooks/pre-commit) to check a staged snapshot. The [workflow](../.github/workflows/indexing.yml) checks pushed changes and pull requests. The check runs without deployment credentials. The [AI guide](../public/llms.txt) also appears at /llm.txt.
 
-## Release from the repository root
+## Emergency release and rollback
 
 Use an authenticated Cloudflare account with access to the project and domain. Wrangler 4.177.0 was used for the initial release. Add --profile followed by your profile name to the Wrangler commands if you use named profiles. Keep credentials outside Git.
 
