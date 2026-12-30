@@ -6,6 +6,8 @@ When did housing become a social right in Brazil? Why do some English Bibles use
 
 [**Open Babel**](https://babel.ac) · [Constitution](https://babel.ac/constitution) · [Holy](https://babel.ac/holy) · [Research files and sources](manuscripts.md)
 
+[![Babel homepage with Constitution and Holy collections](docs/babel-home.jpg)](https://babel.ac/)
+
 ## Current research
 
 ### Constitution

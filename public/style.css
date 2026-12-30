@@ -1,10 +1,35 @@
 @font-face {
+  font-family: "Babel Manuscripts";
+  src: url(assets/noto-serif-greek.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0370-03FF;
+}
+@font-face {
+  font-family: "Babel Manuscripts";
+  src: url(assets/noto-serif-greek-ext.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+1F00-1FFF;
+}
+@font-face {
+  font-family: "Babel Manuscripts";
+  src: url(assets/noto-serif-hebrew.woff2) format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0590-05FF, U+FB1D-FB4F;
+}
+@font-face {
   font-family: Source;
   src: url(assets/serif.ttf);
+  font-weight: 200 900;
+  font-display: swap;
 }
 @font-face {
   font-family: Inter;
   src: url(assets/inter.ttf);
+  font-weight: 100 900;
+  font-display: swap;
 }
 * {
   box-sizing: border-box;
@@ -28,7 +53,7 @@
   --river-3: #087967;
   --river-4: #834799;
   --river-5: #7d5321;
-  --serif: Source, Georgia, serif;
+  --serif: "Babel Manuscripts", Source, Georgia, serif;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -636,8 +661,7 @@ td button:hover {
 }
 .overlay[lang="grc"] .scan-text {
   font:
-    400 2.85cqw/1.15 "Times New Roman",
-    serif;
+    400 2.85cqw/1.15 var(--serif);
 }
 .folio input {
   z-index: 2;
@@ -925,7 +949,7 @@ strong {
   }
 }
 .reader .serif {
-  font-family: "Times New Roman", serif;
+  font-family: var(--serif);
   font-weight: 400;
 }
 @media (max-width: 700px) {
