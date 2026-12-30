@@ -117,7 +117,7 @@ python3 tests/check.py
 python3 scripts/audit.py
 ~~~
 
-The second command exports shuffled annotation packets to an ignored directory. For a full rebuild use Python 3.12 and curl. The repository includes all 18 text inputs. The model and tokenizer add about 130 MB before installing dependencies.
+The second command exports shuffled annotation packets to an ignored directory. For a full rebuild use Python 3.12 and curl. The repository includes all 23 text inputs. The model and tokenizer add about 130 MB before installing dependencies.
 
 ~~~sh
 python3 -m venv .venv
@@ -130,7 +130,7 @@ python3 -m venv .venv
 .venv/bin/python tests/check.py
 ~~~
 
-The fetch script checks all 20 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`, `node tests/explore.cjs` and `node tests/connections.cjs`. Screenshots go to raw/review/.
+The fetch script checks all 25 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`, `node tests/explore.cjs` and `node tests/connections.cjs`. Screenshots go to raw/review/.
 
 ## Extending Babel
 

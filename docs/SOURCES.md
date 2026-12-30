@@ -2,7 +2,7 @@
 
 Research and file retrieval date · 25 December 2026
 
-The [manuscript catalogue](../manuscripts.md) links the scans, edition files, research references and original downloads. The [input manifest](../data/inputs.json) records the exact download URLs and SHA-256 digests of the 20 inputs consumed by the extraction and embedding scripts. The [passage file](../data/passages.json) preserves the excerpts used in the analysis, including the surrounding English and Portuguese contexts. The [alignment table](../data/alignments.tsv) records the editorial selection for every passage and edition. A blank is missing evidence.
+The [manuscript catalogue](../manuscripts.md) links the scans, edition files, research references and original downloads. The [input manifest](../data/inputs.json) records the exact download URLs and SHA-256 digests of the 25 inputs consumed by the extraction and embedding scripts. The [passage file](../data/passages.json) preserves the excerpts used in the analysis, including the surrounding English and Portuguese contexts. The [alignment table](../data/alignments.tsv) records the editorial selection for every passage and edition. A blank is missing evidence.
 
 ## Claim-level references
 

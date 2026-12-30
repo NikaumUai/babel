@@ -165,10 +165,15 @@ The archived texts are byte-for-byte copies of the inputs in [data/inputs.json](
 | Text | Repository file | Upstream |
 | --- | --- | --- |
 | MorphGNT · Matthew | [61-Mt.txt](research/editions/61-Mt.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt) |
+| MorphGNT · Mark | [62-Mk.txt](research/editions/62-Mk.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt) |
+| MorphGNT · Luke | [63-Lk.txt](research/editions/63-Lk.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt) |
 | MorphGNT · John | [64-Jn.txt](research/editions/64-Jn.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/64-Jn-morphgnt.txt) |
 | MorphGNT · Acts | [65-Ac.txt](research/editions/65-Ac.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt) |
 | MorphGNT · Romans | [66-Ro.txt](research/editions/66-Ro.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt) |
 | MorphGNT · Galatians | [69-Ga.txt](research/editions/69-Ga.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/69-Ga-morphgnt.txt) |
+| MorphGNT · James | [80-Jas.txt](research/editions/80-Jas.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/80-Jas-morphgnt.txt) |
+| MorphGNT · 2 Peter | [82-2Pe.txt](research/editions/82-2Pe.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/82-2Pe-morphgnt.txt) |
+| MorphGNT · Revelation | [87-Re.txt](research/editions/87-Re.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/87-Re-morphgnt.txt) |
 | ASV · 1901 | [ASV.json](research/editions/ASV.json) | [Download](https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/ASV.json) |
 | Douay–Rheims · 1749–50 | [DRC.json](research/editions/DRC.json) | [Download](https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/DRC.json) |
 | Geneva · 1599 | [Geneva1599.json](research/editions/Geneva1599.json) | [Download](https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/Geneva1599.json) |

@@ -143,7 +143,7 @@ def catalog():
     add("## Edition files")
     add("The archived texts are byte-for-byte copies of the inputs in [data/inputs.json](data/inputs.json). The Greek files contain one book each. For large files, use GitHub’s download button. [Edition details and licenses](docs/SOURCES.md#exact-editions-and-attribution) · [Display names and dates](data/editions.json)")
     editions = read("data/editions.json")
-    books = {"61-Mt":"Matthew","64-Jn":"John","65-Ac":"Acts","66-Ro":"Romans","69-Ga":"Galatians"}
+    books = {"61-Mt":"Matthew","62-Mk":"Mark","63-Lk":"Luke","64-Jn":"John","65-Ac":"Acts","66-Ro":"Romans","69-Ga":"Galatians","80-Jas":"James","82-2Pe":"2 Peter","87-Re":"Revelation"}
     aliases = {"rv":"RV","web":"WEB"}
     table = ["| Text | Repository file | Upstream |","| --- | --- | --- |"]
     models = []
