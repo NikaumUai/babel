@@ -360,6 +360,23 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       "?place=matt.16.18",
     );
     assert.equal(await p.inputValue("#place"), "matt.16.18");
+    // The Hebrew file numbers this verse 49:15. The page says so beside the link to it.
+    await p.selectOption("#place", "ps.49.14b");
+    await p.click('.readings [data-edition="source"]');
+    assert.match(
+      await p.locator(".origin").textContent(),
+      /Westminster Leningrad Codex.* 49:15$/,
+    );
+    // Safari refuses more than 100 address changes in 10 seconds. A held key moves faster than that.
+    await p.locator("#thread").focus();
+    for (let i = 0; i < 130; i++)
+      await p.keyboard.press(i < 65 ? "ArrowLeft" : "ArrowRight");
+    const rest = await p.inputValue("#place");
+    if (!home.startsWith("file:"))
+      await p.waitForFunction(
+        (id) => new URLSearchParams(location.search).get("place") === id,
+        rest,
+      );
     await p.go(path + "?place=nowhere");
     assert.equal(await p.inputValue("#place"), "song.8.6");
     await p.context().close();

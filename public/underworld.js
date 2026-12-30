@@ -64,6 +64,8 @@ const Underworld = (() => {
     drawn = "",
     quiet = 0,
     height = 0,
+    written = -Infinity,
+    later,
     stop;
   const index = (id) => places().findIndex((p) => p.id === id);
   const shown = () => hovered ?? index(selected);
@@ -340,7 +342,18 @@ const Underworld = (() => {
       $("#said").textContent =
         `${$("#reference").textContent}. ${word.textContent}`;
     }
-    if (Site.local) return;
+    if (!Site.local) address();
+  }
+
+  // Safari refuses more than 100 address changes in 10 seconds, and a held key asks for more.
+  function address() {
+    clearTimeout(later);
+    const wait = written + 150 - performance.now();
+    if (wait > 0) {
+      later = setTimeout(address, wait);
+      return;
+    }
+    written = performance.now();
     const url = new URL(location.href);
     url.searchParams.set("place", selected);
     history.replaceState(history.state, "", url);
@@ -539,6 +552,7 @@ const Underworld = (() => {
     ['640 60px "Babel Manuscripts"', "ᾅ"],
   ];
   async function bind() {
+    clearTimeout(later);
     stop?.abort();
     chart = null;
     hovered = null;
