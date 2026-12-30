@@ -64,9 +64,14 @@ assert gap[0] is None and gap[3] is None and gap[1].startswith("Assim como o vin
 assert {places[k]["read"]["DRC"][4] for k in ("ps.6.5", "ps.16.10", "ps.116.3", "mark.9.43", "luke.16.23")} == {
     "6:6", "15:10", "114:3", "9:42", "16:22"}
 assert len(places["ps.16.10"]["read"]["KJV"]) == len(places["luke.16.23"]["read"]["Wycliffe"]) == 4
+# The Hebrew counts the heading of a psalm as its first verse and starts Jonah 2 one verse earlier.
+assert {k: p["source"][3] for k, p in places.items() if len(p["source"]) > 3} == {
+    "ps.6.5": "6:6", "ps.9.17": "9:18", "ps.18.5": "18:6", "ps.30.3": "30:4", "ps.31.17": "31:18",
+    "ps.49.14a": "49:15", "ps.49.14b": "49:15", "ps.49.15": "49:16", "ps.55.15": "55:16",
+    "ps.88.3": "88:4", "ps.89.48": "89:49", "jonah.2.2": "2:3"}
 
 for key, p in places.items():
-    text, start, end = p["source"]
+    text, start, end = p["source"][:3]
     assert 0 <= start < end <= len(text), key
     hebrew = re.sub("[^\u05d0-\u05ea]", "", text[start:end])
     if p["word"] == "Sheol":

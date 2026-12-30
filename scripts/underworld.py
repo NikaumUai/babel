@@ -175,7 +175,8 @@ def build():
                 read[ed] = [label.get((ed, form), form), verse, *hits[int(nth) - 1]]
             if at != place:
                 read[ed].append(f"{at[1]}:{at[2]}")
-        places.append({"id": key, "word": kind, "source": [text, *span], "read": read})
+        number = [f"{source[1]}:{source[2]}"] if source != place else []
+        places.append({"id": key, "word": kind, "source": [text, *span, *number], "read": read})
     unsettled = {k: n for k, n in standing.items() if n != used[k]}
     assert not unsettled, f"Say which one with #: {unsettled}"
     result = json.dumps({"editions": editions, "places": places}, ensure_ascii=False, separators=(",", ":"))
