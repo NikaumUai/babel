@@ -224,7 +224,6 @@ const Underworld = (() => {
       <p>${T("Babel found the words and marked them. The verses are the text of these files.", "O Babel localizou as palavras e as marcou. Os versículos são o texto destes arquivos.")}</p>`;
   }
 
-  const ready = () => !!data() && typeof Strands === "object";
   function html() {
     const heading = `<div class="book-heading"><h1>${T("How many hells are in your Bible?", "Quantos infernos há na sua Bíblia?")}</h1>
       <a href="/holy">← ${T("Hell in three passages", "O inferno em três passagens")}</a></div>`;
@@ -552,27 +551,34 @@ const Underworld = (() => {
     ['640 60px "Babel Manuscripts"', "ᾅ"],
   ];
   async function bind() {
-    clearTimeout(later);
     stop?.abort();
+    clearTimeout(later);
     chart = null;
     hovered = null;
     if (!$(".underworld")) return;
     stop = new AbortController();
     const { signal } = stop;
+    // The page brings both files with it. A link from another page brings neither.
+    const files = [];
+    if (!data()) files.push("underworld-data");
+    if (typeof Strands === "undefined") files.push("underworld-chart");
     try {
-      if (!ready()) {
-        await Promise.all(
-          ["underworld-data", "underworld-chart"].map(ConnectionMap.load),
-        );
+      if (files.length) {
+        await Promise.all(files.map(ConnectionMap.load));
         if (signal.aborted) return;
         $(".underworld").outerHTML = Site.resources(html());
       }
     } catch {
       if (signal.aborted) return;
+      // With the verses here and no drawing, the list of words stays. The panel needs the drawing.
+      const waiting = $("#waiting");
+      $(".verse-panel")?.remove();
       // An unknown action renders the page again, and that asks for the files again.
-      $("#waiting").innerHTML =
-        T("The verses did not load. ", "Os versículos não carregaram. ") +
-        btn("underworld", T("Try again", "Tentar de novo"));
+      (waiting || $(".underworld figcaption")).innerHTML =
+        (waiting
+          ? T("The verses did not load. ", "Os versículos não carregaram. ")
+          : T("The chart did not load. ", "O gráfico não carregou. ")) +
+        `<button type="button" class="link" data-act="underworld">${T("Try again", "Tentar de novo")}</button>`;
       return;
     }
     const asked = Site.params().get("place");

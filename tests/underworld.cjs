@@ -381,23 +381,33 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
     assert.equal(await p.inputValue("#place"), "song.8.6");
     await p.context().close();
 
-    // The data can fail to arrive. The page says so and tries again. Only a server lets the test block a file.
-    p = await open({ viewport: { width: 1280, height: 900 } }, "en", null);
-    await p.goto(pageURL(home, "/holy", "en"), {
-      waitUntil: "domcontentloaded",
-    });
-    let blocked = !home.startsWith("file:");
-    await p.route("**/underworld-data.js", (r) =>
-      blocked ? r.abort() : r.continue(),
-    );
-    await p.click(`main a[href="${path}"]`);
-    if (blocked) {
-      await p.waitForSelector('[data-act="underworld"]');
-      blocked = false;
-      await p.click('[data-act="underworld"]');
-    }
-    await p.waitForSelector("#strands.drawn");
-    assert.deepEqual(await hells(p), HELLS.en);
+    // Either file can fail to arrive. The page says so and tries again. Only a server lets the test block a file.
+    const errorsBefore = errors.length;
+    for (const file of ["underworld-data", "underworld-chart"])
+      for (const entry of home.startsWith("file:") ? [] : [path, "/holy"]) {
+        p = await open({ viewport: { width: 1280, height: 900 } }, "en", null);
+        let blocked = true;
+        await p.route(`**/${file}.js`, (r) =>
+          blocked ? r.abort() : r.continue(),
+        );
+        await p.goto(pageURL(home, entry, "en"), {
+          waitUntil: "domcontentloaded",
+        });
+        if (entry !== path) await p.click(`main a[href="${path}"]`);
+        await p.waitForSelector('[data-act="underworld"]');
+        assert.equal(
+          await p.locator(".verse-panel").count(),
+          0,
+          "no buttons that do nothing",
+        );
+        blocked = false;
+        await p.click('[data-act="underworld"]');
+        await p.waitForSelector("#strands.drawn");
+        assert.deepEqual(await hells(p), HELLS.en);
+        assert.equal(errors.length, errorsBefore, `${file} from ${entry}`);
+        await p.context().close();
+      }
+    p = await open({ viewport: { width: 1280, height: 900 } });
     // Leaving while the page is open must not break the next one.
     await p.click('nav a[href="/holy/books"]');
     await p.waitForSelector(".books-top");
