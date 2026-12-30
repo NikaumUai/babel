@@ -143,8 +143,71 @@
         "pt": "Quem está perdido na parábola dos dois filhos?"
       },
       "lead": {
-        "en": "Christians have argued over this story since at least the 3rd century. The disputes are about who can be forgiven, who is lost and who is left outside. Each reader also had a problem to solve in their own day. Start with the world of the story, then follow each question from one voice to the next.",
-        "pt": "Cristãos discutem esta história desde pelo menos o século III. As disputas são sobre quem pode ser perdoado, quem está perdido e quem fica de fora. Cada leitor também tinha um problema a resolver em sua época. Comece pelo mundo da história e depois acompanhe cada pergunta, de uma voz a outra."
+        "en": "This is a study guide to one of the best-known stories Jesus told. You do not need to know church history to follow it. It tells the story first, then takes up four questions Christians have argued over since at least the 3rd century. Each question begins with what is at stake and the words you will need.",
+        "pt": "Este é um guia de estudo de uma das histórias mais conhecidas que Jesus contou. Você não precisa conhecer a história da Igreja para acompanhar. Ele primeiro conta a história e depois trata de quatro perguntas que os cristãos discutem desde pelo menos o século III. Cada pergunta começa explicando o que está em jogo e as palavras de que você vai precisar."
+      },
+      "story": [
+        {
+          "en": "Jesus is eating with people whom others avoid, and religious leaders complain (15:1–2). He answers them with stories about things that are lost.",
+          "pt": "Jesus está comendo com pessoas que os outros evitam, e líderes religiosos reclamam (15,1–2). Ele responde com histórias sobre coisas perdidas."
+        },
+        {
+          "en": "A shepherd has a hundred sheep and loses one. He goes after it until he finds it. A woman has ten coins and loses one at home. She lights a lamp and sweeps until she finds it. Both call their friends to celebrate (15:3–10).",
+          "pt": "Um pastor tem cem ovelhas e perde uma. Ele vai atrás dela até encontrar. Uma mulher tem dez moedas e perde uma dentro de casa. Ela acende uma lâmpada e varre até encontrar. Os dois chamam os amigos para comemorar (15,3–10)."
+        },
+        {
+          "en": "Then a man has two sons. The younger asks for his inheritance, leaves and wastes everything. Hungry and ashamed, he goes home hoping to be hired as a servant. His father runs to him, kisses him and throws a feast (15:11–24).",
+          "pt": "Depois, um homem tem dois filhos. O mais novo pede a herança, vai embora e gasta tudo. Com fome e vergonha, volta para casa esperando ser contratado como empregado. O pai corre até ele, beija-o e dá uma festa (15,11–24)."
+        },
+        {
+          "en": "The elder son hears the music and refuses to go in. He says he has always obeyed and never got a party. The father comes out and pleads with him. The story stops there, and we never learn what he did (15:25–32).",
+          "pt": "O mais velho ouve a música e se recusa a entrar. Diz que sempre obedeceu e nunca ganhou uma festa. O pai sai e insiste com ele. A história para aí, e não ficamos sabendo o que ele fez (15,25–32)."
+        }
+      ],
+      "world": [
+        {
+          "en": "Jesus is eating with tax collectors and people known as sinners. Tax collectors were hated for their greed and for working with the Roman occupiers. Sharing a meal with them looked like acceptance, and Pharisees and scribes complain about it (15:1–2).",
+          "pt": "Jesus come com cobradores de impostos e com pessoas tidas como pecadoras. Os cobradores eram odiados pela ganância e por colaborar com os ocupantes romanos. Sentar à mesa com eles parecia aceitá-los, e fariseus e escribas reclamam disso (15,1–2).",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tax_collector",
+              "title": {
+                "en": "Tax collectors · Wikipedia",
+                "pt": "Cobradores de impostos · Wikipedia"
+              }
+            }
+          ]
+        },
+        {
+          "en": "The younger son asks for his share while his father is alive. By the law in Deuteronomy 21:17 he would get half of what his brother gets. Feeding pigs, unclean animals, was about as low as a Jewish listener could imagine.",
+          "pt": "O filho mais novo pede sua parte com o pai ainda vivo. Pela lei de Deuteronômio 21,17, ele receberia metade do que o irmão recebe. Cuidar de porcos, animais impuros, era quase o mais baixo que um ouvinte judeu poderia imaginar.",
+          "sources": [
+            {
+              "url": "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father",
+              "title": {
+                "en": "IVP commentary",
+                "pt": "Comentário da IVP"
+              }
+            }
+          ]
+        },
+        {
+          "en": "The Gospels show Pharisees mostly in argument with Jesus. Some scholars think the harshest passages reflect later rivalry between the two communities, so Luke’s portrait is not a full account of them.",
+          "pt": "Os Evangelhos mostram os fariseus quase sempre em discussão com Jesus. Alguns estudiosos acham que as passagens mais duras refletem uma rivalidade posterior entre as duas comunidades. O retrato de Lucas, portanto, não conta tudo sobre eles.",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pharisees",
+              "title": {
+                "en": "Pharisees · Wikipedia",
+                "pt": "Fariseus · Wikipedia"
+              }
+            }
+          ]
+        }
+      ],
+      "compare": {
+        "en": "Put the four losses side by side. Look at where each one is lost and who goes looking. Notice, too, whom Luke never calls lost.",
+        "pt": "Ponha as quatro perdas lado a lado. Veja onde cada uma se perde e quem vai procurar. Repare também em quem Lucas nunca chama de perdido."
       },
       "rows": [
         {
@@ -282,12 +345,127 @@
           ]
         }
       ],
+      "word": {
+        "text": [
+          {
+            "en": "Luke uses one verb, ἀπόλλυμι (apóllymi), for the sheep, the coin and the younger son (15:4, 8, 24). It can mean to lose, to perish or to destroy. In 15:17 the son uses it of himself: he is perishing with hunger.",
+            "pt": "Lucas usa um só verbo, ἀπόλλυμι (apóllymi), para a ovelha, a moeda e o filho mais novo (15,4.8.24). Ele pode significar perder, perecer ou destruir. Em 15,17 o filho o usa para si mesmo: está morrendo de fome."
+          },
+          {
+            "en": "Greek had another word for a sheep that wanders, πλανάω (planáō). Matthew uses it when he tells the same parable (18:12–13). He keeps ἀπόλλυμι for the end, where the Father does not want even one of the little ones to perish (18:14). The Greek version of Ezekiel 34:16 puts the two side by side: God will seek the lost and bring back the strayed.",
+            "pt": "O grego tinha outra palavra para a ovelha que se desvia, πλανάω (planáō). Mateus a usa quando conta a mesma parábola (18,12–13). Ele deixa ἀπόλλυμι para o fim, onde o Pai não quer que nem um dos pequeninos se perca (18,14). A versão grega de Ezequiel 34,16 põe as duas lado a lado: Deus vai buscar o perdido e trazer de volta o desviado."
+          },
+          {
+            "en": "John 17:12 uses ἀπόλλυμι for Judas and calls him the son of ἀπώλεια (apṓleia), a noun from the same family. The verb is common, so this alone does not show that John had Luke 15 in mind. In Luke 15 what is lost can still be found.",
+            "pt": "João 17,12 usa ἀπόλλυμι para Judas e o chama de filho da ἀπώλεια (apṓleia), um substantivo da mesma família. O verbo é comum, então isso sozinho não mostra que João pensava em Lucas 15. Em Lucas 15, o que se perdeu ainda pode ser encontrado."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://biblehub.com/greek/622.htm",
+            "title": {
+              "en": "ἀπόλλυμι · Thayer’s lexicon",
+              "pt": "ἀπόλλυμι · léxico de Thayer"
+            }
+          },
+          {
+            "url": "https://biblehub.com/greek/4105.htm",
+            "title": {
+              "en": "πλανάω · Thayer’s lexicon",
+              "pt": "πλανάω · léxico de Thayer"
+            }
+          },
+          {
+            "url": "https://biblehub.com/sepd/ezekiel/34.htm",
+            "title": {
+              "en": "Ezekiel 34 in Greek",
+              "pt": "Ezequiel 34 em grego"
+            }
+          },
+          {
+            "url": "https://github.com/morphgnt/sblgnt",
+            "title": {
+              "en": "SBL Greek New Testament · MorphGNT",
+              "pt": "SBL Greek New Testament · MorphGNT"
+            }
+          }
+        ]
+      },
       "debate": [
         {
           "question": {
             "en": "Can a Christian who falls come home?",
             "pt": "Um cristão que cai pode voltar para casa?"
           },
+          "intro": [
+            {
+              "en": "The younger son leaves, falls and comes back. Early Christians saw their own problem in him. Baptism was the start of a new life. What if someone was baptized and then did something terrible, such as adultery or denying the faith to save their life?",
+              "pt": "O filho mais novo sai, cai e volta. Os primeiros cristãos viram nele um problema deles. O batismo era o começo de uma vida nova. E se alguém fosse batizado e depois fizesse algo terrível, como adultério ou negar a fé para salvar a própria vida?"
+            },
+            {
+              "en": "If the son is a Christian, the father’s embrace means the Church should take such a person back. If he is someone who never believed, the story says nothing about that case. The whole argument turns on who the son is.",
+              "pt": "Se o filho é um cristão, o abraço do pai quer dizer que a Igreja deve aceitar essa pessoa de volta. Se ele é alguém que nunca teve fé, a história não diz nada sobre esse caso. A discussão toda depende de quem é o filho."
+            }
+          ],
+          "terms": [
+            {
+              "term": {
+                "en": "Penance",
+                "pt": "Penitência"
+              },
+              "meaning": {
+                "en": "The path back for someone guilty of a grave sin. In the early Church it was public: the person confessed, showed sorrow and asked to be readmitted.",
+                "pt": "O caminho de volta para quem cometeu um pecado grave. Na Igreja antiga era público: a pessoa confessava, mostrava arrependimento e pedia para ser readmitida."
+              }
+            },
+            {
+              "term": {
+                "en": "Montanists",
+                "pt": "Montanistas"
+              },
+              "meaning": {
+                "en": "A Christian movement that began in the 2nd century. It claimed new prophecies and asked for a stricter life.",
+                "pt": "Movimento cristão que surgiu no século II. Dizia ter novas profecias e pedia uma vida mais rígida."
+              }
+            },
+            {
+              "term": {
+                "en": "Novatians",
+                "pt": "Novacianos"
+              },
+              "meaning": {
+                "en": "Followers of Novatian, a priest in Rome in the 3rd century. They would not readmit people who had given up the faith under persecution.",
+                "pt": "Seguidores de Novaciano, um padre de Roma no século III. Não readmitiam quem tinha abandonado a fé durante a perseguição."
+              }
+            },
+            {
+              "term": {
+                "en": "Donatists",
+                "pt": "Donatistas"
+              },
+              "meaning": {
+                "en": "A church in North Africa that split off in the 4th century. It held that clergy who gave way under persecution had lost their right to serve.",
+                "pt": "Igreja do norte da África que se separou no século IV. Dizia que os clérigos que cederam na perseguição tinham perdido o direito de servir."
+              }
+            },
+            {
+              "term": {
+                "en": "Sin against the Holy Spirit",
+                "pt": "Pecado contra o Espírito Santo"
+              },
+              "meaning": {
+                "en": "The one sin Jesus says will not be forgiven. He says it to people who claimed his power to heal came from a demon.",
+                "pt": "O único pecado que Jesus diz que não será perdoado. Ele diz isso a pessoas que afirmavam que seu poder de curar vinha de um demônio."
+              }
+            }
+          ],
+          "read": [
+            "luke.15.20",
+            "matt.12.31",
+            "acts.8.22",
+            "matt.27.4",
+            "john.17.12"
+          ],
           "turns": [
             {
               "who": {
@@ -703,15 +881,82 @@
             }
           ],
           "rest": {
-            "en": "The question has moved. Tertullian asks how grave the sin is. Augustine asks whether the person is still willing to return.",
-            "pt": "A pergunta mudou de lugar. Tertuliano pergunta qual é a gravidade do pecado. Agostinho pergunta se a pessoa ainda aceita voltar."
-          }
+            "en": "The question changes along the way. For the stricter Tertullian, some sins are too grave for the Church to pardon. For Ambrose, no one who repents should be turned away. For Augustine, only refusing forgiveness to the very end shuts a person out.",
+            "pt": "A pergunta muda pelo caminho. Para o Tertuliano mais rígido, há pecados graves demais para a Igreja perdoar. Para Ambrósio, ninguém que se arrepende deve ser mandado embora. Para Agostinho, só fica de fora quem recusa o perdão até o fim."
+          },
+          "ask": [
+            {
+              "en": "Is the younger son already part of the family before he leaves? What does that suggest about who he stands for?",
+              "pt": "O filho mais novo já era da família antes de sair? O que isso sugere sobre quem ele representa?"
+            },
+            {
+              "en": "Tertullian feared that easy pardon would make sin cheap. Ambrose feared that refusing it would drive people to despair. Which danger seems greater to you?",
+              "pt": "Tertuliano temia que o perdão fácil banalizasse o pecado. Ambrósio temia que negá-lo levasse ao desespero. Qual perigo lhe parece maior?"
+            }
+          ]
         },
         {
           "question": {
             "en": "The coin is lost at home. Whose home?",
             "pt": "A moeda se perde em casa. Casa de quem?"
           },
+          "intro": [
+            {
+              "en": "We usually picture the lost as people far from God. But this coin never leaves the house. Could someone be lost while still living among believers?",
+              "pt": "Costumamos imaginar os perdidos como pessoas longe de Deus. Mas esta moeda nunca sai de casa. Alguém pode estar perdido mesmo vivendo entre os que creem?"
+            },
+            {
+              "en": "The answer depends on what the house stands for. It may be the whole world, the people of Israel or the Church. It may also be just a house. Some readers go further and use the coin to understand the elder son, who also never left home.",
+              "pt": "A resposta depende do que a casa representa. Pode ser o mundo inteiro, o povo de Israel ou a Igreja. Também pode ser só uma casa. Alguns leitores vão além e usam a moeda para entender o filho mais velho, que também nunca saiu de casa."
+            }
+          ],
+          "terms": [
+            {
+              "term": {
+                "en": "Pagan",
+                "pt": "Pagão"
+              },
+              "meaning": {
+                "en": "Here, someone who is neither Jewish nor Christian. Ancient Christian writers used it for people who worshiped other gods.",
+                "pt": "Aqui, alguém que não é judeu nem cristão. Os autores cristãos antigos usavam a palavra para quem adorava outros deuses."
+              }
+            },
+            {
+              "term": {
+                "en": "Drachma",
+                "pt": "Dracma"
+              },
+              "meaning": {
+                "en": "The Greek silver coin in the story, worth about a day’s wages.",
+                "pt": "A moeda grega de prata da história. Valia mais ou menos um dia de trabalho."
+              }
+            },
+            {
+              "term": {
+                "en": "Parable",
+                "pt": "Parábola"
+              },
+              "meaning": {
+                "en": "A short story told to make a point. Readers disagree about how many of its details carry meaning.",
+                "pt": "Uma história curta contada para ensinar algo. Os leitores discordam sobre quantos detalhes dela têm significado."
+              }
+            },
+            {
+              "term": {
+                "en": "Pietism",
+                "pt": "Pietismo"
+              },
+              "meaning": {
+                "en": "A renewal movement among German Lutherans in the 17th and 18th centuries.",
+                "pt": "Movimento de renovação entre luteranos alemães nos séculos XVII e XVIII."
+              }
+            }
+          ],
+          "read": [
+            "luke.15.4",
+            "luke.15.8",
+            "matt.18.12"
+          ],
           "turns": [
             {
               "who": {
@@ -1117,15 +1362,73 @@
             }
           ],
           "rest": {
-            "en": "Is “in the house” a clue, or just where people lose coins? Lunn and Silva depend on the answer. Luke never says what a sheep or a coin knows.",
-            "pt": "“Dentro da casa” é uma pista ou só o lugar onde se perdem moedas? Lunn e Silva dependem da resposta. Lucas nunca diz o que uma ovelha ou uma moeda sabem."
-          }
+            "en": "Tertullian keeps the lost outside the Church. Plumptre, Lunn and Silva allow that a person can be lost inside it, or among God’s people. Everything depends on whether “in the house” is a clue or just where people lose coins. Luke never says what a sheep or a coin knows.",
+            "pt": "Tertuliano mantém os perdidos fora da Igreja. Plumptre, Lunn e Silva admitem que alguém pode se perder dentro dela, ou no meio do povo de Deus. Tudo depende de “dentro da casa” ser uma pista ou só o lugar onde se perdem moedas. Lucas nunca diz o que uma ovelha ou uma moeda sabem."
+          },
+          "ask": [
+            {
+              "en": "Read the two short stories again. Which differences seem meant, and which only make each story work?",
+              "pt": "Leia de novo as duas histórias curtas. Que diferenças parecem intencionais, e quais só fazem a história funcionar?"
+            },
+            {
+              "en": "How would someone find out that they were lost without having left?",
+              "pt": "Como alguém descobriria que está perdido sem ter saído?"
+            }
+          ]
         },
         {
           "question": {
             "en": "Who is the elder son?",
             "pt": "Quem é o filho mais velho?"
           },
+          "intro": [
+            {
+              "en": "Most people remember the son who left. But Jesus tells the story to people who are complaining, and the elder son complains too. Whoever he stands for is being told something hard.",
+              "pt": "Quase todo mundo se lembra do filho que saiu. Mas Jesus conta a história a pessoas que estão reclamando, e o filho mais velho também reclama. Quem ele representa está ouvindo algo difícil."
+            },
+            {
+              "en": "For centuries many Christians said he was the Jewish people. Others said he was only the group in front of Jesus that day. More recent readers turn the question on themselves.",
+              "pt": "Por séculos, muitos cristãos disseram que ele era o povo judeu. Outros disseram que era só o grupo que estava diante de Jesus naquele dia. Leitores mais recentes voltam a pergunta para si mesmos."
+            }
+          ],
+          "terms": [
+            {
+              "term": {
+                "en": "Pharisees",
+                "pt": "Fariseus"
+              },
+              "meaning": {
+                "en": "A Jewish group that cared about living by God’s law in everyday life.",
+                "pt": "Grupo judaico que se preocupava em viver a lei de Deus no dia a dia."
+              }
+            },
+            {
+              "term": {
+                "en": "Scribes",
+                "pt": "Escribas"
+              },
+              "meaning": {
+                "en": "People trained to read, copy and teach the law of Moses.",
+                "pt": "Pessoas preparadas para ler, copiar e ensinar a lei de Moisés."
+              }
+            },
+            {
+              "term": {
+                "en": "Grace",
+                "pt": "Graça"
+              },
+              "meaning": {
+                "en": "God’s favor given freely, not as payment for good behavior.",
+                "pt": "O favor de Deus dado de presente, e não como pagamento por bom comportamento."
+              }
+            }
+          ],
+          "read": [
+            "luke.15.2",
+            "luke.15.29",
+            "luke.15.31",
+            "eph.2.17"
+          ],
           "turns": [
             {
               "who": {
@@ -1438,15 +1741,63 @@
             }
           ],
           "rest": {
-            "en": "The first three readings are Christian claims about Jews. They do not describe how Jews understand themselves. A modern Jewish reading is still missing here.",
-            "pt": "As três primeiras leituras são afirmações cristãs sobre os judeus. Não descrevem como os judeus entendem a si mesmos. Ainda falta aqui uma leitura judaica moderna."
-          }
+            "en": "The elder son has been a people, a group of leaders and every one of us. The first three readings are Christian claims about Jews and do not describe how Jews understand themselves. A modern Jewish reading is still missing here.",
+            "pt": "O filho mais velho já foi um povo, um grupo de líderes e cada um de nós. As três primeiras leituras são afirmações cristãs sobre os judeus e não descrevem como os judeus entendem a si mesmos. Ainda falta aqui uma leitura judaica moderna."
+          },
+          "ask": [
+            {
+              "en": "Is the elder son’s complaint fair? What does the father answer, and what does he leave unanswered?",
+              "pt": "A reclamação do filho mais velho é justa? O que o pai responde, e o que deixa sem resposta?"
+            },
+            {
+              "en": "What changes if he stands for you instead of for someone else?",
+              "pt": "O que muda se ele representar você, e não outra pessoa?"
+            }
+          ]
         },
         {
           "question": {
             "en": "Does he go in to the feast?",
             "pt": "Ele entra na festa?"
           },
+          "intro": [
+            {
+              "en": "The first two stories end with a party. This one ends with the father outside, talking to a son who will not come in. Luke does not say what happened next.",
+              "pt": "As duas primeiras histórias terminam em festa. Esta termina com o pai do lado de fora, falando com um filho que não quer entrar. Lucas não diz o que aconteceu depois."
+            },
+            {
+              "en": "Some readers finish the story. Others think the missing ending is the point, because the people listening have to supply it.",
+              "pt": "Alguns leitores terminam a história. Outros acham que o final que falta é o mais importante, porque quem ouve é que precisa completá-lo."
+            }
+          ],
+          "terms": [
+            {
+              "term": {
+                "en": "Conversion",
+                "pt": "Conversão"
+              },
+              "meaning": {
+                "en": "Turning back to God. Augustine also uses the idea for Jews who become Christians.",
+                "pt": "Voltar-se para Deus. Agostinho usa a ideia também para judeus que se tornam cristãos."
+              }
+            },
+            {
+              "term": {
+                "en": "Reconciliation",
+                "pt": "Reconciliação"
+              },
+              "meaning": {
+                "en": "Making peace again between people who had broken apart.",
+                "pt": "Fazer as pazes entre pessoas que tinham se separado."
+              }
+            }
+          ],
+          "read": [
+            "luke.15.1",
+            "luke.15.25",
+            "luke.15.28",
+            "john.6.44"
+          ],
           "turns": [
             {
               "who": {
@@ -1653,98 +2004,21 @@
             }
           ],
           "rest": {
-            "en": "Would you go in?",
-            "pt": "Você entraria?"
-          }
-        }
-      ],
-      "world": [
-        {
-          "en": "Jesus is eating with tax collectors and people known as sinners. Tax collectors were hated for their greed and for working with the Roman occupiers. Sharing a meal with them looked like acceptance, and Pharisees and scribes complain about it (15:1–2).",
-          "pt": "Jesus come com cobradores de impostos e com pessoas tidas como pecadoras. Os cobradores eram odiados pela ganância e por colaborar com os ocupantes romanos. Sentar à mesa com eles parecia aceitá-los, e fariseus e escribas reclamam disso (15,1–2).",
-          "sources": [
+            "en": "Augustine writes an ending. The IVP commentary, Lunn and Silva leave the choice with the listeners. John Paul II says the feast stays incomplete until the brothers make peace.",
+            "pt": "Agostinho escreve um final. O comentário da IVP, Lunn e Silva deixam a escolha com quem ouve. João Paulo II diz que a festa fica incompleta até os irmãos fazerem as pazes."
+          },
+          "ask": [
             {
-              "url": "https://en.wikipedia.org/wiki/Tax_collector",
-              "title": {
-                "en": "Tax collectors · Wikipedia",
-                "pt": "Cobradores de impostos · Wikipedia"
-              }
-            }
-          ]
-        },
-        {
-          "en": "The younger son asks for his share while his father is alive. By the law in Deuteronomy 21:17 he would get half of what his brother gets. Feeding pigs, unclean animals, was about as low as a Jewish listener could imagine.",
-          "pt": "O filho mais novo pede sua parte com o pai ainda vivo. Pela lei de Deuteronômio 21,17, ele receberia metade do que o irmão recebe. Cuidar de porcos, animais impuros, era quase o mais baixo que um ouvinte judeu poderia imaginar.",
-          "sources": [
+              "en": "How would you end the story?",
+              "pt": "Como você terminaria a história?"
+            },
             {
-              "url": "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father",
-              "title": {
-                "en": "IVP commentary",
-                "pt": "Comentário da IVP"
-              }
-            }
-          ]
-        },
-        {
-          "en": "The Gospels show Pharisees mostly in argument with Jesus. Some scholars think the harshest passages reflect later rivalry between the two communities, so Luke’s portrait is not a full account of them.",
-          "pt": "Os Evangelhos mostram os fariseus quase sempre em discussão com Jesus. Alguns estudiosos acham que as passagens mais duras refletem uma rivalidade posterior entre as duas comunidades. O retrato de Lucas, portanto, não conta tudo sobre eles.",
-          "sources": [
-            {
-              "url": "https://en.wikipedia.org/wiki/Pharisees",
-              "title": {
-                "en": "Pharisees · Wikipedia",
-                "pt": "Fariseus · Wikipedia"
-              }
+              "en": "Would you go in?",
+              "pt": "Você entraria?"
             }
           ]
         }
-      ],
-      "word": {
-        "text": [
-          {
-            "en": "Luke uses one verb, ἀπόλλυμι (apóllymi), for the sheep, the coin and the younger son (15:4, 8, 24). It can mean to lose, to perish or to destroy. In 15:17 the son uses it of himself: he is perishing with hunger.",
-            "pt": "Lucas usa um só verbo, ἀπόλλυμι (apóllymi), para a ovelha, a moeda e o filho mais novo (15,4.8.24). Ele pode significar perder, perecer ou destruir. Em 15,17 o filho o usa para si mesmo: está morrendo de fome."
-          },
-          {
-            "en": "Greek had another word for a sheep that wanders, πλανάω (planáō). Matthew uses it when he tells the same parable (18:12–13). He keeps ἀπόλλυμι for the end, where the Father does not want even one of the little ones to perish (18:14). The Greek version of Ezekiel 34:16 puts the two side by side: God will seek the lost and bring back the strayed.",
-            "pt": "O grego tinha outra palavra para a ovelha que se desvia, πλανάω (planáō). Mateus a usa quando conta a mesma parábola (18,12–13). Ele deixa ἀπόλλυμι para o fim, onde o Pai não quer que nem um dos pequeninos se perca (18,14). A versão grega de Ezequiel 34,16 põe as duas lado a lado: Deus vai buscar o perdido e trazer de volta o desviado."
-          },
-          {
-            "en": "John 17:12 uses ἀπόλλυμι for Judas and calls him the son of ἀπώλεια (apṓleia), a noun from the same family. The verb is common, so this alone does not show that John had Luke 15 in mind. In Luke 15 what is lost can still be found.",
-            "pt": "João 17,12 usa ἀπόλλυμι para Judas e o chama de filho da ἀπώλεια (apṓleia), um substantivo da mesma família. O verbo é comum, então isso sozinho não mostra que João pensava em Lucas 15. Em Lucas 15, o que se perdeu ainda pode ser encontrado."
-          }
-        ],
-        "sources": [
-          {
-            "url": "https://biblehub.com/greek/622.htm",
-            "title": {
-              "en": "ἀπόλλυμι · Thayer’s lexicon",
-              "pt": "ἀπόλλυμι · léxico de Thayer"
-            }
-          },
-          {
-            "url": "https://biblehub.com/greek/4105.htm",
-            "title": {
-              "en": "πλανάω · Thayer’s lexicon",
-              "pt": "πλανάω · léxico de Thayer"
-            }
-          },
-          {
-            "url": "https://biblehub.com/sepd/ezekiel/34.htm",
-            "title": {
-              "en": "Ezekiel 34 in Greek",
-              "pt": "Ezequiel 34 em grego"
-            }
-          },
-          {
-            "url": "https://github.com/morphgnt/sblgnt",
-            "title": {
-              "en": "SBL Greek New Testament · MorphGNT",
-              "pt": "SBL Greek New Testament · MorphGNT"
-            }
-          }
-        ]
-      }
+      ]
     }
   ]
 }

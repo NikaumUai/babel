@@ -185,6 +185,10 @@ for case in db["interpretations"]["cases"]:
         continue
     assert all(len(c["cells"])==len(case["rows"]) for g in case["groups"] for c in g["columns"])
     assert all(w["sources"] for w in case["world"]+[case["word"]])
+    for d in case["debate"]:
+        assert all(d[k] for k in ("intro","terms","read","turns","ask"))
+        for book,chapter,verse in (ref.split(".") for ref in d["read"]):
+            assert int(chapter) and int(verse) and book in {**db["books-ot"],**db["books-nt"]}
     for turn in (t for d in case["debate"] for t in d["turns"]):
         assert turn["path"] and turn["sources"]
         assert "setting" not in turn or turn["setting"]["sources"]
