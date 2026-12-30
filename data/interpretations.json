@@ -132,6 +132,74 @@
           "pt": "Uma forma plural em hebraico pode ter sentido singular. A terminação sozinha não decide o significado."
         }
       ]
+    },
+    {
+      "refs": [
+        "luke.15.11",
+        "luke.15.2"
+      ],
+      "question": {
+        "en": "Who is lost in the parable of the two sons?",
+        "pt": "Quem está perdido na parábola dos dois filhos?"
+      },
+      "note": {
+        "en": "Jesus tells the story after Pharisees and scribes complain that he eats with sinners (15:2). The father goes out to both sons (15:20, 28). Only the younger is called lost (15:24, 32), and the story ends before the elder responds. Identifying the elder son with the Jews records a Christian interpretation. It does not describe Judaism.",
+        "pt": "Jesus conta a história depois que fariseus e escribas reclamam que ele come com pecadores (15,2). O pai sai ao encontro dos dois filhos (15,20.28). Só o mais novo é chamado de perdido (15,24.32), e a história termina antes da resposta do mais velho. Identificar o filho mais velho com os judeus registra uma interpretação cristã. Não descreve o judaísmo."
+      },
+      "answers": [
+        {
+          "url": "https://www.crossway.org/articles/tim-keller-on-pleasing-god-self-salvation-and-two-lost-sons/",
+          "name": {
+            "en": "Timothy Keller",
+            "pt": "Timothy Keller"
+          },
+          "work": {
+            "en": "The Prodigal God (2008), quoted and summarized by Matt Smethurst",
+            "pt": "The Prodigal God (2008), citado e resumido por Matt Smethurst"
+          },
+          "en": "Both sons are lost. The younger returns, while the elder’s pride in his obedience keeps him from the feast. The ending confronts the Pharisees.",
+          "pt": "Os dois filhos estão perdidos. O mais novo volta, mas o orgulho da própria obediência mantém o mais velho fora da festa. O final confronta os fariseus."
+        },
+        {
+          "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
+          "name": {
+            "en": "Augustine",
+            "pt": "Agostinho"
+          },
+          "work": {
+            "en": "Sermon 112A",
+            "pt": "Sermão 112A"
+          },
+          "en": "The sons are two peoples. The elder is the Jews. The younger is the Gentiles, who forget their Creator, squander his gifts and return.",
+          "pt": "Os filhos são dois povos. O mais velho são os judeus. O mais novo são os gentios, que esquecem o Criador, desperdiçam seus dons e voltam."
+        },
+        {
+          "url": "https://www.newadvent.org/fathers/0407.htm",
+          "name": {
+            "en": "Tertullian",
+            "pt": "Tertuliano"
+          },
+          "work": {
+            "en": "On Modesty, chapters 8–9",
+            "pt": "Sobre a modéstia, capítulos 8–9"
+          },
+          "en": "The younger son is a pagan coming to God for the first time, rather than a Christian who sinned after baptism. The elder son fits the Jews only in his envy.",
+          "pt": "O filho mais novo é um pagão que chega a Deus pela primeira vez, e não um cristão que pecou depois do batismo. O mais velho só corresponde aos judeus na inveja."
+        },
+        {
+          "url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/v_the_many_forms_of_penance_in_christian_life.html",
+          "name": {
+            "en": "Catechism of the Catholic Church",
+            "pt": "Catecismo da Igreja Católica"
+          },
+          "work": {
+            "en": "§1439",
+            "pt": "§1439"
+          },
+          "en": "The merciful father stands at the center. The younger son’s misery, reflection, confession and journey home describe conversion and repentance.",
+          "pt": "O pai misericordioso está no centro. A miséria, a reflexão, a confissão e a volta do filho mais novo descrevem a conversão e o arrependimento."
+        }
+      ]
     }
   ]
 }

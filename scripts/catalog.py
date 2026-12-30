@@ -260,6 +260,9 @@ def catalog():
     add("## Interpretation")
     add("[Search, selection, votes and licenses](docs/RECEPTION.md#interpretation) · [Snapshot and adaptations](data/interpretations.json)")
     for case in read("data/interpretations.json")["cases"]:
+        if "thread" not in case:
+            add(link(" · ".join(case["refs"]),"https://babel.ac/holy/interpret/"+case["refs"][0].replace(".","/"))+" · "+case["question"]["en"]+" · "+" · ".join(link(a["name"]["en"]+", "+a["work"]["en"],a["url"]) for a in case["answers"]))
+            continue
         add(link(" · ".join(case["refs"]),case["thread"])+" · "+" · ".join(link(a["name"],a["url"])+" ("+a["license"]+")" for a in case["answers"]))
     add("## Historical comparisons")
     add("[Comparison method](CONTRIBUTING.md#compare-historical-records) · [Bible origins, prayers and preaching](data/history-pairs.json) · [Institutional history](data/church-history.json) · [Mass responses](data/mass-comparisons.json) · [Book witnesses](data/book-evidence.json)")

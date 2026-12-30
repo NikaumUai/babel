@@ -168,7 +168,17 @@ assert sum(not any(a<=x<=b for a,b in links[y]) for x,y in single)==25280
 assert len(db["authors"])==73
 assert len(db["mass-order"])==52
 assert {row['part'] for row in db["mass-order"]}=={1,2,3,4}
-assert len(db["interpretations"]["cases"])==5
+assert len(db["interpretations"]["cases"])==6
+for case in db["interpretations"]["cases"]:
+    assert all(coord(ref) is not None for ref in case["refs"])
+    for a in case["answers"]:
+        assert a["url"].startswith("https://") and a["name"] and a["en"] and a["pt"]
+        if "thread" in case:
+            assert a["license"].startswith("CC BY-SA") and isinstance(a["score"],int)
+        else:
+            assert all(a[field][lang] for field in ("name","work") for lang in ("en","pt")) and "score" not in a
+    if "thread" not in case:
+        assert all(case[field][lang] for field in ("question","note") for lang in ("en","pt"))
 assert len(references["ratings"])==51
 for i,r in references["ratings"].items():
     a,b,end,_=records[i]

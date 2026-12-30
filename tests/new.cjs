@@ -120,6 +120,18 @@ const home =
         state: "attached",
       });
       assert.equal(await p.locator("#answers article").count(), 2);
+      await p.fill("#quote-search", lang === "pt" ? "Lucas 15,11" : "Luke 15:11");
+      await p.locator("#found a").click();
+      await p.waitForFunction(
+        () => Site.path() === "/holy/interpret/luke/15/11",
+      );
+      await p.waitForSelector("#reading h3");
+      assert.equal(await p.locator("#answers strong").count(), 4);
+      assert.equal(
+        await p.locator('#reading a[href*="stackexchange.com"]').count(),
+        0,
+      );
+      await shot("two-sons");
       await p.fill(
         "#quote-search",
         lang === "pt" ? "no princípio" : "in the beginning God created",

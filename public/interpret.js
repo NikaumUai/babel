@@ -137,10 +137,15 @@ ${subviews(false)}
 <section><h2>${T("Interpretations", "Interpretações")}</h2>
 ${
   item
-    ? `<div id="answers">${item.answers.map((a) => `<article><p>${tr(a)}</p></article>`).join("")}</div>
+    ? item.thread
+      ? `<div id="answers">${item.answers.map((a) => `<article><p>${tr(a)}</p></article>`).join("")}</div>
 <details class="citations"><summary>${T("Sources", "Fontes")}</summary><p>${T("Adapted from Biblical Hermeneutics. Net votes on 25 Dec 2026.", "Adaptações de Biblical Hermeneutics. Votos líquidos em 25 dez. 2026.")}</p>
 <ol>${item.answers.map((a) => `<li>${out(a.url, a.name)} · +${a.score} · ${out("https://creativecommons.org/licenses/by-sa/" + a.license.slice(-3) + "/", a.license)}</li>`).join("")}</ol>
 ${out(item.thread, T("Discussion", "Debate"))}</details>`
+      : `<h3>${tr(item.question)}</h3><p>${tr(item.note)}</p>
+<div id="answers">${item.answers.map((a) => `<article><p><strong>${tr(a.name)}</strong></p><p>${tr(a)}</p></article>`).join("")}</div>
+<details class="citations"><summary>${T("Sources", "Fontes")}</summary><p>${T("Summaries of published works.", "Resumos de obras publicadas.")}</p>
+<ol>${item.answers.map((a) => `<li>${out(a.url, tr(a.name) + " · " + tr(a.work))}</li>`).join("")}</ol></details>`
     : `<p>${T("No answers reviewed here yet.", "Ainda não há respostas revisadas aqui.")}</p>${out("https://hermeneutics.stackexchange.com/search?q=" + encodeURIComponent(label(ref, "en")), T("Search Biblical Hermeneutics", "Pesquisar no Biblical Hermeneutics"))}`
 }</section>`;
   }

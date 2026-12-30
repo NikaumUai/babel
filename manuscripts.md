@@ -1345,6 +1345,8 @@ Who can enter the religious community?
 
 [gen.1.1](https://hermeneutics.stackexchange.com/questions/8331) · [user2910](https://hermeneutics.stackexchange.com/a/8336) (CC BY-SA 3.0) · [user862](https://hermeneutics.stackexchange.com/a/8337) (CC BY-SA 3.0)
 
+[luke.15.11 · luke.15.2](https://babel.ac/holy/interpret/luke/15/11) · Who is lost in the parable of the two sons? · [Timothy Keller, The Prodigal God (2008), quoted and summarized by Matt Smethurst](https://www.crossway.org/articles/tim-keller-on-pleasing-god-self-salvation-and-two-lost-sons/) · [Augustine, Sermon 112A](https://www.sermonindex.net/books/writings-augustine-of-hippo/296) · [Tertullian, On Modesty, chapters 8–9](https://www.newadvent.org/fathers/0407.htm) · [Catechism of the Catholic Church, §1439](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/v_the_many_forms_of_penance_in_christian_life.html)
+
 ## Historical comparisons
 
 [Comparison method](CONTRIBUTING.md#compare-historical-records) · [Bible origins, prayers and preaching](data/history-pairs.json) · [Institutional history](data/church-history.json) · [Mass responses](data/mass-comparisons.json) · [Book witnesses](data/book-evidence.json)
