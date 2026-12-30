@@ -86,6 +86,7 @@ words, _ = verse("romans", 6, 9)
 assert not any(w[2] == 2 or any("ετι" == r[1] for r in w[5]) for w in words) and next(w for w in words if w[0] == "οὐκέτι")[2] == 0
 assert [w for w, _ in t.respaced([("ουκ", True), ("ετι", True)], ["ουκετι"])] == ["ουκετι"]
 assert [w for w, _ in t.respaced([("καθεισ", True)], ["κατα", "ισ"])] == ["καθ", "εισ"]
+assert [w for w, _ in t.respaced([("ιδε", True), ("συ", True)], ["ι", "δε", "συ"])] == ["ιδε", "συ"]
 assert [w for w, _ in t.respaced([("και", True), ("εν", True)], ["κε", "εν"])] == ["και", "εν"]
 # Ephesians 2:5: without accents "by whose grace" looks like "not by grace". It is not a denial.
 words, names = verse("ephesians", 2, 5)

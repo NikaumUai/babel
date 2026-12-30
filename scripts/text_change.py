@@ -360,13 +360,16 @@ def judge(base, reading, lexicon):
     return best
 
 
+BEHOLD = level("ιδε")  # Romans 2:17: "behold" and "but if" (ει δε) sound alike, and the King James translates "behold".
+
+
 def respaced(kept, target):
     """Read the letters with the word breaks of the reference: "ουκ ετι" as "ουκετι", and "καθεισ" as "καθ εισ". Early copies have no spaces, so the break is a later choice."""
     kept = list(kept)
     levels = [level(w) for w, _ in kept]
     for i in range(len(kept) - 1, 0, -1):
         one = level(kept[i - 1][0] + kept[i][0])
-        if (one in target and one not in levels[i - 1:i + 1] and kept[i - 1][0][-1:] != kept[i][0][:1]
+        if (one in target and one != BEHOLD and one not in levels[i - 1:i + 1] and kept[i - 1][0][-1:] != kept[i][0][:1]
                 and (levels.count(one) < target.count(one) or not {levels[i - 1], levels[i]} <= set(target))):
             kept[i - 1:i + 1] = [(kept[i - 1][0] + kept[i][0], kept[i - 1][1] and kept[i][1])]
             levels[i - 1:i + 1] = [one]
@@ -374,7 +377,7 @@ def respaced(kept, target):
     for i in range(len(kept) - 1, -1, -1):
         text = kept[i][0]
         cut = next((k for a, b in pairs for k in range(1, len(text)) if text[k - 1] != text[k] and level(text[:k]) == a and level(text[k:]) == b), 0)
-        if cut and levels[i] not in target:
+        if cut and levels[i] not in target and levels[i] != BEHOLD:
             kept[i:i + 1] = [(text[:cut], kept[i][1]), (text[cut:], kept[i][1])]
             levels[i:i + 1] = [level(text[:cut]), level(text[cut:])]
     return kept

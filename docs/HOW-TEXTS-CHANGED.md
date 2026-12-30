@@ -17,9 +17,9 @@ We compared the copies made to the end of the 9th century. A word is **secure** 
 | Romans | 7,055 | 89.5% (88.4 to 90.5) | 7.1% | 3.4% (2.7 to 4.2) |
 | Galatians | 2,226 | 85.0% (83.1 to 86.8) | 10.8% | 4.2% (3.2 to 5.5) |
 | Ephesians | 2,416 | 86.8% (85.3 to 88.3) | 9.3% | 3.9% (3.1 to 4.8) |
-| All three | 11,697 | 88.1% (87.3 to 88.9) | 8.2% | 3.7% (3.2 to 4.2) |
+| All three | 11,697 | 88.1% (87.3 to 88.8) | 8.3% | 3.7% (3.2 to 4.2) |
 
-About two verses in three have no disputed word. If a single early copy is enough to raise a doubt, only 64.2% of the words are secure and 18.3% are disputed. Those extra doubts rest on a single copy each. Codex Claromontanus is related to Augiensis and Boernerianus. If the three count as one copy, 3.0% of the words are disputed.
+About two verses in three have no disputed word. If a single early copy is enough to raise a doubt, only 64.1% of the words are secure and 18.3% are disputed. Those extra doubts rest on a single copy each. Codex Claromontanus is related to Augiensis and Boernerianus. If the three count as one copy, 3.0% of the words are disputed.
 
 The dispute matters most where a word carries the argument. In Romans 5:1 the early copies split between "we have peace" and "let us have peace". In Romans 10:17 they split between the word of Christ and the word of God. In Ephesians 5:9 they split between the fruit of light and the fruit of the Spirit. The pages list the twelve most divided words of each letter.
 
@@ -137,14 +137,14 @@ The [plan](../research/how-texts-changed/PLAN.md) was committed before any resul
 - Another round of the same check found more mistakes, all fixed.
   - Notes in the margin of some copies had been read as text. In Ephesians 5:14 one note names a "hidden book of Jeremiah".
   - An added "not" had been graded as a shade. It now counts as a change of meaning, as in Romans 4:19, where eight early copies say that Abraham did not consider his body.
-  - One word written with a space had been read as two, and two words written without one had been read as another word. Early copies have no spaces, so the letters now decide. Romans 6:9 and Romans 12:5 were affected.
-  - Fourteen misspellings had been taken for other words.
+  - One word written with a space had been read as two, and two words written without one had been read as another word. Early copies have no spaces, so the letters now decide. One pair is left alone: in Romans 2:17 the same sounds can mean "behold" or "but if". Romans 6:9 and Romans 12:5 were affected.
+  - Fourteen misspelled forms were in no word list and had been counted as disputes.
 - These steps moved the number of disputed words from 416 to 404, 378, 443 and now 429, or from 3.6% to 3.7% of the total. The copying figure is now 1.445%, shown as 1.4%.
+- The formatting of the plan changed after it was committed: the pairs of Greek words now stand in code marks. Its words did not change.
 
 **Why one "not" is an exception.** Without accents, Greek οὐ ("not") and οὗ ("whose", "whom") are the same two letters. The program reads οὐκ and οὐχ as "not" everywhere. It reads the short form as "not" too, with three exceptions: after a preposition, as in "through whom"; before a vowel, where "not" would take its longer form; and in Ephesians 2:5. There the copies add "by whose grace you have been saved", and no rule about the neighbouring letters can tell that from "not by grace". We checked every place where a copy adds or swaps in this word, 137 in all.
 
 **The labels were read again.** We read every reading that can change the sense of a disputed word, and every label that says "not", "no", "nor" or "still", in English and Portuguese. The verdicts are in [label-check.tsv](../research/how-texts-changed/label-check.tsv). A label now appears only when the Greek form has one meaning or when it was written by hand for this study. Otherwise the page shows the Greek alone. No person who reads Greek has done this check.
-- The formatting of the plan changed after it was committed: the pairs of Greek words now stand in code marks. Its words did not change.
 
 ## Limits
 
