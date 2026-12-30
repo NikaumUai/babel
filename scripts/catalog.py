@@ -261,7 +261,8 @@ def catalog():
     add("[Search, selection, votes and licenses](docs/RECEPTION.md#interpretation) · [Snapshot and adaptations](data/interpretations.json)")
     for case in read("data/interpretations.json")["cases"]:
         if "thread" not in case:
-            add(link(" · ".join(case["refs"]),"https://babel.ac/holy/interpret/"+case["refs"][0].replace(".","/"))+" · "+case["question"]["en"]+" · "+" · ".join(link(a["name"]["en"]+", "+a["work"]["en"],a["url"]) for a in case["answers"]))
+            cited={s["url"]+s["title"]["en"]:link(s["title"]["en"],s["url"]) for part in ("steps","open","answers") for row in case[part] for s in row["sources"]}
+            add(link(" · ".join(case["refs"]),"https://babel.ac/holy/interpret/"+case["refs"][0].replace(".","/"))+" · "+case["question"]["en"]+" · "+" · ".join(cited.values()))
             continue
         add(link(" · ".join(case["refs"]),case["thread"])+" · "+" · ".join(link(a["name"],a["url"])+" ("+a["license"]+")" for a in case["answers"]))
     add("## Historical comparisons")

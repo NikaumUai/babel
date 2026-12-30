@@ -125,8 +125,10 @@ const home =
       await p.waitForFunction(
         () => Site.path() === "/holy/interpret/luke/15/11",
       );
-      await p.waitForSelector("#reading h3");
-      assert.equal(await p.locator("#answers strong").count(), 4);
+      await p.waitForSelector(".study");
+      assert.equal(await p.locator(".study table").count(), 2);
+      assert.equal(await p.locator(".study-steps li").count(), 5);
+      assert.equal(await p.locator("#answers article").count(), 3);
       assert.equal(
         await p.locator('#reading a[href*="stackexchange.com"]').count(),
         0,

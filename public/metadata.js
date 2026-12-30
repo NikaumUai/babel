@@ -266,7 +266,12 @@ function metadata(model) {
     if (item)
       return finish(
         ref + " · Text and interpretations",
-        "Read " + ref + " and compare interpretations. " + item.answers[0].en,
+        item.question
+          ? item.question.en +
+              " Read " +
+              ref +
+              " beside the lost sheep and coin, with the evidence for each step and other readings."
+          : "Read " + ref + " and compare interpretations. " + item.answers[0].en,
       );
   }
   if (section !== "church") return;

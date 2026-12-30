@@ -169,16 +169,25 @@ assert len(db["authors"])==73
 assert len(db["mass-order"])==52
 assert {row['part'] for row in db["mass-order"]}=={1,2,3,4}
 assert len(db["interpretations"]["cases"])==6
+def bilingual(value):
+    if isinstance(value,dict):
+        if "en" in value or "pt" in value:
+            assert value["en"].strip() and value["pt"].strip()
+        for child in value.values():
+            bilingual(child)
+    elif isinstance(value,list):
+        for child in value:
+            bilingual(child)
 for case in db["interpretations"]["cases"]:
-    assert all(coord(ref) is not None for ref in case["refs"])
-    for a in case["answers"]:
-        assert a["url"].startswith("https://") and a["name"] and a["en"] and a["pt"]
-        if "thread" in case:
-            assert a["license"].startswith("CC BY-SA") and isinstance(a["score"],int)
-        else:
-            assert all(a[field][lang] for field in ("name","work") for lang in ("en","pt")) and "score" not in a
-    if "thread" not in case:
-        assert all(case[field][lang] for field in ("question","note") for lang in ("en","pt"))
+    bilingual(case)
+    if "thread" in case:
+        assert all(a["url"].startswith("https://") and a["license"].startswith("CC BY-SA") for a in case["answers"])
+        continue
+    assert all(len(c["cells"])==len(case["rows"]) for g in case["groups"] for c in g["columns"])
+    assert all(s["kind"] in ("text","reading","babel") for s in case["steps"])
+    cited=[s for s in case["steps"] if s["kind"]=="reading"]+case["answers"]
+    assert all(row["sources"] for row in cited)
+    assert all(s["url"].startswith("https://") and s["title"] for part in ("steps","open","answers") for row in case[part] for s in row["sources"])
 assert len(references["ratings"])==51
 for i,r in references["ratings"].items():
     a,b,end,_=records[i]

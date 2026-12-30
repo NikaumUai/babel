@@ -142,62 +142,339 @@
         "en": "Who is lost in the parable of the two sons?",
         "pt": "Quem está perdido na parábola dos dois filhos?"
       },
-      "note": {
-        "en": "Jesus tells the story after Pharisees and scribes complain that he eats with sinners (15:2). The father goes out to both sons (15:20, 28). Only the younger is called lost (15:24, 32), and the story ends before the elder responds. Identifying the elder son with the Jews records a Christian interpretation. It does not describe Judaism.",
-        "pt": "Jesus conta a história depois que fariseus e escribas reclamam que ele come com pecadores (15,2). O pai sai ao encontro dos dois filhos (15,20.28). Só o mais novo é chamado de perdido (15,24.32), e a história termina antes da resposta do mais velho. Identificar o filho mais velho com os judeus registra uma interpretação cristã. Não descreve o judaísmo."
+      "lead": {
+        "en": "Read with the lost sheep and the lost coin, the story can describe two lost sons. One is lost far away. The other is lost at home. Luke calls only the younger son lost, so the case for the elder rests on how the three stories fit together.",
+        "pt": "Lida junto com a ovelha e a moeda perdidas, a história pode falar de dois filhos perdidos. Um se perde longe. O outro se perde em casa. Lucas só chama de perdido o mais novo, então a leitura sobre o mais velho depende de como as três histórias se encaixam."
       },
-      "answers": [
+      "rows": [
         {
-          "url": "https://www.crossway.org/articles/tim-keller-on-pleasing-god-self-salvation-and-two-lost-sons/",
-          "name": {
-            "en": "Timothy Keller",
-            "pt": "Timothy Keller"
-          },
-          "work": {
-            "en": "The Prodigal God (2008), quoted and summarized by Matt Smethurst",
-            "pt": "The Prodigal God (2008), citado e resumido por Matt Smethurst"
-          },
-          "en": "Both sons are lost. The younger returns, while the elder’s pride in his obedience keeps him from the feast. The ending confronts the Pharisees.",
-          "pt": "Os dois filhos estão perdidos. O mais novo volta, mas o orgulho da própria obediência mantém o mais velho fora da festa. O final confronta os fariseus."
+          "en": "Where",
+          "pt": "Onde"
         },
         {
-          "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
+          "en": "Who acts",
+          "pt": "Quem age"
+        },
+        {
+          "en": "Called lost?",
+          "pt": "É chamado de perdido?"
+        },
+        {
+          "en": "Ending",
+          "pt": "Final"
+        }
+      ],
+      "groups": [
+        {
+          "title": {
+            "en": "Far away",
+            "pt": "Longe"
+          },
+          "columns": [
+            {
+              "name": {
+                "en": "The sheep",
+                "pt": "A ovelha"
+              },
+              "verses": "15:4–7",
+              "cells": [
+                {
+                  "en": "Away from the other ninety-nine",
+                  "pt": "Longe das outras noventa e nove"
+                },
+                {
+                  "en": "The owner goes after it until he finds it",
+                  "pt": "O dono vai atrás dela até encontrar"
+                },
+                {
+                  "en": "Yes, 15:4, 6",
+                  "pt": "Sim, 15,4.6"
+                },
+                {
+                  "en": "Friends and neighbors are called to rejoice",
+                  "pt": "Amigos e vizinhos são chamados para se alegrar"
+                }
+              ]
+            },
+            {
+              "name": {
+                "en": "The younger son",
+                "pt": "O filho mais novo"
+              },
+              "verses": "15:11–24",
+              "cells": [
+                {
+                  "en": "A far country",
+                  "pt": "Uma terra distante"
+                },
+                {
+                  "en": "The son turns back. The father sees him and runs",
+                  "pt": "O filho volta. O pai o vê e corre"
+                },
+                {
+                  "en": "Yes, 15:24, 32",
+                  "pt": "Sim, 15,24.32"
+                },
+                {
+                  "en": "The feast begins",
+                  "pt": "A festa começa"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "At home",
+            "pt": "Em casa"
+          },
+          "columns": [
+            {
+              "name": {
+                "en": "The coin",
+                "pt": "A moeda"
+              },
+              "verses": "15:8–10",
+              "cells": [
+                {
+                  "en": "Inside the house",
+                  "pt": "Dentro da casa"
+                },
+                {
+                  "en": "The woman lights a lamp, sweeps and searches until she finds it",
+                  "pt": "A mulher acende a lâmpada, varre e procura até encontrar"
+                },
+                {
+                  "en": "Yes, 15:8–9",
+                  "pt": "Sim, 15,8–9"
+                },
+                {
+                  "en": "Friends and neighbors are called to rejoice",
+                  "pt": "Amigas e vizinhas são chamadas para se alegrar"
+                }
+              ]
+            },
+            {
+              "name": {
+                "en": "The elder son",
+                "pt": "O filho mais velho"
+              },
+              "verses": "15:25–32",
+              "cells": [
+                {
+                  "en": "Near the house, refusing to go in",
+                  "pt": "Perto da casa, sem querer entrar"
+                },
+                {
+                  "en": "The father goes out and pleads with him",
+                  "pt": "O pai sai e insiste com ele"
+                },
+                {
+                  "en": "No",
+                  "pt": "Não"
+                },
+                {
+                  "en": "His answer is never told",
+                  "pt": "A resposta dele não é contada"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "kind": "text",
+          "verses": "15:1–3",
+          "title": {
+            "en": "A complaint starts the stories",
+            "pt": "Uma queixa dá início às histórias"
+          },
+          "en": "Tax collectors and sinners come to hear Jesus. Pharisees and scribes grumble that he welcomes them and eats with them. He answers with a sheep, a coin and two sons.",
+          "pt": "Cobradores de impostos e pecadores vêm ouvir Jesus. Fariseus e escribas murmuram porque ele os recebe e come com eles. Ele responde com uma ovelha, uma moeda e dois filhos.",
+          "sources": []
+        },
+        {
+          "kind": "reading",
+          "verses": "15:4–10",
+          "title": {
+            "en": "The sheep and the coin are lost in different ways",
+            "pt": "A ovelha e a moeda se perdem de formas diferentes"
+          },
+          "en": "Ellicott notices that the sheep strays from the fold while the coin is lost in the house. He suggests that someone can be lost even within Israel or the Church. For Bengel the coin is a sinner with no knowledge of himself. White adds that the sheep knows it is lost and the coin does not.",
+          "pt": "Ellicott observa que a ovelha se afasta do rebanho, enquanto a moeda se perde dentro da casa. Ele sugere que alguém pode se perder até dentro de Israel ou da Igreja. Para Bengel, a moeda é o pecador que não conhece a si mesmo. White acrescenta que a ovelha sabe que está perdida e a moeda não.",
+          "sources": [
+            {
+              "url": "https://biblehub.com/commentaries/ellicott/luke/15.htm",
+              "title": {
+                "en": "Ellicott’s Commentary · Luke 15:8",
+                "pt": "Comentário de Ellicott · Lucas 15,8"
+              }
+            },
+            {
+              "url": "https://biblehub.com/commentaries/bengel/luke/15.htm",
+              "title": {
+                "en": "Bengel’s Gnomon · Luke 15:4",
+                "pt": "Gnomon de Bengel · Lucas 15,4"
+              }
+            },
+            {
+              "url": "https://github.com/Adventech/sabbath-school-resources/blob/HEAD/src/en/devo/dh-reading-plan-03/part-03/day-165/day-165-1-egw.md",
+              "title": {
+                "en": "Ellen G. White · Christ’s Object Lessons, pp. 193–194",
+                "pt": "Ellen G. White · Christ’s Object Lessons, p. 193–194"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "babel",
+          "verses": "15:11–32",
+          "title": {
+            "en": "The two sons bring both patterns together",
+            "pt": "Os dois filhos reúnem os dois padrões"
+          },
+          "en": "The younger son is lost far away, like the sheep. The elder is at home and sees no fault in himself, like a coin that cannot know it is lost. We found each part of this comparison in the sources, but none that links the coin to the elder son.",
+          "pt": "O filho mais novo se perde longe, como a ovelha. O mais velho está em casa e não vê falha em si, como a moeda que não sabe que está perdida. Encontramos as partes dessa comparação nas fontes, mas nenhuma que ligue a moeda ao filho mais velho.",
+          "sources": []
+        },
+        {
+          "kind": "reading",
+          "verses": "15:25–30",
+          "title": {
+            "en": "The sons change places",
+            "pt": "Os filhos trocam de lugar"
+          },
+          "en": "The one who was outside is now inside, and the one who was inside is now outside. The IVP commentary sees the Pharisees and scribes in the elder son. In Keller’s reading both sons are lost, but only one knows it.",
+          "pt": "Quem estava fora agora está dentro, e quem estava dentro agora está fora. O comentário da IVP vê no filho mais velho os fariseus e escribas. Na leitura de Keller, os dois filhos estão perdidos, mas só um sabe disso.",
+          "sources": [
+            {
+              "url": "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father",
+              "title": {
+                "en": "IVP New Testament Commentary · Luke 15:11–32",
+                "pt": "IVP New Testament Commentary · Lucas 15,11–32"
+              }
+            },
+            {
+              "url": "https://www.crossway.org/articles/tim-keller-on-pleasing-god-self-salvation-and-two-lost-sons/",
+              "title": {
+                "en": "Timothy Keller, summarized by Matt Smethurst",
+                "pt": "Timothy Keller, em resumo de Matt Smethurst"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "reading",
+          "verses": "15:31–32",
+          "title": {
+            "en": "The listeners have to finish the story",
+            "pt": "Quem ouve precisa terminar a história"
+          },
+          "en": "The father explains why they had to celebrate, and the story stops. Will the elder son go in? The IVP commentary calls this an open ending that asks the listeners to consider their own response. They are the people who complained in 15:2.",
+          "pt": "O pai explica por que era preciso festejar, e a história para. O filho mais velho vai entrar? O comentário da IVP chama isso de final aberto, que leva os ouvintes a pensar na própria resposta. São eles que reclamam em 15,2.",
+          "sources": [
+            {
+              "url": "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father",
+              "title": {
+                "en": "IVP New Testament Commentary · Luke 15:11–32",
+                "pt": "IVP New Testament Commentary · Lucas 15,11–32"
+              }
+            }
+          ]
+        }
+      ],
+      "open": [
+        {
+          "en": "Luke never says why the sheep strayed or whether it knew it was lost. White says it knew. Bengel calls it a senseless sinner and reserves the deliberate choice for the younger son.",
+          "pt": "Lucas não diz por que a ovelha se afastou nem se ela sabia que estava perdida. Para White, ela sabia. Bengel vê nela o pecador insensato e reserva a escolha deliberada para o filho mais novo.",
+          "sources": [
+            {
+              "url": "https://github.com/Adventech/sabbath-school-resources/blob/HEAD/src/en/devo/dh-reading-plan-03/part-03/day-165/day-165-1-egw.md",
+              "title": {
+                "en": "Ellen G. White · Christ’s Object Lessons, pp. 193–194",
+                "pt": "Ellen G. White · Christ’s Object Lessons, p. 193–194"
+              }
+            },
+            {
+              "url": "https://biblehub.com/commentaries/bengel/luke/15.htm",
+              "title": {
+                "en": "Bengel’s Gnomon · Luke 15:4",
+                "pt": "Gnomon de Bengel · Lucas 15,4"
+              }
+            }
+          ]
+        },
+        {
+          "en": "The father tells the elder son, “all that I have is thine” (15:31). Ellicott takes this as literally true. Being lost at home would not mean losing his place in the family.",
+          "pt": "O pai diz ao mais velho: “todas as minhas coisas são tuas” (15,31). Ellicott entende a frase como literalmente verdadeira. Estar perdido em casa não significaria perder o lugar na família.",
+          "sources": [
+            {
+              "url": "https://biblehub.com/commentaries/ellicott/luke/15.htm",
+              "title": {
+                "en": "Ellicott’s Commentary · Luke 15:31",
+                "pt": "Comentário de Ellicott · Lucas 15,31"
+              }
+            }
+          ]
+        },
+        {
+          "en": "The sheep and the coin are searched for. No one is said to go looking for the younger son.",
+          "pt": "A ovelha e a moeda são procuradas. O texto não diz que alguém foi procurar o filho mais novo.",
+          "sources": []
+        }
+      ],
+      "answers": [
+        {
           "name": {
             "en": "Augustine",
             "pt": "Agostinho"
           },
-          "work": {
-            "en": "Sermon 112A",
-            "pt": "Sermão 112A"
-          },
-          "en": "The sons are two peoples. The elder is the Jews. The younger is the Gentiles, who forget their Creator, squander his gifts and return.",
-          "pt": "Os filhos são dois povos. O mais velho são os judeus. O mais novo são os gentios, que esquecem o Criador, desperdiçam seus dons e voltam."
+          "en": "The sons are two peoples. The elder is the Jews. The younger is the Gentiles, who forget their Creator, squander his gifts and return. This is a Christian reading and does not describe Judaism.",
+          "pt": "Os filhos são dois povos. O mais velho são os judeus. O mais novo são os gentios, que esquecem o Criador, desperdiçam seus dons e voltam. Essa é uma leitura cristã e não descreve o judaísmo.",
+          "sources": [
+            {
+              "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
+              "title": {
+                "en": "Sermon 112A",
+                "pt": "Sermão 112A"
+              }
+            }
+          ]
         },
         {
-          "url": "https://www.newadvent.org/fathers/0407.htm",
           "name": {
             "en": "Tertullian",
             "pt": "Tertuliano"
           },
-          "work": {
-            "en": "On Modesty, chapters 8–9",
-            "pt": "Sobre a modéstia, capítulos 8–9"
-          },
           "en": "The younger son is a pagan coming to God for the first time, rather than a Christian who sinned after baptism. The elder son fits the Jews only in his envy.",
-          "pt": "O filho mais novo é um pagão que chega a Deus pela primeira vez, e não um cristão que pecou depois do batismo. O mais velho só corresponde aos judeus na inveja."
+          "pt": "O filho mais novo é um pagão que chega a Deus pela primeira vez, e não um cristão que pecou depois do batismo. O mais velho só corresponde aos judeus na inveja.",
+          "sources": [
+            {
+              "url": "https://www.newadvent.org/fathers/0407.htm",
+              "title": {
+                "en": "On Modesty, chapters 8–9",
+                "pt": "Sobre a modéstia, capítulos 8–9"
+              }
+            }
+          ]
         },
         {
-          "url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/v_the_many_forms_of_penance_in_christian_life.html",
           "name": {
             "en": "Catechism of the Catholic Church",
             "pt": "Catecismo da Igreja Católica"
           },
-          "work": {
-            "en": "§1439",
-            "pt": "§1439"
-          },
           "en": "The merciful father stands at the center. The younger son’s misery, reflection, confession and journey home describe conversion and repentance.",
-          "pt": "O pai misericordioso está no centro. A miséria, a reflexão, a confissão e a volta do filho mais novo descrevem a conversão e o arrependimento."
+          "pt": "O pai misericordioso está no centro. A miséria, a reflexão, a confissão e a volta do filho mais novo descrevem a conversão e o arrependimento.",
+          "sources": [
+            {
+              "url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/v_the_many_forms_of_penance_in_christian_life.html",
+              "title": {
+                "en": "§1439",
+                "pt": "§1439"
+              }
+            }
+          ]
         }
       ]
     }

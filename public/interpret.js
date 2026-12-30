@@ -131,23 +131,43 @@ ${subviews(false)}
   function article(ref, ed, line = "") {
     const item = db.interpretations.cases.find((x) => x.refs.includes(ref));
     const other = item?.refs.find((k) => k !== ref);
-    return `<article><h2>${label(ref)}</h2><blockquote>${line}</blockquote>
+    const passage = `<article><h2>${label(ref)}</h2><blockquote>${line}</blockquote>
 <p>${out(sourceURL(ed), pt ? "Bíblia Livre" : "King James Version")}</p>
-<div class="part-links">${other ? `<a href="${link(other)}">${T("Compare", "Compare com")} ${label(other)}</a>` : ""}<a href="${Site.map(...ref.split("."), other?.split(".")[0]).replaceAll("&", "&amp;")}">${T("Cross-references", "Referências cruzadas")}</a><a href="/holy/authors/${ref.split(".")[0]}">${T("Authorship", "Autoria")}</a></div></article>
+<div class="part-links">${other ? `<a href="${link(other)}">${T("Compare", "Compare com")} ${label(other)}</a>` : ""}<a href="${Site.map(...ref.split("."), other?.split(".")[0]).replaceAll("&", "&amp;")}">${T("Cross-references", "Referências cruzadas")}</a><a href="/holy/authors/${ref.split(".")[0]}">${T("Authorship", "Autoria")}</a></div></article>`;
+    if (item && !item.thread) return passage + study(item);
+    return `${passage}
 <section><h2>${T("Interpretations", "Interpretações")}</h2>
 ${
   item
-    ? item.thread
-      ? `<div id="answers">${item.answers.map((a) => `<article><p>${tr(a)}</p></article>`).join("")}</div>
+    ? `<div id="answers">${item.answers.map((a) => `<article><p>${tr(a)}</p></article>`).join("")}</div>
 <details class="citations"><summary>${T("Sources", "Fontes")}</summary><p>${T("Adapted from Biblical Hermeneutics. Net votes on 25 Dec 2026.", "Adaptações de Biblical Hermeneutics. Votos líquidos em 25 dez. 2026.")}</p>
 <ol>${item.answers.map((a) => `<li>${out(a.url, a.name)} · +${a.score} · ${out("https://creativecommons.org/licenses/by-sa/" + a.license.slice(-3) + "/", a.license)}</li>`).join("")}</ol>
 ${out(item.thread, T("Discussion", "Debate"))}</details>`
-      : `<h3>${tr(item.question)}</h3><p>${tr(item.note)}</p>
-<div id="answers">${item.answers.map((a) => `<article><p><strong>${tr(a.name)}</strong></p><p>${tr(a)}</p></article>`).join("")}</div>
-<details class="citations"><summary>${T("Sources", "Fontes")}</summary><p>${T("Summaries of published works.", "Resumos de obras publicadas.")}</p>
-<ol>${item.answers.map((a) => `<li>${out(a.url, tr(a.name) + " · " + tr(a.work))}</li>`).join("")}</ol></details>`
     : `<p>${T("No answers reviewed here yet.", "Ainda não há respostas revisadas aqui.")}</p>${out("https://hermeneutics.stackexchange.com/search?q=" + encodeURIComponent(label(ref, "en")), T("Search Biblical Hermeneutics", "Pesquisar no Biblical Hermeneutics"))}`
 }</section>`;
+  }
+  function study(item) {
+    const verses = (s) => (pt ? s.replaceAll(":", ",") : s);
+    const cite = (sources) =>
+      sources.length
+        ? `<p class="cite">${sources.map((s) => out(s.url, tr(s.title))).join(" · ")}</p>`
+        : "";
+    const kinds = {
+      text: T("In the text", "No texto"),
+      reading: T("Interpretation", "Interpretação"),
+      babel: T("Our synthesis", "Síntese nossa"),
+    };
+    const table = (g) =>
+      `<table><caption>${tr(g.title)}</caption><thead><tr><td></td>${g.columns.map((c) => `<th scope="col">${tr(c.name)} <small>${verses(c.verses)}</small></th>`).join("")}</tr></thead>
+<tbody>${item.rows.map((r, i) => `<tr><th scope="row">${tr(r)}</th>${g.columns.map((c) => `<td>${tr(c.cells[i])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+    return `<section class="study"><h2>${tr(item.question)}</h2><p>${tr(item.lead)}</p>
+<div class="study-groups">${item.groups.map(table).join("")}</div>
+<h2>${T("Follow the argument", "Siga o argumento")}</h2>
+<ol class="study-steps">${item.steps.map((s) => `<li><p class="kind ${s.kind}">${kinds[s.kind]} · ${verses(s.verses)}</p><h3>${tr(s.title)}</h3><p>${tr(s)}</p>${cite(s.sources)}</li>`).join("")}</ol>
+<h2>${T("What Luke leaves open", "O que Lucas deixa em aberto")}</h2>
+<ul class="study-open">${item.open.map((o) => `<li><p>${tr(o)}</p>${cite(o.sources)}</li>`).join("")}</ul>
+<h2>${T("Other readings", "Outras leituras")}</h2>
+<div id="answers">${item.answers.map((a) => `<article><h3>${tr(a.name)}</h3><p>${tr(a)}</p>${cite(a.sources)}</article>`).join("")}</div></section>`;
   }
   return { html, bind, article };
 })();
