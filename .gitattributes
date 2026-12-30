@@ -6,3 +6,4 @@ research/review/packets.jsonl -diff
 research/connections/** -text -diff
 public/reference-data.js -text -diff linguist-generated=true
 public/reader-*.js -text -diff linguist-generated=true
+public/underworld-data.js -text -diff linguist-generated=true

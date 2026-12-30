@@ -132,6 +132,8 @@ references, readings = pack()
 assert Path("public/reference-data.js").read_text()=="window.referenceData="+compact(references)+";\n"
 for ed, verses in readings.items():
     assert Path("public/reader-"+ed+".js").read_text()=="window.reader"+ed+"="+compact(verses)+";\n"
+from underworld import build as underworld
+assert Path("public/underworld-data.js").read_text()==underworld(), "Rebuild public/underworld-data.js with scripts/underworld.py"
 assert max(references["lengths"]) == 176
 assert references["lengths"][references["bookStart"][references["order"].index("ps")]+118] == 176
 # Recompute the directed totals, range-aware one-way count and display invariants.

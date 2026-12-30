@@ -8,7 +8,7 @@ BOOKS = {"Matt": "Matthew", "Acts": "Acts", "Ps": "Psalms",
          "Rom": "Romans", "Gal": "Galatians", "John": "John"}
 
 
-def extract_almeida(path):
+def extract_almeida(path, books=BOOKS):
     verses = {}
     with zipfile.ZipFile(path) as archive:
         for testament in ("nt", "ot"):
@@ -26,7 +26,7 @@ def extract_almeida(path):
                 value = blocks[index][start:start + length].decode()
                 match = re.search(r'<chapter [^>]*osisID="(\w+)\.(\d+)"', value)
                 if match and ' sID="' in value:
-                    book = BOOKS.get(match[1])
+                    book = books.get(match[1])
                     chapter, verse = int(match[2]), 0
                 elif '<div canonical="true" osisID=' in value:
                     book = None

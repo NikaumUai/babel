@@ -4245,6 +4245,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/refresh_parishes.py](scripts/refresh_parishes.py)
 - [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/roster.py](scripts/roster.py)
+- [scripts/underworld.py](scripts/underworld.py)
 - [scripts/voice.py](scripts/voice.py)
 
 - [tests/branches.cjs](tests/branches.cjs)
@@ -4270,6 +4271,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/speech.mjs](tests/speech.mjs)
 - [tests/theme.cjs](tests/theme.cjs)
 - [tests/timelines.cjs](tests/timelines.cjs)
+- [tests/underworld.py](tests/underworld.py)
 - [tests/video.mjs](tests/video.mjs)
 - [tests/voices.py](tests/voices.py)
 
