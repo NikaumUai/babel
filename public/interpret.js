@@ -127,6 +127,13 @@ ${subviews(false)}
     reading.querySelector("blockquote").textContent =
       lines[index] ||
       T("No separate verse here.", "Sem versículo separado aqui.");
+    // The offline page keeps its route in history.state, which a fragment would drop.
+    const word = reading.querySelector('a[href="#lost-word"]');
+    if (word)
+      word.onclick = (e) => {
+        e.preventDefault();
+        document.getElementById("lost-word").scrollIntoView();
+      };
   }
   function article(ref, ed, line = "") {
     const item = db.interpretations.cases.find((x) => x.refs.includes(ref));
@@ -157,13 +164,14 @@ ${out(item.thread, T("Discussion", "Debate"))}</details>`
 <h4>${tr(t.claim)}</h4>
 ${t.setting ? `<p class="setting"><b>${T("The problem of the day:", "O problema da época:")}</b> ${tr(t.setting)} <small>${links(t.setting.sources)}</small></p>` : ""}
 <details><summary>${T("Follow the reasoning", "Siga o raciocínio")}</summary><ol>${t.path.map((s) => `<li>${tr(s)}</li>`).join("")}</ol>
+${t.word ? `<p class="cite"><a href="#lost-word">${T("See the Greek word for “lost”", "Veja a palavra grega para “perdido”")} ↑</a></p>` : ""}
 <p class="cite">${links(t.sources)}</p></details></li>`;
     return `<section class="study"><h2>${tr(item.question)}</h2><p>${tr(item.lead)}</p>
 <h2>${T("The world of the story", "O mundo da história")}</h2>
 ${item.world.map((w) => `<p class="setting">${tr(w)} <small>${links(w.sources)}</small></p>`).join("")}
 <h2>${T("What Luke says", "O que Lucas diz")}</h2>
 <div class="study-groups">${item.groups.map(table).join("")}</div>
-<h2>${T("The word “lost”", "A palavra “perdido”")}</h2>
+<h2 id="lost-word">${T("The word “lost”", "A palavra “perdido”")}</h2>
 ${item.word.text.map((w) => `<p class="setting">${tr(w)}</p>`).join("")}
 <p class="cite">${links(item.word.sources)}</p>
 <h2>${T("The debate", "O debate")}</h2>

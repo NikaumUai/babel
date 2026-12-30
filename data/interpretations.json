@@ -588,7 +588,8 @@
               "when": {
                 "en": "4th–5th centuries",
                 "pt": "Séculos IV–V"
-              }
+              },
+              "word": true
             },
             {
               "who": {
@@ -1701,16 +1702,16 @@
       "word": {
         "text": [
           {
-            "en": "Luke uses one verb, ἀπόλλυμι, for the sheep, the coin and the younger son (15:4, 8, 24). It can mean to lose, to perish or to destroy. In 15:17 the son uses it of himself: he is perishing with hunger.",
-            "pt": "Lucas usa um só verbo, ἀπόλλυμι, para a ovelha, a moeda e o filho mais novo (15,4.8.24). Ele pode significar perder, perecer ou destruir. Em 15,17 o filho o usa para si mesmo: está morrendo de fome."
+            "en": "Luke uses one verb, ἀπόλλυμι (apóllymi), for the sheep, the coin and the younger son (15:4, 8, 24). It can mean to lose, to perish or to destroy. In 15:17 the son uses it of himself: he is perishing with hunger.",
+            "pt": "Lucas usa um só verbo, ἀπόλλυμι (apóllymi), para a ovelha, a moeda e o filho mais novo (15,4.8.24). Ele pode significar perder, perecer ou destruir. Em 15,17 o filho o usa para si mesmo: está morrendo de fome."
           },
           {
-            "en": "Greek had another word for a sheep that wanders, πλανάω. Matthew uses it when he tells the same parable (18:12–13). He keeps ἀπόλλυμι for the end, where the Father does not want even one of the little ones to perish (18:14). The Greek version of Ezekiel 34:16 puts the two side by side: God will seek the lost and bring back the strayed.",
-            "pt": "O grego tinha outra palavra para a ovelha que se desvia, πλανάω. Mateus a usa quando conta a mesma parábola (18,12–13). Ele deixa ἀπόλλυμι para o fim, onde o Pai não quer que nem um dos pequeninos se perca (18,14). A versão grega de Ezequiel 34,16 põe as duas lado a lado: Deus vai buscar o perdido e trazer de volta o desviado."
+            "en": "Greek had another word for a sheep that wanders, πλανάω (planáō). Matthew uses it when he tells the same parable (18:12–13). He keeps ἀπόλλυμι for the end, where the Father does not want even one of the little ones to perish (18:14). The Greek version of Ezekiel 34:16 puts the two side by side: God will seek the lost and bring back the strayed.",
+            "pt": "O grego tinha outra palavra para a ovelha que se desvia, πλανάω (planáō). Mateus a usa quando conta a mesma parábola (18,12–13). Ele deixa ἀπόλλυμι para o fim, onde o Pai não quer que nem um dos pequeninos se perca (18,14). A versão grega de Ezequiel 34,16 põe as duas lado a lado: Deus vai buscar o perdido e trazer de volta o desviado."
           },
           {
-            "en": "John 17:12 uses ἀπόλλυμι for Judas and calls him the son of ἀπώλεια, a noun from the same family. The verb is common, so this alone does not show that John had Luke 15 in mind. In Luke 15 what is lost can still be found.",
-            "pt": "João 17,12 usa ἀπόλλυμι para Judas e o chama de filho da ἀπώλεια, um substantivo da mesma família. O verbo é comum, então isso sozinho não mostra que João pensava em Lucas 15. Em Lucas 15, o que se perdeu ainda pode ser encontrado."
+            "en": "John 17:12 uses ἀπόλλυμι for Judas and calls him the son of ἀπώλεια (apṓleia), a noun from the same family. The verb is common, so this alone does not show that John had Luke 15 in mind. In Luke 15 what is lost can still be found.",
+            "pt": "João 17,12 usa ἀπόλλυμι para Judas e o chama de filho da ἀπώλεια (apṓleia), um substantivo da mesma família. O verbo é comum, então isso sozinho não mostra que João pensava em Lucas 15. Em Lucas 15, o que se perdeu ainda pode ser encontrado."
           }
         ],
         "sources": [

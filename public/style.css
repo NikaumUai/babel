@@ -2631,6 +2631,9 @@ nav a {
   font: 450 21px/1.35 var(--serif);
   margin: 2px 0 4px;
 }
+#lost-word {
+  scroll-margin-top: 16px;
+}
 #reading .setting {
   font-size: 16px;
   line-height: 1.55;

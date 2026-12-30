@@ -130,6 +130,15 @@ const home =
       assert.equal(await p.locator(".dispute").count(), 4);
       assert.equal(await p.locator(".turns > li").count(), 27);
       assert.equal(await p.locator(".turns .setting").count(), 21);
+      const word = p.locator('a[href="#lost-word"]');
+      assert.equal(await word.count(), 1);
+      await p.locator(".turns details").filter({ has: word }).locator("summary").click();
+      await word.click();
+      await p.waitForFunction(() => {
+        const y = document.querySelector("#lost-word").getBoundingClientRect().top;
+        return y >= 0 && y < 200;
+      });
+      assert.equal(await p.locator(".turns > li").count(), 27);
       await p.locator(".turns summary").first().click();
       assert(await p.locator(".turns .cite a").first().isVisible());
       assert.equal(
