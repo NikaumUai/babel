@@ -184,9 +184,9 @@ for case in db["interpretations"]["cases"]:
         assert all(a["url"].startswith("https://") and a["license"].startswith("CC BY-SA") for a in case["answers"])
         continue
     assert all(len(c["cells"])==len(case["rows"]) for g in case["groups"] for c in g["columns"])
-    assert all(w["sources"] for w in case["world"])
+    assert all(w["sources"] for w in case["world"]+[case["word"]])
     for turn in (t for d in case["debate"] for t in d["turns"]):
-        assert turn["path"] and (turn["sources"] or turn.get("own"))
+        assert turn["path"] and turn["sources"]
         assert "setting" not in turn or turn["setting"]["sources"]
         assert all(s["url"].startswith("https://") and s["title"] for s in turn["sources"]+turn.get("setting",{}).get("sources",[]))
 assert len(references["ratings"])==51

@@ -128,8 +128,8 @@ const home =
       await p.waitForSelector(".study");
       assert.equal(await p.locator(".study table").count(), 2);
       assert.equal(await p.locator(".dispute").count(), 4);
-      assert.equal(await p.locator(".turns > li").count(), 25);
-      assert.equal(await p.locator(".turns .setting").count(), 19);
+      assert.equal(await p.locator(".turns > li").count(), 27);
+      assert.equal(await p.locator(".turns .setting").count(), 21);
       await p.locator(".turns summary").first().click();
       assert(await p.locator(".turns .cite a").first().isVisible());
       assert.equal(

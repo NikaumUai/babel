@@ -2618,9 +2618,6 @@ nav a {
   border-left: 2px solid var(--hair);
   padding: 0 0 26px 22px;
 }
-.turns > li.own {
-  border-left-color: var(--blue);
-}
 #reading .voice {
   color: var(--muted);
   font-size: 14px;

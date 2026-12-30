@@ -153,16 +153,19 @@ ${out(item.thread, T("Discussion", "Debate"))}</details>`
 <tbody>${item.rows.map((r, i) => `<tr><th scope="row">${tr(r)}</th>${g.columns.map((c) => `<td>${tr(c.cells[i])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
     const links = (sources) => sources.map((s) => out(s.url, tr(s.title))).join(" · ");
     const turn = (t) =>
-      `<li${t.own ? ' class="own"' : ""}><p class="voice"><strong>${tr(t.who)}</strong>${t.when ? " · " + tr(t.when) : ""}</p>
+      `<li><p class="voice"><strong>${tr(t.who)}</strong>${t.when ? " · " + tr(t.when) : ""}</p>
 <h4>${tr(t.claim)}</h4>
 ${t.setting ? `<p class="setting"><b>${T("The problem of the day:", "O problema da época:")}</b> ${tr(t.setting)} <small>${links(t.setting.sources)}</small></p>` : ""}
 <details><summary>${T("Follow the reasoning", "Siga o raciocínio")}</summary><ol>${t.path.map((s) => `<li>${tr(s)}</li>`).join("")}</ol>
-${t.sources.length ? `<p class="cite">${links(t.sources)}</p>` : ""}</details></li>`;
+<p class="cite">${links(t.sources)}</p></details></li>`;
     return `<section class="study"><h2>${tr(item.question)}</h2><p>${tr(item.lead)}</p>
 <h2>${T("The world of the story", "O mundo da história")}</h2>
 ${item.world.map((w) => `<p class="setting">${tr(w)} <small>${links(w.sources)}</small></p>`).join("")}
 <h2>${T("What Luke says", "O que Lucas diz")}</h2>
 <div class="study-groups">${item.groups.map(table).join("")}</div>
+<h2>${T("The word “lost”", "A palavra “perdido”")}</h2>
+${item.word.text.map((w) => `<p class="setting">${tr(w)}</p>`).join("")}
+<p class="cite">${links(item.word.sources)}</p>
 <h2>${T("The debate", "O debate")}</h2>
 ${item.debate.map((d, i) => `<section class="dispute"><h3>${i + 1}. ${tr(d.question)}</h3><ol class="turns">${d.turns.map(turn).join("")}</ol><p class="rest">${tr(d.rest)}</p></section>`).join("")}</section>`;
   }

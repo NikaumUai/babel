@@ -16,7 +16,9 @@ The order within a dispute follows the argument. It does not mean that each writ
 
 The background comes from general reference works: the *Catholic Encyclopedia* of 1907–1912, which writes from a Catholic point of view, and Wikipedia. It places a reading in its time. Where the author does not state a motive, the link between the two is our inference. The bishop’s edict in *On Modesty* is often attributed to Callistus of Rome, but Tertullian does not name him.
 
-Entries marked `own` are ours. They include the link between the coin and the elder son, which we did not find in any source consulted, and the objection from John 17:12. The shared verb was checked in the [SBLGNT text of John](../research/editions/64-Jn.txt) and in Luke 15.
+Every voice is a published one, and the page has no reading of its own. The link between the coin and the elder son comes from Nicholas Lunn, who credits Roland Meynet with the same observation, and from a sermon by Rodrigo Silva. Meynet was not consulted. The sermon was read in an automatic transcript of the video.
+
+The Greek of Matthew and John was checked in the [SBLGNT files](../research/editions/) here, and Luke in the same MorphGNT edition online.
 
 The summaries were checked against the linked pages on 30 December 2026. Tertullian, Ambrose, Augustine, Calvin and Bengel were read in English translation. Keller was read through an article adapted from Matt Smethurst’s book, the notes on Luke in Ellicott’s commentary were written by Edward Plumptre, and White was read through a copy of the text on GitHub. Modern Jewish scholarship on the parable, including Amy-Jill Levine’s *Short Stories by Jesus*, is a gap we have not yet reviewed.
 

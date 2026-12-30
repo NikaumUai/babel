@@ -551,29 +551,44 @@
             },
             {
               "who": {
-                "en": "Our objection, from John",
-                "pt": "Nossa objeção, a partir de João"
+                "en": "Augustine, on Judas",
+                "pt": "Agostinho, sobre Judas"
               },
               "claim": {
-                "en": "But Jesus calls Judas lost.",
-                "pt": "Mas Jesus diz que Judas se perdeu."
+                "en": "But Judas was lost, as Scripture foretold.",
+                "pt": "Mas Judas se perdeu, como a Escritura anunciou."
               },
               "path": [
                 {
-                  "en": "In John 17:12 none of those given to Jesus is lost except “the son of perdition”.",
-                  "pt": "Em João 17,12, nenhum dos que foram dados a Jesus se perdeu, a não ser “o filho da perdição”."
+                  "en": "In John 17:12 Jesus says that none of those given to him is lost except “the son of perdition”.",
+                  "pt": "Em João 17,12, Jesus diz que nenhum dos que lhe foram dados se perdeu, a não ser “o filho da perdição”."
                 },
                 {
-                  "en": "The Greek verb, ἀπόλλυμι, is the one Luke 15 uses for the sheep, the coin and the son. There, what is lost is found.",
-                  "pt": "O verbo grego, ἀπόλλυμι, é o mesmo que Lucas 15 usa para a ovelha, a moeda e o filho. Ali, o que se perde é encontrado."
+                  "en": "Augustine reads this as Judas and finds his fall foretold in Psalm 109.",
+                  "pt": "Agostinho entende que é Judas e vê sua queda anunciada no Salmo 109."
                 },
                 {
-                  "en": "John does not say that Judas sinned against the Spirit, or whether he could have returned. Joining this verse to Matthew 12 is an inference.",
-                  "pt": "João não diz que Judas pecou contra o Espírito, nem se ele poderia ter voltado. Ligar esse versículo a Mateus 12 é uma inferência."
+                  "en": "Ambrose imagined another ending for Judas. Augustine treats his loss as settled.",
+                  "pt": "Ambrósio imaginou outro fim para Judas. Agostinho trata a perda dele como certa."
+                },
+                {
+                  "en": "John does not say that Judas sinned against the Spirit. Linking this verse to Matthew 12 takes one more step.",
+                  "pt": "João não diz que Judas pecou contra o Espírito. Ligar esse versículo a Mateus 12 exige mais um passo."
                 }
               ],
-              "sources": [],
-              "own": true
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/1701107.htm",
+                  "title": {
+                    "en": "Tractate 107 on John, §7",
+                    "pt": "Tratado 107 sobre João, §7"
+                  }
+                }
+              ],
+              "when": {
+                "en": "4th–5th centuries",
+                "pt": "Séculos IV–V"
+              }
             },
             {
               "who": {
@@ -952,33 +967,119 @@
             },
             {
               "who": {
-                "en": "Our reading",
-                "pt": "Nossa leitura"
+                "en": "Nicholas Lunn",
+                "pt": "Nicholas Lunn"
               },
               "claim": {
-                "en": "The coin helps explain the elder son.",
-                "pt": "A moeda ajuda a entender o filho mais velho."
+                "en": "The coin is the key to the elder son.",
+                "pt": "A moeda é a chave para o filho mais velho."
               },
               "path": [
                 {
-                  "en": "The sheep and the younger son are lost far away. The coin and the elder son are at home.",
-                  "pt": "A ovelha e o filho mais novo se perdem longe. A moeda e o mais velho estão em casa."
+                  "en": "Luke calls it all “this parable” (15:3), and “and he said” in 15:11 splits it in two. The first half has a sheep and a coin. The second has a younger son and an elder son.",
+                  "pt": "Lucas chama tudo de “esta parábola” (15,3), e o “disse também” de 15,11 divide o texto em dois. A primeira metade tem uma ovelha e uma moeda. A segunda tem um filho mais novo e um mais velho."
                 },
                 {
-                  "en": "The elder son says he has never disobeyed (15:29). He sees nothing wrong with himself.",
-                  "pt": "O mais velho diz que nunca desobedeceu (15,29). Não vê nada de errado em si."
+                  "en": "The halves run in the same order. The sheep and the younger son are both lost far from home.",
+                  "pt": "As metades seguem a mesma ordem. A ovelha e o filho mais novo se perdem longe de casa."
                 },
                 {
-                  "en": "Like the coin, he may be lost at home without knowing it.",
-                  "pt": "Como a moeda, ele pode estar perdido em casa sem saber."
+                  "en": "The coin is lost in the house (15:8). So is the elder son, who never went away.",
+                  "pt": "A moeda se perde dentro da casa (15,8). O filho mais velho também, sem nunca ter ido embora."
                 },
                 {
-                  "en": "Luke never calls him lost, and none of the sources we read makes this link. It is our proposal.",
-                  "pt": "Lucas nunca o chama de perdido, e nenhuma fonte que lemos faz essa ligação. É uma proposta nossa."
+                  "en": "Luke does not say he is lost. Lunn thinks Jesus left the Pharisees and scribes to work it out.",
+                  "pt": "Lucas não diz que ele está perdido. Para Lunn, Jesus deixou que os fariseus e escribas percebessem sozinhos."
+                },
+                {
+                  "en": "He notes that Roland Meynet had already linked the coin with the elder son.",
+                  "pt": "Ele observa que Roland Meynet já tinha ligado a moeda ao filho mais velho."
                 }
               ],
-              "sources": [],
-              "own": true
+              "sources": [
+                {
+                  "url": "https://translation.bible/wp-content/uploads/2024/06/lunn-2009-parables-of-the-lost-rhetorical-structure-and-the-section-headings-of-luke-15.pdf",
+                  "title": {
+                    "en": "Parables of the Lost?, The Bible Translator 60 (2009)",
+                    "pt": "Parables of the Lost?, The Bible Translator 60 (2009)"
+                  }
+                }
+              ],
+              "when": {
+                "en": "2009",
+                "pt": "2009"
+              },
+              "setting": {
+                "en": "Lunn advises Bible translators. Most Bibles print three headings in this chapter, for the sheep, the coin and the prodigal son. The elder brother disappears from the page. Lunn asks what headings would help readers see him.",
+                "pt": "Lunn é consultor de tradutores da Bíblia. A maioria das Bíblias traz três títulos neste capítulo, para a ovelha, a moeda e o filho pródigo. O irmão mais velho some da página. Lunn pergunta que títulos ajudariam o leitor a enxergá-lo.",
+                "sources": [
+                  {
+                    "url": "https://translation.bible/wp-content/uploads/2024/06/lunn-2009-parables-of-the-lost-rhetorical-structure-and-the-section-headings-of-luke-15.pdf",
+                    "title": {
+                      "en": "The Bible Translator 60 (2009)",
+                      "pt": "The Bible Translator 60 (2009)"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Rodrigo Silva",
+                "pt": "Rodrigo Silva"
+              },
+              "claim": {
+                "en": "One is lost outside and knows it. The other is lost inside and does not.",
+                "pt": "Um está perdido fora e sabe. O outro está perdido dentro e não sabe."
+              },
+              "path": [
+                {
+                  "en": "He starts from the words that open each story. “Then”, “or” and “he also said” send the reader back to the complaint in 15:2.",
+                  "pt": "Ele parte das palavras que abrem cada história. “Então”, “ou” e “continuou” levam o leitor de volta à reclamação de 15,2."
+                },
+                {
+                  "en": "A sheep in the wilderness senses that it is lost. A coin in the house does not.",
+                  "pt": "A ovelha no deserto sente que está perdida. A moeda dentro de casa não."
+                },
+                {
+                  "en": "The two sons bring both together. One is lost outside, the other inside.",
+                  "pt": "Os dois filhos juntam as duas coisas. Um está perdido fora, o outro dentro."
+                },
+                {
+                  "en": "The elder son also received his share (15:12) and said nothing in his father’s defense. Silva sees the same trouble there, only hidden.",
+                  "pt": "O mais velho também recebeu sua parte (15,12) e não disse nada em defesa do pai. Silva vê ali o mesmo problema, só que escondido."
+                },
+                {
+                  "en": "The sinners at the table are the sheep and the younger son. The critics are the coin and the elder son.",
+                  "pt": "Os pecadores à mesa são a ovelha e o filho mais novo. Os críticos são a moeda e o filho mais velho."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.youtube.com/watch?v=wXj-Ts_Lv7s",
+                  "title": {
+                    "en": "Lessons from the prodigal son, sermon in Portuguese, 4 June 2016",
+                    "pt": "Lições do filho pródigo, sermão de 4 de junho de 2016"
+                  }
+                }
+              ],
+              "when": {
+                "en": "2016",
+                "pt": "2016"
+              },
+              "setting": {
+                "en": "Silva is a Brazilian archaeologist and Adventist preacher. He told this story to Bedouin in Sudan, who said no son would dare ask for his inheritance. Preaching in Brasília, he asks churchgoers which son they resemble.",
+                "pt": "Silva é um arqueólogo brasileiro e pregador adventista. Ele contou esta história a beduínos no Sudão, que disseram que nenhum filho teria coragem de pedir a herança. Pregando em Brasília, pergunta a quem já está na igreja com qual filho se parece.",
+                "sources": [
+                  {
+                    "url": "https://www.youtube.com/watch?v=wXj-Ts_Lv7s",
+                    "title": {
+                      "en": "Sermon, 4 June 2016",
+                      "pt": "Sermão de 4 de junho de 2016"
+                    }
+                  }
+                ]
+              }
             },
             {
               "who": {
@@ -997,10 +1098,6 @@
                 {
                   "en": "Details such as the ten coins or the broom may be there only to make the story work.",
                   "pt": "Detalhes como as dez moedas ou a vassoura podem estar ali só para a história funcionar."
-                },
-                {
-                  "en": "Is “in the house” a clue or just where people lose coins?",
-                  "pt": "“Dentro da casa” é uma pista ou só o lugar onde se perdem moedas?"
                 }
               ],
               "sources": [
@@ -1019,8 +1116,8 @@
             }
           ],
           "rest": {
-            "en": "The last question is ours, put in the spirit of his warning. Our reading depends on the answer.",
-            "pt": "A última pergunta é nossa, feita no espírito do aviso dele. Nossa leitura depende da resposta."
+            "en": "Is “in the house” a clue, or just where people lose coins? Lunn and Silva depend on the answer. Luke never says what a sheep or a coin knows.",
+            "pt": "“Dentro da casa” é uma pista ou só o lugar onde se perdem moedas? Lunn e Silva dependem da resposta. Lucas nunca diz o que uma ovelha ou uma moeda sabem."
           }
         },
         {
@@ -1435,29 +1532,77 @@
             },
             {
               "who": {
-                "en": "Our reading",
-                "pt": "Nossa leitura"
+                "en": "Nicholas Lunn",
+                "pt": "Nicholas Lunn"
               },
               "claim": {
-                "en": "The people who complained will write the ending.",
-                "pt": "Quem reclamou é que vai escrever o final."
+                "en": "He is as welcome as his brother.",
+                "pt": "Ele é tão bem-vindo quanto o irmão."
               },
               "path": [
                 {
-                  "en": "The chapter opens with Pharisees and scribes refusing to celebrate (15:2).",
-                  "pt": "O capítulo começa com fariseus e escribas que não querem celebrar (15,2)."
+                  "en": "Sinners “draw near” to “hear” Jesus (15:1). The elder son “draws near” and “hears” music (15:25). Luke uses the same Greek verbs.",
+                  "pt": "Os pecadores “se aproximam” para “ouvir” Jesus (15,1). O filho mais velho “se aproxima” e “ouve” música (15,25). Lucas usa os mesmos verbos gregos."
                 },
                 {
-                  "en": "It closes with a brother refusing to celebrate.",
-                  "pt": "Ele termina com um irmão que não quer celebrar."
+                  "en": "The father goes out to both sons.",
+                  "pt": "O pai sai ao encontro dos dois filhos."
                 },
                 {
-                  "en": "What they do next is what the elder son does next.",
-                  "pt": "O que eles fizerem é o que o filho mais velho fará."
+                  "en": "The choice is still open. But the woman did find her coin.",
+                  "pt": "A escolha continua aberta. Mas a mulher encontrou a moeda."
                 }
               ],
-              "sources": [],
-              "own": true
+              "sources": [
+                {
+                  "url": "https://translation.bible/wp-content/uploads/2024/06/lunn-2009-parables-of-the-lost-rhetorical-structure-and-the-section-headings-of-luke-15.pdf",
+                  "title": {
+                    "en": "Parables of the Lost?, The Bible Translator 60 (2009)",
+                    "pt": "Parables of the Lost?, The Bible Translator 60 (2009)"
+                  }
+                }
+              ],
+              "when": {
+                "en": "2009",
+                "pt": "2009"
+              }
+            },
+            {
+              "who": {
+                "en": "Rodrigo Silva",
+                "pt": "Rodrigo Silva"
+              },
+              "claim": {
+                "en": "The people at the door must decide.",
+                "pt": "Quem está na porta é que decide."
+              },
+              "path": [
+                {
+                  "en": "He pictures Jesus leaving the sinners at the table and going to the door to speak with his critics. Luke does not mention a door.",
+                  "pt": "Ele imagina Jesus deixando os pecadores à mesa e indo até a porta falar com os críticos. Lucas não menciona uma porta."
+                },
+                {
+                  "en": "The story ends in the same place, with a father at the door asking his son to come in.",
+                  "pt": "A história termina no mesmo lugar, com um pai na porta pedindo ao filho que entre."
+                },
+                {
+                  "en": "So the ending is a question to them. Will you come in, or stay outside complaining?",
+                  "pt": "O final, então, é uma pergunta a eles. Vocês vão entrar ou ficar do lado de fora reclamando?"
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.youtube.com/watch?v=wXj-Ts_Lv7s",
+                  "title": {
+                    "en": "Lessons from the prodigal son, sermon in Portuguese, 4 June 2016",
+                    "pt": "Lições do filho pródigo, sermão de 4 de junho de 2016"
+                  }
+                }
+              ],
+              "when": {
+                "en": "2016",
+                "pt": "2016"
+              }
             },
             {
               "who": {
@@ -1552,7 +1697,53 @@
             }
           ]
         }
-      ]
+      ],
+      "word": {
+        "text": [
+          {
+            "en": "Luke uses one verb, ἀπόλλυμι, for the sheep, the coin and the younger son (15:4, 8, 24). It can mean to lose, to perish or to destroy. In 15:17 the son uses it of himself: he is perishing with hunger.",
+            "pt": "Lucas usa um só verbo, ἀπόλλυμι, para a ovelha, a moeda e o filho mais novo (15,4.8.24). Ele pode significar perder, perecer ou destruir. Em 15,17 o filho o usa para si mesmo: está morrendo de fome."
+          },
+          {
+            "en": "Greek had another word for a sheep that wanders, πλανάω. Matthew uses it when he tells the same parable (18:12–13). He keeps ἀπόλλυμι for the end, where the Father does not want even one of the little ones to perish (18:14). The Greek version of Ezekiel 34:16 puts the two side by side: God will seek the lost and bring back the strayed.",
+            "pt": "O grego tinha outra palavra para a ovelha que se desvia, πλανάω. Mateus a usa quando conta a mesma parábola (18,12–13). Ele deixa ἀπόλλυμι para o fim, onde o Pai não quer que nem um dos pequeninos se perca (18,14). A versão grega de Ezequiel 34,16 põe as duas lado a lado: Deus vai buscar o perdido e trazer de volta o desviado."
+          },
+          {
+            "en": "John 17:12 uses ἀπόλλυμι for Judas and calls him the son of ἀπώλεια, a noun from the same family. The verb is common, so this alone does not show that John had Luke 15 in mind. In Luke 15 what is lost can still be found.",
+            "pt": "João 17,12 usa ἀπόλλυμι para Judas e o chama de filho da ἀπώλεια, um substantivo da mesma família. O verbo é comum, então isso sozinho não mostra que João pensava em Lucas 15. Em Lucas 15, o que se perdeu ainda pode ser encontrado."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://biblehub.com/greek/622.htm",
+            "title": {
+              "en": "ἀπόλλυμι · Thayer’s lexicon",
+              "pt": "ἀπόλλυμι · léxico de Thayer"
+            }
+          },
+          {
+            "url": "https://biblehub.com/greek/4105.htm",
+            "title": {
+              "en": "πλανάω · Thayer’s lexicon",
+              "pt": "πλανάω · léxico de Thayer"
+            }
+          },
+          {
+            "url": "https://biblehub.com/sepd/ezekiel/34.htm",
+            "title": {
+              "en": "Ezekiel 34 in Greek",
+              "pt": "Ezequiel 34 em grego"
+            }
+          },
+          {
+            "url": "https://github.com/morphgnt/sblgnt",
+            "title": {
+              "en": "SBL Greek New Testament · MorphGNT",
+              "pt": "SBL Greek New Testament · MorphGNT"
+            }
+          }
+        ]
+      }
     }
   ]
 }
