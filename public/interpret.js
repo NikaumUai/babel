@@ -164,7 +164,8 @@ ${out(item.thread, T("Discussion", "Debate"))}</details>`
 ${t.setting ? `<p class="setting"><b>${T("The problem of the day:", "O problema da época:")}</b> ${tr(t.setting)} <small>${links(t.setting.sources)}</small></p>` : ""}
 <details><summary>${T("Follow the reasoning", "Siga o raciocínio")}</summary><ol>${t.path.map((s) => `<li>${tr(s)}</li>`).join("")}</ol>
 ${t.word ? `<p class="cite"><a href="#lost-word">${T("See the Greek word for “lost”", "Veja a palavra grega para “perdido”")} ↑</a></p>` : ""}
-<p class="cite">${links(t.sources)}</p></details></li>`;
+<p class="cite">${links(t.sources)}</p>
+${t.note ? `<p class="note"><b>${T("Our note:", "Nota do guia:")}</b> ${tr(t.note)}</p>` : ""}</details></li>`;
     const dispute = (d, i) =>
       `<section class="dispute" id="question-${i + 1}"><h3>${i + 1}. ${tr(d.question)}</h3>
 ${d.intro.map((s) => `<p>${tr(s)}</p>`).join("")}
@@ -197,7 +198,7 @@ ${heading(3)}
 ${item.word.text.map((w) => `<p>${tr(w)}</p>`).join("")}
 <p class="cite">${links(item.word.sources)}</p>
 <h2>${T("Four questions", "Quatro perguntas")}</h2>
-<p>${T("Each voice gives its answer in one line. Open the reasoning when you want to see how the author got there.", "Cada voz dá sua resposta em uma linha. Abra o raciocínio quando quiser ver como o autor chegou até ela.")}</p>
+<p>${T("Each voice gives its answer in one line. Open the reasoning when you want to see how the author got there. Comments from this guide are labeled “Our note”.", "Cada voz dá sua resposta em uma linha. Abra o raciocínio quando quiser ver como o autor chegou até ela. Os comentários deste guia aparecem como “Nota do guia”.")}</p>
 ${item.debate.map(dispute).join("")}
 <h2>${T("Join the discussion", "Entre na discussão")}</h2>
 <p>${T("Readers discuss this passage on Biblical Hermeneutics, a forum where anyone can answer. The answers there are open to debate, so check the reasons each one gives.", "Leitores discutem esta passagem no Biblical Hermeneutics, um fórum em inglês onde qualquer pessoa pode responder. As respostas ali estão abertas ao debate, então confira as razões que cada uma apresenta.")}</p>

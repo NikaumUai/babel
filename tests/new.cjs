@@ -130,6 +130,7 @@ const home =
       assert.equal(await p.locator(".dispute").count(), 4);
       assert.equal(await p.locator(".turns > li").count(), 30);
       assert.equal(await p.locator(".turns .setting").count(), 23);
+      assert.equal(await p.locator(".turns .note").count(), 8);
       for (const a of await p.locator(".contents a").all())
         assert.equal(await p.locator(await a.getAttribute("href")).count(), 1);
       assert.equal(await p.locator(".contents a").count(), 8);
