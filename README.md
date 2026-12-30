@@ -38,7 +38,7 @@ Our translation research follows seven concepts across 20 passages. The manuscri
 
 The [Authors index](https://babel.ac/holy/authors) under Books separates traditional attributions from what each of the 73 books says about itself and how researchers assess the evidence.
 
-The [Interpretations view](https://babel.ac/holy/interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes. [Luke 15](https://babel.ac/holy/interpret/luke/15/11) reads the two sons beside the lost sheep and the lost coin, step by step.
+The [Interpretations view](https://babel.ac/holy/interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes. [Luke 15](https://babel.ac/holy/interpret/luke/15/11) follows four disputes over the parable of the two sons, from Tertullian to today.
 
 [A family tree of religions](https://babel.ac/holy/religions) follows a selected branch from its earliest documented roots. Each highlighted dot has one dated entry. Open it for context and sources. Compare the [break between Rome and Constantinople](https://babel.ac/holy/religions/orthodox), the [Union of Brest](https://babel.ac/holy/religions/ukrainian-catholic) and the [movement organized by Joseph Smith in 1830](https://babel.ac/holy/religions/restoration). [Read the method](docs/RELIGIONS.md) · [Sources by record](manuscripts.md#family-tree-of-religions)
 

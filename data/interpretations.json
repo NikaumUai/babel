@@ -143,8 +143,8 @@
         "pt": "Quem está perdido na parábola dos dois filhos?"
       },
       "lead": {
-        "en": "Read with the lost sheep and the lost coin, the story can describe two lost sons. One is lost far away. The other is lost at home. Luke calls only the younger son lost, so the case for the elder rests on how the three stories fit together.",
-        "pt": "Lida junto com a ovelha e a moeda perdidas, a história pode falar de dois filhos perdidos. Um se perde longe. O outro se perde em casa. Lucas só chama de perdido o mais novo, então a leitura sobre o mais velho depende de como as três histórias se encaixam."
+        "en": "Christians have argued over this story since at least the 3rd century. The disputes are about who can be forgiven, who is lost and who is left outside. Each reader also had a problem to solve in their own day. Start with the world of the story, then follow each question from one voice to the next.",
+        "pt": "Cristãos discutem esta história desde pelo menos o século III. As disputas são sobre quem pode ser perdoado, quem está perdido e quem fica de fora. Cada leitor também tinha um problema a resolver em sua época. Comece pelo mundo da história e depois acompanhe cada pergunta, de uma voz a outra."
       },
       "rows": [
         {
@@ -282,356 +282,1277 @@
           ]
         }
       ],
-      "steps": [
+      "debate": [
         {
-          "kind": "text",
-          "verses": "15:1–3",
-          "title": {
-            "en": "A complaint starts the stories",
-            "pt": "Uma queixa dá início às histórias"
+          "question": {
+            "en": "Can a Christian who falls come home?",
+            "pt": "Um cristão que cai pode voltar para casa?"
           },
-          "en": "Tax collectors and sinners come to hear Jesus. Pharisees and scribes grumble that he welcomes them and eats with them. He answers with a sheep, a coin and two sons.",
-          "pt": "Cobradores de impostos e pecadores vêm ouvir Jesus. Fariseus e escribas murmuram porque ele os recebe e come com eles. Ele responde com uma ovelha, uma moeda e dois filhos.",
-          "sources": []
+          "turns": [
+            {
+              "who": {
+                "en": "Tertullian",
+                "pt": "Tertuliano"
+              },
+              "claim": {
+                "en": "Yes, but only once.",
+                "pt": "Pode, mas só uma vez."
+              },
+              "path": [
+                {
+                  "en": "He is writing about people who sinned after baptism.",
+                  "pt": "Ele escreve sobre pessoas que pecaram depois do batismo."
+                },
+                {
+                  "en": "He takes the coin, the sheep and the son as three examples of a sinner restored.",
+                  "pt": "Ele toma a moeda, a ovelha e o filho como três exemplos de pecador restaurado."
+                },
+                {
+                  "en": "The father receives “His own son”, who squandered what he had been given. This person already belonged to God.",
+                  "pt": "O pai recebe o próprio filho, que desperdiçou o que tinha recebido. Essa pessoa já pertencia a Deus."
+                },
+                {
+                  "en": "The door opens a second time and then no more.",
+                  "pt": "A porta se abre uma segunda vez e depois não mais."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0320.htm",
+                  "title": {
+                    "en": "On Repentance, chapters 7–8",
+                    "pt": "Sobre a penitência, capítulos 7–8"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Early 3rd century",
+                "pt": "Início do século III"
+              },
+              "setting": {
+                "en": "Tertullian was a convert in Carthage, where Christians lived under threat of persecution. Baptism was meant to end the old life. What could the Church do with someone who fell afterwards?",
+                "pt": "Tertuliano era um convertido em Cartago, onde os cristãos viviam sob ameaça de perseguição. O batismo devia encerrar a vida antiga. O que a Igreja faria com quem caísse depois?",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/cathen/14520c.htm",
+                    "title": {
+                      "en": "Tertullian · Catholic Encyclopedia",
+                      "pt": "Tertuliano · Catholic Encyclopedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Tertullian, against his earlier view",
+                "pt": "Tertuliano, contra o que pensava antes"
+              },
+              "claim": {
+                "en": "No, not after the gravest sins.",
+                "pt": "Não, se o pecado for dos mais graves."
+              },
+              "path": [
+                {
+                  "en": "He admits he used to share his opponents’ opinion and says he is not ashamed to have left an error.",
+                  "pt": "Ele admite que antes pensava como seus adversários e diz não ter vergonha de ter deixado um erro."
+                },
+                {
+                  "en": "He goes back to the complaint in 15:2. The Pharisees objected to publicans and sinners, whom he takes to be pagans. The answer must be about pagans too.",
+                  "pt": "Ele volta à queixa de 15,2. Os fariseus reclamavam de publicanos e pecadores, que ele considera pagãos. A resposta também precisa ser sobre pagãos."
+                },
+                {
+                  "en": "So the younger son is a pagan meeting God for the first time.",
+                  "pt": "Logo, o filho mais novo é um pagão que encontra Deus pela primeira vez."
+                },
+                {
+                  "en": "If a fallen Christian could recover everything, who would be afraid of losing it?",
+                  "pt": "Se um cristão caído pudesse recuperar tudo, quem teria medo de perder?"
+                },
+                {
+                  "en": "1 John 5:16 speaks of a “sin unto death”. He counts adultery and fornication among such sins.",
+                  "pt": "1 João 5,16 fala de um “pecado para a morte”. Ele inclui aí o adultério e a fornicação."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0407.htm",
+                  "title": {
+                    "en": "On Modesty, chapters 1, 7–9 and 19",
+                    "pt": "Sobre a modéstia, capítulos 1, 7–9 e 19"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Early 3rd century",
+                "pt": "Início do século III"
+              },
+              "setting": {
+                "en": "He had joined the Montanists, a stricter movement that claimed new prophecy. Then a bishop announced pardon for adultery after penance. To Tertullian this was an invitation to sin.",
+                "pt": "Ele tinha aderido aos montanistas, um movimento mais rígido que dizia ter novas profecias. Então um bispo anunciou perdão para o adultério depois da penitência. Para Tertuliano, era um convite ao pecado.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/fathers/0407.htm",
+                    "title": {
+                      "en": "On Modesty, chapter 1",
+                      "pt": "Sobre a modéstia, capítulo 1"
+                    }
+                  },
+                  {
+                    "url": "https://www.newadvent.org/cathen/14520c.htm",
+                    "title": {
+                      "en": "Tertullian · Catholic Encyclopedia",
+                      "pt": "Tertuliano · Catholic Encyclopedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Ambrose",
+                "pt": "Ambrósio"
+              },
+              "claim": {
+                "en": "Yes. The Church must take him back.",
+                "pt": "Pode. A Igreja deve recebê-lo de volta."
+              },
+              "path": [
+                {
+                  "en": "The far country means being cut off from the altar, so this is someone who once stood there.",
+                  "pt": "A terra distante é estar afastado do altar. Trata-se, então, de alguém que já esteve ali."
+                },
+                {
+                  "en": "The son says he sinned “against heaven”. Ambrose calls this a sin unto death, the very kind Tertullian had excluded.",
+                  "pt": "O filho diz que pecou “contra o céu”. Para Ambrósio, isso é pecado para a morte, o mesmo tipo que Tertuliano havia excluído."
+                },
+                {
+                  "en": "The father kisses him all the same and gives him the robe, the ring and the feast.",
+                  "pt": "Mesmo assim, o pai o beija e lhe dá a roupa, o anel e a festa."
+                },
+                {
+                  "en": "If the father does this, the Church cannot refuse a person who repents.",
+                  "pt": "Se o pai faz isso, a Igreja não pode recusar quem se arrepende."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/34062.htm",
+                  "title": {
+                    "en": "Concerning Repentance II.3",
+                    "pt": "Sobre a penitência II.3"
+                  }
+                }
+              ],
+              "when": {
+                "en": "4th century",
+                "pt": "Século IV"
+              },
+              "setting": {
+                "en": "Ambrose had been a Roman governor before he became bishop of Milan. Followers of Novatian still refused to readmit people guilty of the gravest sins. Ambrose had to say what a bishop may forgive.",
+                "pt": "Ambrósio tinha sido governador romano antes de se tornar bispo de Milão. Seguidores de Novaciano ainda se recusavam a readmitir quem cometera os pecados mais graves. Ambrósio precisava dizer o que um bispo pode perdoar.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/cathen/01383c.htm",
+                    "title": {
+                      "en": "Ambrose · Catholic Encyclopedia",
+                      "pt": "Ambrósio · Catholic Encyclopedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "The Novatians, as Ambrose reports them",
+                "pt": "Os novacianos, segundo Ambrósio"
+              },
+              "claim": {
+                "en": "Jesus himself names a sin without forgiveness.",
+                "pt": "O próprio Jesus fala de um pecado sem perdão."
+              },
+              "path": [
+                {
+                  "en": "Matthew 12:31–32 says that blasphemy against the Spirit will not be forgiven, now or in the age to come.",
+                  "pt": "Mateus 12,31–32 diz que a blasfêmia contra o Espírito não será perdoada, nem agora nem na era futura."
+                },
+                {
+                  "en": "If one sin is beyond pardon, the Church cannot promise pardon for all.",
+                  "pt": "Se um pecado fica fora do perdão, a Igreja não pode prometer perdão para todos."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/34062.htm",
+                  "title": {
+                    "en": "Concerning Repentance II.4",
+                    "pt": "Sobre a penitência II.4"
+                  }
+                }
+              ],
+              "when": {
+                "en": "4th century",
+                "pt": "Século IV"
+              },
+              "setting": {
+                "en": "The movement began after the persecution of 250, when Emperor Decius moved against Christians and many gave way. Novatian said they could repent all their lives, but only God could pardon them.",
+                "pt": "O movimento nasceu depois da perseguição de 250, quando o imperador Décio agiu contra os cristãos e muitos cederam. Novaciano dizia que eles podiam se arrepender a vida inteira, mas só Deus poderia perdoá-los.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/cathen/11138a.htm",
+                    "title": {
+                      "en": "Novatian · Catholic Encyclopedia",
+                      "pt": "Novaciano · Catholic Encyclopedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Ambrose replies",
+                "pt": "Ambrósio responde"
+              },
+              "claim": {
+                "en": "The same verse forgives all the others.",
+                "pt": "O mesmo versículo perdoa todos os outros."
+              },
+              "path": [
+                {
+                  "en": "It begins by saying that every sin and blasphemy will be forgiven. Why, then, refuse the rest?",
+                  "pt": "Ele começa dizendo que todo pecado e blasfêmia serão perdoados. Por que, então, negar os demais?"
+                },
+                {
+                  "en": "Jesus is answering people who said he cast out demons by Beelzebub. Ambrose stretches the warning to those who divide the Church, which turns it against his opponents.",
+                  "pt": "Jesus responde a quem dizia que ele expulsava demônios por Belzebu. Ambrósio estende o aviso a quem divide a Igreja e o volta contra seus adversários."
+                },
+                {
+                  "en": "Peter condemns Simon the magician and still tells him to repent (Acts 8:22).",
+                  "pt": "Pedro condena Simão, o mago, e ainda assim o chama ao arrependimento (Atos 8,22)."
+                },
+                {
+                  "en": "Even Judas, he supposes, might have been forgiven if he had confessed to Christ instead of the priests (Matthew 27:4).",
+                  "pt": "Até Judas, supõe ele, poderia ter sido perdoado se tivesse confessado a Cristo, e não aos sacerdotes (Mateus 27,4)."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/34062.htm",
+                  "title": {
+                    "en": "Concerning Repentance II.4",
+                    "pt": "Sobre a penitência II.4"
+                  }
+                }
+              ],
+              "when": {
+                "en": "4th century",
+                "pt": "Século IV"
+              }
+            },
+            {
+              "who": {
+                "en": "Our objection, from John",
+                "pt": "Nossa objeção, a partir de João"
+              },
+              "claim": {
+                "en": "But Jesus calls Judas lost.",
+                "pt": "Mas Jesus diz que Judas se perdeu."
+              },
+              "path": [
+                {
+                  "en": "In John 17:12 none of those given to Jesus is lost except “the son of perdition”.",
+                  "pt": "Em João 17,12, nenhum dos que foram dados a Jesus se perdeu, a não ser “o filho da perdição”."
+                },
+                {
+                  "en": "The Greek verb, ἀπόλλυμι, is the one Luke 15 uses for the sheep, the coin and the son. There, what is lost is found.",
+                  "pt": "O verbo grego, ἀπόλλυμι, é o mesmo que Lucas 15 usa para a ovelha, a moeda e o filho. Ali, o que se perde é encontrado."
+                },
+                {
+                  "en": "John does not say that Judas sinned against the Spirit, or whether he could have returned. Joining this verse to Matthew 12 is an inference.",
+                  "pt": "João não diz que Judas pecou contra o Espírito, nem se ele poderia ter voltado. Ligar esse versículo a Mateus 12 é uma inferência."
+                }
+              ],
+              "sources": [],
+              "own": true
+            },
+            {
+              "who": {
+                "en": "Augustine",
+                "pt": "Agostinho"
+              },
+              "claim": {
+                "en": "The sin without forgiveness is refusing forgiveness to the end.",
+                "pt": "O pecado sem perdão é recusar o perdão até o fim."
+              },
+              "path": [
+                {
+                  "en": "Sins are forgiven through the Holy Spirit.",
+                  "pt": "Os pecados são perdoados pelo Espírito Santo."
+                },
+                {
+                  "en": "A heart that will not repent speaks against that very gift.",
+                  "pt": "O coração que não se arrepende fala contra esse mesmo dom."
+                },
+                {
+                  "en": "It becomes final only when life ends. Nobody can pass this judgment on a living person.",
+                  "pt": "Isso só se torna definitivo no fim da vida. Ninguém pode dar essa sentença sobre alguém vivo."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/160321.htm",
+                  "title": {
+                    "en": "Sermon 71, §§20–21",
+                    "pt": "Sermão 71, §§20–21"
+                  }
+                }
+              ],
+              "when": {
+                "en": "4th–5th centuries",
+                "pt": "Séculos IV–V"
+              },
+              "setting": {
+                "en": "North Africa had two rival churches. The Donatists had broken away over clergy accused of betraying the faith under persecution. Augustine had to explain how a holy Church can include sinners, and why nobody should be given up for lost.",
+                "pt": "O norte da África tinha duas igrejas rivais. Os donatistas haviam se separado por causa de clérigos acusados de trair a fé na perseguição. Agostinho precisava explicar como uma Igreja santa pode ter pecadores e por que não se deve desistir de ninguém.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/cathen/02084a.htm",
+                    "title": {
+                      "en": "Augustine · Catholic Encyclopedia",
+                      "pt": "Agostinho · Catholic Encyclopedia"
+                    }
+                  },
+                  {
+                    "url": "https://www.newadvent.org/cathen/05121a.htm",
+                    "title": {
+                      "en": "Donatists · Catholic Encyclopedia",
+                      "pt": "Donatistas · Catholic Encyclopedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Catechism of the Catholic Church",
+                "pt": "Catecismo da Igreja Católica"
+              },
+              "claim": {
+                "en": "Mercy has no limits, but a person can reject it.",
+                "pt": "A misericórdia não tem limites, mas a pessoa pode rejeitá-la."
+              },
+              "path": [
+                {
+                  "en": "It reads the younger son’s hunger, reflection, confession and return as the path of conversion.",
+                  "pt": "Ele lê a fome, a reflexão, a confissão e a volta do filho mais novo como o caminho da conversão."
+                },
+                {
+                  "en": "It explains the sin against the Spirit as a deliberate refusal to repent, close to Augustine’s answer.",
+                  "pt": "Ele explica o pecado contra o Espírito como a recusa deliberada de se arrepender, perto da resposta de Agostinho."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/v_the_many_forms_of_penance_in_christian_life.html",
+                  "title": {
+                    "en": "Catechism §1439",
+                    "pt": "Catecismo §1439"
+                  }
+                },
+                {
+                  "url": "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_8/iv_the_gravity_of_sin_mortal_and_venial_sin.html",
+                  "title": {
+                    "en": "Catechism §1864",
+                    "pt": "Catecismo §1864"
+                  }
+                }
+              ],
+              "when": {
+                "en": "1992",
+                "pt": "1992"
+              },
+              "setting": {
+                "en": "Twenty years after the Second Vatican Council, bishops asked for one common reference for Catholic teaching. The Catechism gathers older answers more than it opens a new fight.",
+                "pt": "Vinte anos depois do Concílio Vaticano II, bispos pediram uma referência comum para o ensino católico. O Catecismo reúne respostas antigas, mais do que abre uma briga nova.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Catechism_of_the_Catholic_Church",
+                    "title": {
+                      "en": "Catechism · Wikipedia",
+                      "pt": "Catecismo · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "rest": {
+            "en": "The question has moved. Tertullian asks how grave the sin is. Augustine asks whether the person is still willing to return.",
+            "pt": "A pergunta mudou de lugar. Tertuliano pergunta qual é a gravidade do pecado. Agostinho pergunta se a pessoa ainda aceita voltar."
+          }
         },
         {
-          "kind": "reading",
-          "verses": "15:4–10",
-          "title": {
-            "en": "The sheep and the coin are lost in different ways",
-            "pt": "A ovelha e a moeda se perdem de formas diferentes"
+          "question": {
+            "en": "The coin is lost at home. Whose home?",
+            "pt": "A moeda se perde em casa. Casa de quem?"
           },
-          "en": "Ellicott notices that the sheep strays from the fold while the coin is lost in the house. He suggests that someone can be lost even within Israel or the Church. For Bengel the coin is a sinner with no knowledge of himself. White adds that the sheep knows it is lost and the coin does not.",
-          "pt": "Ellicott observa que a ovelha se afasta do rebanho, enquanto a moeda se perde dentro da casa. Ele sugere que alguém pode se perder até dentro de Israel ou da Igreja. Para Bengel, a moeda é o pecador que não conhece a si mesmo. White acrescenta que a ovelha sabe que está perdida e a moeda não.",
+          "turns": [
+            {
+              "who": {
+                "en": "Tertullian’s opponents, as he reports them",
+                "pt": "Os adversários de Tertuliano, segundo ele"
+              },
+              "claim": {
+                "en": "The lost belong to the Church.",
+                "pt": "Os perdidos são da Igreja."
+              },
+              "path": [
+                {
+                  "en": "A sheep means a Christian, the flock is the Church and the shepherd is Christ.",
+                  "pt": "A ovelha é o cristão, o rebanho é a Igreja e o pastor é Cristo."
+                },
+                {
+                  "en": "The lost sheep is therefore a Christian who strayed.",
+                  "pt": "A ovelha perdida é, portanto, um cristão que se afastou."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0407.htm",
+                  "title": {
+                    "en": "On Modesty, chapter 7",
+                    "pt": "Sobre a modéstia, capítulo 7"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Early 3rd century",
+                "pt": "Início do século III"
+              },
+              "setting": {
+                "en": "They were defending the bishop’s pardon. If the lost sheep was already a Christian, then the Church could bring sinners back.",
+                "pt": "Eles defendiam o perdão anunciado pelo bispo. Se a ovelha perdida já era cristã, a Igreja podia trazer pecadores de volta.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/fathers/0407.htm",
+                    "title": {
+                      "en": "On Modesty, chapter 1",
+                      "pt": "Sobre a modéstia, capítulo 1"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Tertullian",
+                "pt": "Tertuliano"
+              },
+              "claim": {
+                "en": "The house is the whole world.",
+                "pt": "A casa é o mundo inteiro."
+              },
+              "path": [
+                {
+                  "en": "He grants that a coin lost in a house and found by a lamp looks like someone in the Church found by God’s word.",
+                  "pt": "Ele reconhece que a moeda perdida numa casa e achada com uma lâmpada lembra alguém na Igreja encontrado pela palavra de Deus."
+                },
+                {
+                  "en": "But the world is the one house of all, and it is the pagan who is in the dark.",
+                  "pt": "Mas o mundo é a casa de todos, e quem está no escuro é o pagão."
+                },
+                {
+                  "en": "Even if the house were the Church, a coin is small. It could stand only for small sins.",
+                  "pt": "Mesmo que a casa fosse a Igreja, a moeda é pequena. Só poderia representar pecados pequenos."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0407.htm",
+                  "title": {
+                    "en": "On Modesty, chapter 7",
+                    "pt": "Sobre a modéstia, capítulo 7"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Early 3rd century",
+                "pt": "Início do século III"
+              },
+              "setting": {
+                "en": "This is the same fight over the bishop’s pardon. If the coin was lost inside the Church, his opponents would win.",
+                "pt": "É a mesma briga sobre o perdão anunciado pelo bispo. Se a moeda se perdeu dentro da Igreja, seus adversários venceriam.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/fathers/0407.htm",
+                    "title": {
+                      "en": "On Modesty, chapter 1",
+                      "pt": "Sobre a modéstia, capítulo 1"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Johann Albrecht Bengel",
+                "pt": "Johann Albrecht Bengel"
+              },
+              "claim": {
+                "en": "Each story shows a different kind of sinner.",
+                "pt": "Cada história mostra um tipo de pecador."
+              },
+              "path": [
+                {
+                  "en": "The sheep is the senseless sinner.",
+                  "pt": "A ovelha é o pecador insensato."
+                },
+                {
+                  "en": "The coin is the sinner with no knowledge of himself.",
+                  "pt": "A moeda é o pecador que não conhece a si mesmo."
+                },
+                {
+                  "en": "The younger son knows what he is doing and chooses it.",
+                  "pt": "O filho perdido sabe o que faz e escolhe fazer."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/bengel/luke/15.htm",
+                  "title": {
+                    "en": "Gnomon · Luke 15:4",
+                    "pt": "Gnomon · Lucas 15,4"
+                  }
+                }
+              ],
+              "when": {
+                "en": "18th century",
+                "pt": "Século XVIII"
+              },
+              "setting": {
+                "en": "Bengel was a Lutheran in Württemberg and part of Pietism, a renewal movement. He spent some twenty years on notes that point to the force of each word in the Greek. Small differences between the stories mattered to him.",
+                "pt": "Bengel era luterano em Württemberg e fazia parte do pietismo, um movimento de renovação. Dedicou cerca de vinte anos a notas sobre a força de cada palavra do grego. Pequenas diferenças entre as histórias importavam para ele.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Johann_Albrecht_Bengel",
+                    "title": {
+                      "en": "Bengel · Wikipedia",
+                      "pt": "Bengel · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Edward Plumptre",
+                "pt": "Edward Plumptre"
+              },
+              "claim": {
+                "en": "The house can be Israel or the Church.",
+                "pt": "A casa pode ser Israel ou a Igreja."
+              },
+              "path": [
+                {
+                  "en": "He compares the places. The sheep strays from the fold, while the coin is lost in the house.",
+                  "pt": "Ele compara os lugares. A ovelha se afasta do rebanho, e a moeda se perde dentro da casa."
+                },
+                {
+                  "en": "The coin carries the king’s image, as people carry God’s, and keeps its worth while lost.",
+                  "pt": "A moeda traz a imagem do rei, como as pessoas trazem a de Deus, e conserva seu valor mesmo perdida."
+                },
+                {
+                  "en": "So a person precious to God may be lost inside the visible community of faith.",
+                  "pt": "Assim, alguém precioso para Deus pode se perder dentro da comunidade visível da fé."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/ellicott/luke/15.htm",
+                  "title": {
+                    "en": "Ellicott’s Commentary · Luke 15:8",
+                    "pt": "Comentário editado por Ellicott · Lucas 15,8"
+                  }
+                }
+              ],
+              "when": {
+                "en": "19th century",
+                "pt": "Século XIX"
+              },
+              "setting": {
+                "en": "Plumptre was an Anglican scholar writing for a commentary edited by Bishop Charles Ellicott. It was made for people who read the Bible in English, not only for specialists.",
+                "pt": "Plumptre era um estudioso anglicano e escrevia para um comentário editado pelo bispo Charles Ellicott. A obra era para quem lia a Bíblia em inglês, não só para especialistas.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Edward_Hayes_Plumptre",
+                    "title": {
+                      "en": "Plumptre · Wikipedia",
+                      "pt": "Plumptre · Wikipedia"
+                    }
+                  },
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Charles_Ellicott",
+                    "title": {
+                      "en": "Ellicott · Wikipedia",
+                      "pt": "Ellicott · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Ellen G. White",
+                "pt": "Ellen G. White"
+              },
+              "claim": {
+                "en": "The sheep knows it is lost. The coin does not.",
+                "pt": "A ovelha sabe que está perdida. A moeda não."
+              },
+              "path": [
+                {
+                  "en": "The sheep stands for people who feel far from God and cannot find the way back.",
+                  "pt": "A ovelha representa quem se sente longe de Deus e não consegue voltar."
+                },
+                {
+                  "en": "The coin stands for people estranged from God who do not know it.",
+                  "pt": "A moeda representa quem está afastado de Deus e não sabe."
+                },
+                {
+                  "en": "Luke says neither thing outright. She draws it from what a sheep and a coin are.",
+                  "pt": "Lucas não afirma nenhuma das duas coisas. Ela parte do que são uma ovelha e uma moeda."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://github.com/Adventech/sabbath-school-resources/blob/HEAD/src/en/devo/dh-reading-plan-03/part-03/day-165/day-165-1-egw.md",
+                  "title": {
+                    "en": "Christ’s Object Lessons, pp. 193–194",
+                    "pt": "Christ’s Object Lessons, p. 193–194"
+                  }
+                }
+              ],
+              "when": {
+                "en": "1900",
+                "pt": "1900"
+              },
+              "setting": {
+                "en": "White helped found the Seventh-day Adventist Church, which stressed keeping God’s law. In 1888 its leaders fought over whether that had pushed faith in Christ aside, and she sided with those who said it had. Her book came out twelve years later.",
+                "pt": "White ajudou a fundar a Igreja Adventista do Sétimo Dia, que insistia na obediência à lei de Deus. Em 1888 seus líderes discutiram se isso tinha deixado a fé em Cristo de lado, e ela apoiou quem dizia que sim. O livro saiu doze anos depois.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/1888_Minneapolis_General_Conference",
+                    "title": {
+                      "en": "1888 conference · Wikipedia",
+                      "pt": "Conferência de 1888 · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Our reading",
+                "pt": "Nossa leitura"
+              },
+              "claim": {
+                "en": "The coin helps explain the elder son.",
+                "pt": "A moeda ajuda a entender o filho mais velho."
+              },
+              "path": [
+                {
+                  "en": "The sheep and the younger son are lost far away. The coin and the elder son are at home.",
+                  "pt": "A ovelha e o filho mais novo se perdem longe. A moeda e o mais velho estão em casa."
+                },
+                {
+                  "en": "The elder son says he has never disobeyed (15:29). He sees nothing wrong with himself.",
+                  "pt": "O mais velho diz que nunca desobedeceu (15,29). Não vê nada de errado em si."
+                },
+                {
+                  "en": "Like the coin, he may be lost at home without knowing it.",
+                  "pt": "Como a moeda, ele pode estar perdido em casa sem saber."
+                },
+                {
+                  "en": "Luke never calls him lost, and none of the sources we read makes this link. It is our proposal.",
+                  "pt": "Lucas nunca o chama de perdido, e nenhuma fonte que lemos faz essa ligação. É uma proposta nossa."
+                }
+              ],
+              "sources": [],
+              "own": true
+            },
+            {
+              "who": {
+                "en": "Tertullian’s warning",
+                "pt": "O aviso de Tertuliano"
+              },
+              "claim": {
+                "en": "Do not press every detail.",
+                "pt": "Não force cada detalhe."
+              },
+              "path": [
+                {
+                  "en": "He agrees that the three stories point to one end, because the same grumbling prompted them.",
+                  "pt": "Ele concorda que as três histórias têm um só fim, porque a mesma murmuração deu origem a elas."
+                },
+                {
+                  "en": "Details such as the ten coins or the broom may be there only to make the story work.",
+                  "pt": "Detalhes como as dez moedas ou a vassoura podem estar ali só para a história funcionar."
+                },
+                {
+                  "en": "Is “in the house” a clue or just where people lose coins?",
+                  "pt": "“Dentro da casa” é uma pista ou só o lugar onde se perdem moedas?"
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0407.htm",
+                  "title": {
+                    "en": "On Modesty, chapter 9",
+                    "pt": "Sobre a modéstia, capítulo 9"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Early 3rd century",
+                "pt": "Início do século III"
+              }
+            }
+          ],
+          "rest": {
+            "en": "The last question is ours, put in the spirit of his warning. Our reading depends on the answer.",
+            "pt": "A última pergunta é nossa, feita no espírito do aviso dele. Nossa leitura depende da resposta."
+          }
+        },
+        {
+          "question": {
+            "en": "Who is the elder son?",
+            "pt": "Quem é o filho mais velho?"
+          },
+          "turns": [
+            {
+              "who": {
+                "en": "Most interpreters, as Tertullian reports them",
+                "pt": "A maioria dos intérpretes, segundo Tertuliano"
+              },
+              "claim": {
+                "en": "The Jewish people.",
+                "pt": "O povo judeu."
+              },
+              "path": [
+                {
+                  "en": "Two sons stand for two peoples, the elder Jewish and the younger Christian.",
+                  "pt": "Os dois filhos são dois povos, o mais velho judeu e o mais novo cristão."
+                },
+                {
+                  "en": "The elder was adopted first and resents the newcomer.",
+                  "pt": "O mais velho foi adotado primeiro e se ressente de quem chega."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0407.htm",
+                  "title": {
+                    "en": "On Modesty, chapter 8",
+                    "pt": "Sobre a modéstia, capítulo 8"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Early 3rd century",
+                "pt": "Início do século III"
+              },
+              "setting": {
+                "en": "Christians read Israel’s Scriptures as their own and argued about their place beside the Jewish people. A story of two brothers seemed to describe the rivalry.",
+                "pt": "Os cristãos liam as Escrituras de Israel como suas e discutiam seu lugar ao lado do povo judeu. Uma história de dois irmãos parecia descrever essa rivalidade.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/fathers/0407.htm",
+                    "title": {
+                      "en": "On Modesty, chapter 8",
+                      "pt": "Sobre a modéstia, capítulo 8"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Tertullian",
+                "pt": "Tertuliano"
+              },
+              "claim": {
+                "en": "Not the Jews. Only the envy fits.",
+                "pt": "Não são os judeus. Só a inveja combina."
+              },
+              "path": [
+                {
+                  "en": "In his polemic, Israel could not say “I never disobeyed”, nor hear “you are always with me”.",
+                  "pt": "Em sua polêmica, Israel não poderia dizer “nunca desobedeci” nem ouvir “tu sempre estás comigo”."
+                },
+                {
+                  "en": "If anything, he says, the Jew resembles the younger son, and Christians should rejoice at Israel’s return.",
+                  "pt": "Na verdade, diz ele, o judeu lembra mais o filho mais novo, e os cristãos deveriam se alegrar com a volta de Israel."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0407.htm",
+                  "title": {
+                    "en": "On Modesty, chapters 8–9",
+                    "pt": "Sobre a modéstia, capítulos 8–9"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Early 3rd century",
+                "pt": "Início do século III"
+              },
+              "setting": {
+                "en": "He needs the younger son to be a pagan, not a Christian who fell. That is why he takes the popular reading apart.",
+                "pt": "Ele precisa que o filho mais novo seja um pagão, e não um cristão que caiu. Por isso desmonta a leitura mais comum.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/fathers/0407.htm",
+                    "title": {
+                      "en": "On Modesty, chapter 1",
+                      "pt": "Sobre a modéstia, capítulo 1"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Augustine",
+                "pt": "Agostinho"
+              },
+              "claim": {
+                "en": "The Jews, who stayed near.",
+                "pt": "Os judeus, que ficaram perto."
+              },
+              "path": [
+                {
+                  "en": "Paul speaks of those “far off” and those “near” (Ephesians 2:17). The younger son went far, to idols. The elder did not.",
+                  "pt": "Paulo fala dos que estavam “longe” e dos que estavam “perto” (Efésios 2,17). O mais novo foi para longe, até os ídolos. O mais velho não."
+                },
+                {
+                  "en": "“You are always with me” is therefore true praise. He worshiped one God.",
+                  "pt": "“Tu sempre estás comigo” é, portanto, um elogio verdadeiro. Ele adorou um só Deus."
+                },
+                {
+                  "en": "Yet he stands outside the house, because he will not share the feast.",
+                  "pt": "Mas ele está fora da casa, porque não quer participar da festa."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
+                  "title": {
+                    "en": "Sermon 112A",
+                    "pt": "Sermão 112A"
+                  }
+                }
+              ],
+              "when": {
+                "en": "4th–5th centuries",
+                "pt": "Séculos IV–V"
+              },
+              "setting": {
+                "en": "Augustine says pagans were entering the Church every day, and Jews only rarely. He wanted to explain to his congregation why the people who had the Scriptures first were not there.",
+                "pt": "Agostinho diz que pagãos entravam na Igreja todos os dias, e judeus só raramente. Ele queria explicar à sua comunidade por que o povo que recebeu primeiro as Escrituras não estava ali.",
+                "sources": [
+                  {
+                    "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
+                    "title": {
+                      "en": "Sermon 112A",
+                      "pt": "Sermão 112A"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "John Calvin",
+                "pt": "João Calvino"
+              },
+              "claim": {
+                "en": "The scribes, not a whole nation.",
+                "pt": "Os escribas, não uma nação inteira."
+              },
+              "path": [
+                {
+                  "en": "The story answers the scribes who were grumbling, so it is about them.",
+                  "pt": "A história responde aos escribas que murmuravam, então é sobre eles."
+                },
+                {
+                  "en": "Jesus grants their obedience for the sake of argument, though Calvin thinks they did not deserve it.",
+                  "pt": "Jesus aceita a obediência deles só para argumentar, embora Calvino ache que não a mereciam."
+                },
+                {
+                  "en": "Even a perfect son would lose nothing by his brother’s pardon.",
+                  "pt": "Nem um filho perfeito perderia algo com o perdão do irmão."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/calvin/luke/15.htm",
+                  "title": {
+                    "en": "Commentary on Luke 15:25–32",
+                    "pt": "Comentário a Lucas 15,25–32"
+                  }
+                }
+              ],
+              "when": {
+                "en": "16th century",
+                "pt": "Século XVI"
+              },
+              "setting": {
+                "en": "Calvin was a French exile in Geneva, a city that had broken with Rome a few years before he settled there. In this commentary he argues against people who say grace waits until the sinner makes the first move.",
+                "pt": "Calvino era um exilado francês em Genebra, cidade que rompeu com Roma pouco antes de ele se fixar ali. Neste comentário ele discute com quem diz que a graça espera o pecador dar o primeiro passo.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/cathen/03195b.htm",
+                    "title": {
+                      "en": "Calvin · Catholic Encyclopedia",
+                      "pt": "Calvino · Catholic Encyclopedia"
+                    }
+                  },
+                  {
+                    "url": "https://biblehub.com/commentaries/calvin/luke/15.htm",
+                    "title": {
+                      "en": "On Luke 15:20",
+                      "pt": "Sobre Lucas 15,20"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Timothy Keller and the IVP commentary",
+                "pt": "Timothy Keller e o comentário da IVP"
+              },
+              "claim": {
+                "en": "The Pharisees. He is on the outside now.",
+                "pt": "Os fariseus. Agora quem está fora é ele."
+              },
+              "path": [
+                {
+                  "en": "The brother who was outside is inside, and the one who was inside is outside.",
+                  "pt": "O irmão que estava fora está dentro, e o que estava dentro está fora."
+                },
+                {
+                  "en": "For Keller, his goodness is what keeps him out. Both sons are lost, but only one knows it.",
+                  "pt": "Para Keller, é a própria bondade que o mantém fora. Os dois filhos estão perdidos, mas só um sabe disso."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father",
+                  "title": {
+                    "en": "IVP commentary on Luke 15:11–32",
+                    "pt": "Comentário da IVP a Lucas 15,11–32"
+                  }
+                },
+                {
+                  "url": "https://www.crossway.org/articles/tim-keller-on-pleasing-god-self-salvation-and-two-lost-sons/",
+                  "title": {
+                    "en": "Keller, summarized by Matt Smethurst",
+                    "pt": "Keller, em resumo de Matt Smethurst"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Modern",
+                "pt": "Atuais"
+              },
+              "setting": {
+                "en": "Keller started a church in Manhattan in 1989, among young professionals and skeptics. He saw a culture split between people who trust in being good and people who trust in being free. He wanted to challenge both.",
+                "pt": "Keller fundou uma igreja em Manhattan em 1989, entre jovens profissionais e céticos. Ele via uma cultura dividida entre quem confia em ser correto e quem confia em ser livre. Queria questionar os dois lados.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Tim_Keller_(pastor)",
+                    "title": {
+                      "en": "Keller · Wikipedia",
+                      "pt": "Keller · Wikipedia"
+                    }
+                  },
+                  {
+                    "url": "https://www.crossway.org/articles/tim-keller-on-pleasing-god-self-salvation-and-two-lost-sons/",
+                    "title": {
+                      "en": "Matt Smethurst",
+                      "pt": "Matt Smethurst"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "John Paul II",
+                "pt": "João Paulo II"
+              },
+              "claim": {
+                "en": "Every one of us.",
+                "pt": "Cada um de nós."
+              },
+              "path": [
+                {
+                  "en": "Every human being is the son who left. Every human being is also the brother who stayed.",
+                  "pt": "Todo ser humano é o filho que partiu. Todo ser humano é também o irmão que ficou."
+                },
+                {
+                  "en": "Jealousy closes him off from his father and his brother, so he needs conversion too.",
+                  "pt": "O ciúme o fecha para o pai e para o irmão, então ele também precisa de conversão."
+                },
+                {
+                  "en": "The parable becomes the story of a divided human family.",
+                  "pt": "A parábola vira a história de uma família humana dividida."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html",
+                  "title": {
+                    "en": "Reconciliatio et paenitentia, §§5–6",
+                    "pt": "Reconciliatio et paenitentia, §§5–6"
+                  }
+                }
+              ],
+              "when": {
+                "en": "1984",
+                "pt": "1984"
+              },
+              "setting": {
+                "en": "In 1984 the world was split into rival blocs and an arms race. He also saw divisions inside the Church. He wrote after a meeting of bishops on reconciliation.",
+                "pt": "Em 1984 o mundo estava dividido em blocos rivais e numa corrida armamentista. Ele via divisões também dentro da Igreja. Escreveu depois de uma reunião de bispos sobre a reconciliação.",
+                "sources": [
+                  {
+                    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html",
+                    "title": {
+                      "en": "Reconciliatio et paenitentia, §§1–4",
+                      "pt": "Reconciliatio et paenitentia, §§1–4"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "rest": {
+            "en": "The first three readings are Christian claims about Jews. They do not describe how Jews understand themselves. A modern Jewish reading is still missing here.",
+            "pt": "As três primeiras leituras são afirmações cristãs sobre os judeus. Não descrevem como os judeus entendem a si mesmos. Ainda falta aqui uma leitura judaica moderna."
+          }
+        },
+        {
+          "question": {
+            "en": "Does he go in to the feast?",
+            "pt": "Ele entra na festa?"
+          },
+          "turns": [
+            {
+              "who": {
+                "en": "Augustine",
+                "pt": "Agostinho"
+              },
+              "claim": {
+                "en": "Yes, when the father speaks to him.",
+                "pt": "Sim, quando o pai fala com ele."
+              },
+              "path": [
+                {
+                  "en": "The servant who explains the feast is Scripture. It can win the argument and still leave him angry.",
+                  "pt": "O servo que explica a festa é a Escritura. Ela pode vencer a discussão e ainda deixá-lo com raiva."
+                },
+                {
+                  "en": "Then the father himself comes out. No one comes unless the Father draws him (John 6:44).",
+                  "pt": "Então o próprio pai sai. Ninguém vem se o Pai não o atrair (João 6,44)."
+                },
+                {
+                  "en": "Augustine is describing Jews who become Christians, so he supplies an ending Luke does not give.",
+                  "pt": "Agostinho descreve judeus que se tornam cristãos e, por isso, completa um final que Lucas não dá."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
+                  "title": {
+                    "en": "Sermon 112A",
+                    "pt": "Sermão 112A"
+                  }
+                }
+              ],
+              "when": {
+                "en": "4th–5th centuries",
+                "pt": "Séculos IV–V"
+              },
+              "setting": {
+                "en": "The same sermon, with the same question in the air. Would the Jews who stayed outside ever come in?",
+                "pt": "É o mesmo sermão, com a mesma pergunta no ar. Os judeus que ficaram de fora um dia entrariam?",
+                "sources": [
+                  {
+                    "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
+                    "title": {
+                      "en": "Sermon 112A",
+                      "pt": "Sermão 112A"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "The IVP commentary",
+                "pt": "O comentário da IVP"
+              },
+              "claim": {
+                "en": "Luke leaves it open on purpose.",
+                "pt": "Lucas deixa em aberto de propósito."
+              },
+              "path": [
+                {
+                  "en": "The father has the last word, and we never learn what the son does.",
+                  "pt": "O pai tem a última palavra, e não ficamos sabendo o que o filho faz."
+                },
+                {
+                  "en": "The open ending makes the listeners consider their own response.",
+                  "pt": "O final aberto leva os ouvintes a pensar na própria resposta."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father",
+                  "title": {
+                    "en": "IVP commentary on Luke 15:11–32",
+                    "pt": "Comentário da IVP a Lucas 15,11–32"
+                  }
+                }
+              ],
+              "when": {
+                "en": "Modern",
+                "pt": "Atual"
+              }
+            },
+            {
+              "who": {
+                "en": "Our reading",
+                "pt": "Nossa leitura"
+              },
+              "claim": {
+                "en": "The people who complained will write the ending.",
+                "pt": "Quem reclamou é que vai escrever o final."
+              },
+              "path": [
+                {
+                  "en": "The chapter opens with Pharisees and scribes refusing to celebrate (15:2).",
+                  "pt": "O capítulo começa com fariseus e escribas que não querem celebrar (15,2)."
+                },
+                {
+                  "en": "It closes with a brother refusing to celebrate.",
+                  "pt": "Ele termina com um irmão que não quer celebrar."
+                },
+                {
+                  "en": "What they do next is what the elder son does next.",
+                  "pt": "O que eles fizerem é o que o filho mais velho fará."
+                }
+              ],
+              "sources": [],
+              "own": true
+            },
+            {
+              "who": {
+                "en": "John Paul II",
+                "pt": "João Paulo II"
+              },
+              "claim": {
+                "en": "Until he does, the feast is incomplete.",
+                "pt": "Enquanto ele não entra, a festa está incompleta."
+              },
+              "path": [
+                {
+                  "en": "The younger son is home, but the brothers are still divided.",
+                  "pt": "O mais novo está em casa, mas os irmãos continuam divididos."
+                },
+                {
+                  "en": "The banquet becomes a full reunion only when the elder is reconciled with both.",
+                  "pt": "O banquete só vira um reencontro completo quando o mais velho se reconcilia com os dois."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html",
+                  "title": {
+                    "en": "Reconciliatio et paenitentia, §§5–6",
+                    "pt": "Reconciliatio et paenitentia, §§5–6"
+                  }
+                }
+              ],
+              "when": {
+                "en": "1984",
+                "pt": "1984"
+              },
+              "setting": {
+                "en": "In a divided world and a divided Church, one person’s return was not enough. He was asking how brothers make peace.",
+                "pt": "Num mundo dividido e numa Igreja dividida, a volta de uma pessoa não bastava. Ele perguntava como irmãos fazem as pazes.",
+                "sources": [
+                  {
+                    "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html",
+                    "title": {
+                      "en": "Reconciliatio et paenitentia, §§1–4",
+                      "pt": "Reconciliatio et paenitentia, §§1–4"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "rest": {
+            "en": "Would you go in?",
+            "pt": "Você entraria?"
+          }
+        }
+      ],
+      "world": [
+        {
+          "en": "Jesus is eating with tax collectors and people known as sinners. Tax collectors were hated for their greed and for working with the Roman occupiers. Sharing a meal with them looked like acceptance, and Pharisees and scribes complain about it (15:1–2).",
+          "pt": "Jesus come com cobradores de impostos e com pessoas tidas como pecadoras. Os cobradores eram odiados pela ganância e por colaborar com os ocupantes romanos. Sentar à mesa com eles parecia aceitá-los, e fariseus e escribas reclamam disso (15,1–2).",
           "sources": [
             {
-              "url": "https://biblehub.com/commentaries/ellicott/luke/15.htm",
+              "url": "https://en.wikipedia.org/wiki/Tax_collector",
               "title": {
-                "en": "Ellicott’s Commentary · Luke 15:8",
-                "pt": "Comentário de Ellicott · Lucas 15,8"
-              }
-            },
-            {
-              "url": "https://biblehub.com/commentaries/bengel/luke/15.htm",
-              "title": {
-                "en": "Bengel’s Gnomon · Luke 15:4",
-                "pt": "Gnomon de Bengel · Lucas 15,4"
-              }
-            },
-            {
-              "url": "https://github.com/Adventech/sabbath-school-resources/blob/HEAD/src/en/devo/dh-reading-plan-03/part-03/day-165/day-165-1-egw.md",
-              "title": {
-                "en": "Ellen G. White · Christ’s Object Lessons, pp. 193–194",
-                "pt": "Ellen G. White · Christ’s Object Lessons, p. 193–194"
+                "en": "Tax collectors · Wikipedia",
+                "pt": "Cobradores de impostos · Wikipedia"
               }
             }
           ]
         },
         {
-          "kind": "babel",
-          "verses": "15:11–32",
-          "title": {
-            "en": "The two sons bring both patterns together",
-            "pt": "Os dois filhos reúnem os dois padrões"
-          },
-          "en": "The younger son is lost far away, like the sheep. The elder is at home and sees no fault in himself, like a coin that cannot know it is lost. We found each part of this comparison in the sources, but none that links the coin to the elder son.",
-          "pt": "O filho mais novo se perde longe, como a ovelha. O mais velho está em casa e não vê falha em si, como a moeda que não sabe que está perdida. Encontramos as partes dessa comparação nas fontes, mas nenhuma que ligue a moeda ao filho mais velho.",
-          "sources": []
-        },
-        {
-          "kind": "reading",
-          "verses": "15:25–30",
-          "title": {
-            "en": "The sons change places",
-            "pt": "Os filhos trocam de lugar"
-          },
-          "en": "The one who was outside is now inside, and the one who was inside is now outside. The IVP commentary sees the Pharisees and scribes in the elder son. In Keller’s reading both sons are lost, but only one knows it.",
-          "pt": "Quem estava fora agora está dentro, e quem estava dentro agora está fora. O comentário da IVP vê no filho mais velho os fariseus e escribas. Na leitura de Keller, os dois filhos estão perdidos, mas só um sabe disso.",
+          "en": "The younger son asks for his share while his father is alive. By the law in Deuteronomy 21:17 he would get half of what his brother gets. Feeding pigs, unclean animals, was about as low as a Jewish listener could imagine.",
+          "pt": "O filho mais novo pede sua parte com o pai ainda vivo. Pela lei de Deuteronômio 21,17, ele receberia metade do que o irmão recebe. Cuidar de porcos, animais impuros, era quase o mais baixo que um ouvinte judeu poderia imaginar.",
           "sources": [
             {
               "url": "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father",
               "title": {
-                "en": "IVP New Testament Commentary · Luke 15:11–32",
-                "pt": "IVP New Testament Commentary · Lucas 15,11–32"
-              }
-            },
-            {
-              "url": "https://www.crossway.org/articles/tim-keller-on-pleasing-god-self-salvation-and-two-lost-sons/",
-              "title": {
-                "en": "Timothy Keller, summarized by Matt Smethurst",
-                "pt": "Timothy Keller, em resumo de Matt Smethurst"
+                "en": "IVP commentary",
+                "pt": "Comentário da IVP"
               }
             }
           ]
         },
         {
-          "kind": "reading",
-          "verses": "15:31–32",
-          "title": {
-            "en": "The listeners have to finish the story",
-            "pt": "Quem ouve precisa terminar a história"
-          },
-          "en": "The father explains why they had to celebrate, and the story stops. Will the elder son go in? The IVP commentary calls this an open ending that asks the listeners to consider their own response. They are the people who complained in 15:2.",
-          "pt": "O pai explica por que era preciso festejar, e a história para. O filho mais velho vai entrar? O comentário da IVP chama isso de final aberto, que leva os ouvintes a pensar na própria resposta. São eles que reclamam em 15,2.",
+          "en": "The Gospels show Pharisees mostly in argument with Jesus. Some scholars think the harshest passages reflect later rivalry between the two communities, so Luke’s portrait is not a full account of them.",
+          "pt": "Os Evangelhos mostram os fariseus quase sempre em discussão com Jesus. Alguns estudiosos acham que as passagens mais duras refletem uma rivalidade posterior entre as duas comunidades. O retrato de Lucas, portanto, não conta tudo sobre eles.",
           "sources": [
             {
-              "url": "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father",
+              "url": "https://en.wikipedia.org/wiki/Pharisees",
               "title": {
-                "en": "IVP New Testament Commentary · Luke 15:11–32",
-                "pt": "IVP New Testament Commentary · Lucas 15,11–32"
+                "en": "Pharisees · Wikipedia",
+                "pt": "Fariseus · Wikipedia"
               }
             }
           ]
         }
-      ],
-      "open": [
-        {
-          "en": "Luke never says why the sheep strayed or whether it knew it was lost. White says it knew. Bengel calls it a senseless sinner and reserves the deliberate choice for the younger son.",
-          "pt": "Lucas não diz por que a ovelha se afastou nem se ela sabia que estava perdida. Para White, ela sabia. Bengel vê nela o pecador insensato e reserva a escolha deliberada para o filho mais novo.",
-          "sources": [
-            {
-              "url": "https://github.com/Adventech/sabbath-school-resources/blob/HEAD/src/en/devo/dh-reading-plan-03/part-03/day-165/day-165-1-egw.md",
-              "title": {
-                "en": "Ellen G. White · Christ’s Object Lessons, pp. 193–194",
-                "pt": "Ellen G. White · Christ’s Object Lessons, p. 193–194"
-              }
-            },
-            {
-              "url": "https://biblehub.com/commentaries/bengel/luke/15.htm",
-              "title": {
-                "en": "Bengel’s Gnomon · Luke 15:4",
-                "pt": "Gnomon de Bengel · Lucas 15,4"
-              }
-            }
-          ]
-        },
-        {
-          "en": "The father tells the elder son, “all that I have is thine” (15:31). Ellicott takes this as literally true. Being lost at home would not mean losing his place in the family.",
-          "pt": "O pai diz ao mais velho: “todas as minhas coisas são tuas” (15,31). Ellicott entende a frase como literalmente verdadeira. Estar perdido em casa não significaria perder o lugar na família.",
-          "sources": [
-            {
-              "url": "https://biblehub.com/commentaries/ellicott/luke/15.htm",
-              "title": {
-                "en": "Ellicott’s Commentary · Luke 15:31",
-                "pt": "Comentário de Ellicott · Lucas 15,31"
-              }
-            }
-          ]
-        },
-        {
-          "en": "The sheep and the coin are searched for. No one is said to go looking for the younger son.",
-          "pt": "A ovelha e a moeda são procuradas. O texto não diz que alguém foi procurar o filho mais novo.",
-          "sources": []
-        },
-        {
-          "en": "How much should the details carry? Tertullian agrees that the sheep, the coin and the sons serve one purpose, since the same grumbling prompts them all. He also warns that pressing details such as the ten coins or the broom can lead away from the truth. That caution applies to our comparison too.",
-          "pt": "Quanto peso os detalhes aguentam? Tertuliano concorda que a ovelha, a moeda e os filhos têm um só propósito, pois a mesma murmuração dá origem a todos. Ele também avisa que forçar detalhes, como as dez moedas ou a vassoura, pode afastar da verdade. O aviso vale também para a nossa comparação.",
-          "sources": [
-            {
-              "url": "https://www.newadvent.org/fathers/0407.htm",
-              "title": {
-                "en": "On Modesty, chapters 8–9",
-                "pt": "Sobre a modéstia, capítulos 8–9"
-              }
-            }
-          ]
-        }
-      ],
-      "answers": [
-        {
-          "name": {
-            "en": "Tertullian",
-            "pt": "Tertuliano"
-          },
-          "when": {
-            "en": "Early 3rd century",
-            "pt": "Início do século III"
-          },
-          "younger": {
-            "en": "A pagan who comes to God for the first time. The robe restores what Adam lost, the ring seals his profession of faith and the feast is the Eucharist.",
-            "pt": "Um pagão que chega a Deus pela primeira vez. A roupa devolve o que Adão perdeu, o anel sela a profissão de fé e a festa é a Eucaristia."
-          },
-          "elder": {
-            "en": "He rejects the common view that this is the Jewish people. In his polemic, Israel could not claim to have never disobeyed. Only the envy fits.",
-            "pt": "Ele rejeita a leitura comum de que seria o povo judeu. Em sua polêmica, Israel não poderia dizer que nunca desobedeceu. Só a inveja combina."
-          },
-          "stake": {
-            "en": "Whether the Church should pardon grave sins after baptism. If the younger son were a fallen Christian, Tertullian fears, no one would be afraid to sin.",
-            "pt": "Se a Igreja deveria perdoar pecados graves depois do batismo. Se o filho mais novo fosse um cristão caído, teme Tertuliano, ninguém teria medo de pecar."
-          },
-          "ask": {
-            "en": "The young man is already a son before he leaves. Can he stand for someone who has never known the father?",
-            "pt": "O jovem já é filho antes de partir. Ele pode representar alguém que nunca conheceu o pai?"
-          },
-          "sources": [
-            {
-              "url": "https://www.newadvent.org/fathers/0407.htm",
-              "title": {
-                "en": "On Modesty, chapters 8–9",
-                "pt": "Sobre a modéstia, capítulos 8–9"
-              }
-            }
-          ]
-        },
-        {
-          "name": {
-            "en": "Ambrose",
-            "pt": "Ambrósio"
-          },
-          "when": {
-            "en": "4th century",
-            "pt": "Século IV"
-          },
-          "younger": {
-            "en": "A believer cut off from the altar who repents. The kiss is peace, the ring is faith and the calf is Christ.",
-            "pt": "Um fiel afastado do altar que se arrepende. O beijo é a paz, o anel é a fé e o bezerro é Cristo."
-          },
-          "elder": {
-            "en": "He does not discuss him here.",
-            "pt": "Ele não trata do mais velho neste trecho."
-          },
-          "stake": {
-            "en": "The Novatians refused to reconcile people guilty of the gravest sins. Ambrose answers that the father forgives even a sin “against heaven”, so the Church must too.",
-            "pt": "Os novacianos se recusavam a reconciliar quem cometia os pecados mais graves. Ambrósio responde que o pai perdoa até o pecado “contra o céu”, e a Igreja deve fazer o mesmo."
-          },
-          "ask": {
-            "en": "What is lost when the story ends at the feast and the elder son drops out?",
-            "pt": "O que se perde quando a história acaba na festa e o filho mais velho some?"
-          },
-          "sources": [
-            {
-              "url": "https://www.newadvent.org/fathers/34062.htm",
-              "title": {
-                "en": "Concerning Repentance II.3",
-                "pt": "Sobre a penitência II.3"
-              }
-            }
-          ]
-        },
-        {
-          "name": {
-            "en": "Augustine",
-            "pt": "Agostinho"
-          },
-          "when": {
-            "en": "4th–5th centuries",
-            "pt": "Séculos IV–V"
-          },
-          "younger": {
-            "en": "The Gentiles. They forget their Creator and go hungry for truth. The son must return to himself before he can return to the father.",
-            "pt": "Os gentios. Eles esquecem o Criador e passam fome da verdade. O filho precisa voltar a si antes de voltar ao pai."
-          },
-          "elder": {
-            "en": "The Jews, who stayed near and worshiped one God. He is “always with” the father and yet outside the house. In this sermon he does go in, once the father himself speaks to him.",
-            "pt": "Os judeus, que ficaram perto e adoraram um só Deus. Ele está “sempre com” o pai e, ainda assim, fora da casa. Neste sermão ele acaba entrando, quando o próprio pai fala com ele."
-          },
-          "stake": {
-            "en": "How Jews and Gentiles come to share one Church. This is a Christian view of Judaism, written to argue for conversion. It does not describe how Jews understand themselves.",
-            "pt": "Como judeus e gentios passam a formar uma só Igreja. É uma visão cristã do judaísmo, escrita para defender a conversão. Não descreve como os judeus entendem a si mesmos."
-          },
-          "ask": {
-            "en": "Luke stops before the elder son answers. What changes when an interpreter supplies the ending?",
-            "pt": "Lucas para antes da resposta do mais velho. O que muda quando o intérprete completa o final?"
-          },
-          "sources": [
-            {
-              "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
-              "title": {
-                "en": "Sermon 112A",
-                "pt": "Sermão 112A"
-              }
-            }
-          ]
-        },
-        {
-          "name": {
-            "en": "John Calvin",
-            "pt": "João Calvino"
-          },
-          "when": {
-            "en": "16th century",
-            "pt": "Século XVI"
-          },
-          "younger": {
-            "en": "Every sinner who tires of folly and turns to God. The father does more than forgive. He goes out to meet him.",
-            "pt": "Todo pecador que se cansa da insensatez e se volta para Deus. O pai faz mais do que perdoar. Ele vai ao encontro."
-          },
-          "elder": {
-            "en": "The scribes who grumble, rather than the Jewish nation. Jesus grants their claim to obedience for the sake of argument. Even then, they would have no reason to resent a brother’s pardon.",
-            "pt": "Os escribas que murmuram, e não a nação judaica. Jesus aceita, só para argumentar, que eles foram obedientes. Mesmo assim, não teriam motivo para se ressentir do perdão do irmão."
-          },
-          "stake": {
-            "en": "Who may set limits to God’s grace. The father’s welcome costs the elder son nothing.",
-            "pt": "Quem pode pôr limites à graça de Deus. A acolhida do pai não tira nada do filho mais velho."
-          },
-          "ask": {
-            "en": "If the obedience is granted only for argument, how should we hear “thou art ever with me”?",
-            "pt": "Se a obediência é aceita só como argumento, como ouvir “tu sempre estás comigo”?"
-          },
-          "sources": [
-            {
-              "url": "https://biblehub.com/commentaries/calvin/luke/15.htm",
-              "title": {
-                "en": "Commentary on Luke 15:11–32",
-                "pt": "Comentário a Lucas 15,11–32"
-              }
-            }
-          ]
-        },
-        {
-          "name": {
-            "en": "John Paul II and the Catechism",
-            "pt": "João Paulo II e o Catecismo"
-          },
-          "when": {
-            "en": "1980–1992",
-            "pt": "1980–1992"
-          },
-          "younger": {
-            "en": "Every human being who wants a life apart from God. Beneath the hunger lies the loss of his dignity as a son. The Catechism follows his steps as a path of conversion.",
-            "pt": "Todo ser humano que quer viver longe de Deus. Por trás da fome está a perda da dignidade de filho. O Catecismo segue seus passos como um caminho de conversão."
-          },
-          "elder": {
-            "en": "Every human being is also this brother. Sure of himself and jealous, he too needs conversion, and the feast is incomplete without him.",
-            "pt": "Todo ser humano é também esse irmão. Seguro de si e ciumento, ele também precisa de conversão, e a festa fica incompleta sem ele."
-          },
-          "stake": {
-            "en": "Reconciliation with God and between people. The parable becomes the story of a divided human family.",
-            "pt": "A reconciliação com Deus e entre as pessoas. A parábola vira a história de uma família humana dividida."
-          },
-          "ask": {
-            "en": "If everyone is both brothers, do we still hear the challenge to the particular people who complained in 15:2?",
-            "pt": "Se todos somos os dois irmãos, ainda ouvimos o desafio às pessoas que reclamaram em 15,2?"
-          },
-          "sources": [
-            {
-              "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html",
-              "title": {
-                "en": "Reconciliatio et paenitentia, §§5–6",
-                "pt": "Reconciliatio et paenitentia, §§5–6"
-              }
-            },
-            {
-              "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html",
-              "title": {
-                "en": "Dives in misericordia, §§5–6",
-                "pt": "Dives in misericordia, §§5–6"
-              }
-            },
-            {
-              "url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/v_the_many_forms_of_penance_in_christian_life.html",
-              "title": {
-                "en": "Catechism §1439",
-                "pt": "Catecismo §1439"
-              }
-            }
-          ]
-        }
-      ],
-      "debate": {
-        "en": "The same story has settled very different arguments. Tertullian and Ambrose use it to give opposite answers to one question: can a Christian who falls be restored? Augustine and Calvin disagree about the elder son. John Paul II asks readers to find themselves in both.",
-        "pt": "A mesma história já serviu a argumentos bem diferentes. Tertuliano e Ambrósio a usam para dar respostas opostas a uma pergunta: um cristão que cai pode ser restaurado? Agostinho e Calvino discordam sobre o filho mais velho. João Paulo II convida o leitor a se ver nos dois."
-      }
+      ]
     }
   ]
 }

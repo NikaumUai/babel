@@ -270,7 +270,7 @@ function metadata(model) {
           ? item.question.en +
               " Read " +
               ref +
-              " beside the lost sheep and coin, with the evidence for each step and other readings."
+              " and follow four disputes over forgiveness, the lost coin and the elder son, from Tertullian to today."
           : "Read " + ref + " and compare interpretations. " + item.answers[0].en,
       );
   }

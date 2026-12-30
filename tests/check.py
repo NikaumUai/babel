@@ -184,11 +184,11 @@ for case in db["interpretations"]["cases"]:
         assert all(a["url"].startswith("https://") and a["license"].startswith("CC BY-SA") for a in case["answers"])
         continue
     assert all(len(c["cells"])==len(case["rows"]) for g in case["groups"] for c in g["columns"])
-    assert all(s["kind"] in ("text","reading","babel") for s in case["steps"])
-    cited=[s for s in case["steps"] if s["kind"]=="reading"]+case["answers"]
-    assert all(row["sources"] for row in cited)
-    assert all(field in a for a in case["answers"] for field in ("when","younger","elder","stake","ask"))
-    assert all(s["url"].startswith("https://") and s["title"] for part in ("steps","open","answers") for row in case[part] for s in row["sources"])
+    assert all(w["sources"] for w in case["world"])
+    for turn in (t for d in case["debate"] for t in d["turns"]):
+        assert turn["path"] and (turn["sources"] or turn.get("own"))
+        assert "setting" not in turn or turn["setting"]["sources"]
+        assert all(s["url"].startswith("https://") and s["title"] for s in turn["sources"]+turn.get("setting",{}).get("sources",[]))
 assert len(references["ratings"])==51
 for i,r in references["ratings"].items():
     a,b,end,_=records[i]

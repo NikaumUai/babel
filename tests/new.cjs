@@ -127,9 +127,11 @@ const home =
       );
       await p.waitForSelector(".study");
       assert.equal(await p.locator(".study table").count(), 2);
-      assert.equal(await p.locator(".study-steps li").count(), 5);
-      assert.equal(await p.locator("#answers article").count(), 5);
-      assert.equal(await p.locator("#answers dd").count(), 20);
+      assert.equal(await p.locator(".dispute").count(), 4);
+      assert.equal(await p.locator(".turns > li").count(), 25);
+      assert.equal(await p.locator(".turns .setting").count(), 19);
+      await p.locator(".turns summary").first().click();
+      assert(await p.locator(".turns .cite a").first().isVisible());
       assert.equal(
         await p.locator('#reading a[href*="stackexchange.com"]').count(),
         0,

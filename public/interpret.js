@@ -148,33 +148,23 @@ ${out(item.thread, T("Discussion", "Debate"))}</details>`
   }
   function study(item) {
     const verses = (s) => (pt ? s.replaceAll(":", ",") : s);
-    const cite = (sources) =>
-      sources.length
-        ? `<p class="cite">${sources.map((s) => out(s.url, tr(s.title))).join(" · ")}</p>`
-        : "";
-    const kinds = {
-      text: T("In the text", "No texto"),
-      reading: T("Interpretation", "Interpretação"),
-      babel: T("Our synthesis", "Síntese nossa"),
-    };
-    const fields = [
-      ["younger", T("Younger son", "Filho mais novo")],
-      ["elder", T("Elder son", "Filho mais velho")],
-      ["stake", T("What was at stake", "O que estava em jogo")],
-      ["ask", T("A question to ask", "Uma pergunta a fazer")],
-    ];
     const table = (g) =>
       `<table><caption>${tr(g.title)}</caption><thead><tr><td></td>${g.columns.map((c) => `<th scope="col">${tr(c.name)} <small>${verses(c.verses)}</small></th>`).join("")}</tr></thead>
 <tbody>${item.rows.map((r, i) => `<tr><th scope="row">${tr(r)}</th>${g.columns.map((c) => `<td>${tr(c.cells[i])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+    const links = (sources) => sources.map((s) => out(s.url, tr(s.title))).join(" · ");
+    const turn = (t) =>
+      `<li${t.own ? ' class="own"' : ""}><p class="voice"><strong>${tr(t.who)}</strong>${t.when ? " · " + tr(t.when) : ""}</p>
+<h4>${tr(t.claim)}</h4>
+${t.setting ? `<p class="setting"><b>${T("The problem of the day:", "O problema da época:")}</b> ${tr(t.setting)} <small>${links(t.setting.sources)}</small></p>` : ""}
+<details><summary>${T("Follow the reasoning", "Siga o raciocínio")}</summary><ol>${t.path.map((s) => `<li>${tr(s)}</li>`).join("")}</ol>
+${t.sources.length ? `<p class="cite">${links(t.sources)}</p>` : ""}</details></li>`;
     return `<section class="study"><h2>${tr(item.question)}</h2><p>${tr(item.lead)}</p>
+<h2>${T("The world of the story", "O mundo da história")}</h2>
+${item.world.map((w) => `<p class="setting">${tr(w)} <small>${links(w.sources)}</small></p>`).join("")}
+<h2>${T("What Luke says", "O que Lucas diz")}</h2>
 <div class="study-groups">${item.groups.map(table).join("")}</div>
-<h2>${T("Follow the argument", "Siga o argumento")}</h2>
-<ol class="study-steps">${item.steps.map((s) => `<li><p class="kind ${s.kind}">${kinds[s.kind]} · ${verses(s.verses)}</p><h3>${tr(s.title)}</h3><p>${tr(s)}</p>${cite(s.sources)}</li>`).join("")}</ol>
-<h2>${T("What Luke leaves open", "O que Lucas deixa em aberto")}</h2>
-<ul class="study-open">${item.open.map((o) => `<li><p>${tr(o)}</p>${cite(o.sources)}</li>`).join("")}</ul>
-<h2>${T("How others have read it", "Como outros leram")}</h2>
-<p>${tr(item.debate)}</p>
-<div id="answers">${item.answers.map((a) => `<article><h3>${tr(a.name)} <small>${tr(a.when)}</small></h3><dl>${fields.map(([k, name]) => `<div><dt>${name}</dt><dd>${tr(a[k])}</dd></div>`).join("")}</dl>${cite(a.sources)}</article>`).join("")}</div></section>`;
+<h2>${T("The debate", "O debate")}</h2>
+${item.debate.map((d, i) => `<section class="dispute"><h3>${i + 1}. ${tr(d.question)}</h3><ol class="turns">${d.turns.map(turn).join("")}</ol><p class="rest">${tr(d.rest)}</p></section>`).join("")}</section>`;
   }
   return { html, bind, article };
 })();
