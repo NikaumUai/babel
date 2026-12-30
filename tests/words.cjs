@@ -26,6 +26,8 @@ const base = process.env.BABEL_URL || "https://babel.ac";
         assert.match(await chosen.textContent(), /ἔχομεν/);
         assert.match(await p.locator("#words-panel").textContent(), /εχωμεν[\s\S]*Sinaiticus[\s\S]*Vaticanus/);
         assert.match(await p.locator("#words-panel").textContent(), language === "pt" ? /Disputada/ : /Disputed/);
+        assert.match(await p.locator("main").textContent(), language === "pt" ? /Nenhuma pessoa que lê grego conferiu/ : /No person who reads Greek has checked/);
+        assert.match(await p.locator('main a[href*="template=reading.md"]').getAttribute("href"), /^https:\/\/github\.com\/Tokens4Humanity\/babel\/issues\/new/);
         const first = p.locator(".words-line button").first();
         await first.click();
         assert.match(await p.locator("#words-panel h2").textContent(), /Δικαιωθέντες/);

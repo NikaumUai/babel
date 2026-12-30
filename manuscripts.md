@@ -4192,6 +4192,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [research/how-texts-changed/copies-galatians.tsv.gz](research/how-texts-changed/copies-galatians.tsv.gz)
 - [research/how-texts-changed/copies-romans.tsv.gz](research/how-texts-changed/copies-romans.tsv.gz)
 - [research/how-texts-changed/forms.tsv](research/how-texts-changed/forms.tsv)
+- [research/how-texts-changed/label-check.tsv](research/how-texts-changed/label-check.tsv)
 - [research/how-texts-changed/labels.tsv](research/how-texts-changed/labels.tsv)
 - [research/how-texts-changed/reread-copies.tsv](research/how-texts-changed/reread-copies.tsv)
 - [research/how-texts-changed/reread-translations.tsv](research/how-texts-changed/reread-translations.tsv)

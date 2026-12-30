@@ -71,10 +71,35 @@ added = {r[1]: names(r[5]) for w in words for r in w[5] if r[0] == 2}
 assert {"06", "010", "012"} <= added["τι"] and not {"06", "010", "012"} & added["τι και"]
 # Translations whose word match slipped are not shown: 1 means hidden, 2 an article.
 words, _ = verse("romans", 1, 27)
-assert all(w[6][k] in (1, 2) for w in words for k in (0, 2, 3)) and any(isinstance(w[6][1], (str, list)) for w in words)
+assert all(w[6][k] in (1, 2) for w in words for k in (0, 2)) and any(isinstance(w[6][1], (str, list)) for w in words)
 words, _ = verse("galatians", 2, 20)
 assert all(w[6][2] in (1, 2) for w in words) and "faith" in str(next(w[6][0] for w in words if w[0] == "πίστει"))
 assert not any("might live" in str(w[6]) for w in words)
+# Almeida was matched by computer and is shown only as a whole verse.
+assert all(len(w[6]) == 3 for w in words)
+# Romans 4:19: one strand says that Abraham did not consider his body. The added "not" is a change of meaning.
+words, names = verse("romans", 4, 19)
+added = [r for w in words for r in w[5] if r[0] == 2 and r[1] == "ου"]
+assert len(added) == 1 and added[0][2:5] == ["not", "não", 6] and {"06", "010", "012", "020", "33"} <= names(added[0][5]) and not {"01", "03", "02", "04"} & names(added[0][5])
+# Romans 6:9: "ουκ ετι" is "ουκετι" with a space, not another word.
+words, _ = verse("romans", 6, 9)
+assert not any(w[2] == 2 or any("ετι" == r[1] for r in w[5]) for w in words) and next(w for w in words if w[0] == "οὐκέτι")[2] == 0
+assert [w for w, _ in t.respaced([("ουκ", True), ("ετι", True)], ["ουκετι"])] == ["ουκετι"]
+assert [w for w, _ in t.respaced([("καθεισ", True)], ["κατα", "ισ"])] == ["καθ", "εισ"]
+assert [w for w, _ in t.respaced([("και", True), ("εν", True)], ["κε", "εν"])] == ["και", "εν"]
+# Ephesians 2:5: without accents "by whose grace" looks like "not by grace". It is not a denial.
+words, names = verse("ephesians", 2, 5)
+whose = [r for w in words for r in w[5] if r[0] == 2 and r[1].startswith("ου")]
+assert whose and all(r[2:5] == ["by whose", "por cuja", 5] for r in whose) and {"06", "010", "012"} <= set().union(*(names(r[5]) for r in whose))
+# Ephesians 5:14: a note in the margin of a copy is not part of its text.
+words, _ = verse("ephesians", 5, 14)
+assert not any("ιερεμιου" in r[1] or "αποκρυφον" in r[1] for w in words for r in w[5]) and next(w for w in words if w[0] == "λέγει")[2] != 2
+# Romans 12:5: "καθεις" is "καθ εις" without its space.
+assert not any(w[2] == 2 for w in verse("romans", 12, 5)[0])
+# Every remaining dispute was read with its labels, and the file of verdicts matches the pages.
+seen = [line.split("\t") for line in (t.OUT / "label-check.tsv").read_text(encoding="utf8").splitlines()[1:]]
+disputed = {k for k, v in status.items() if v == "disputed"}
+assert disputed == {row[0] for row in seen if row[2] == "disputed"}
 # Portuguese labels are written one by one, so every word on the most divided lists has one.
 index = (t.ROOT / "public/words-index.js").read_text(encoding="utf8")
 index = json.loads(index[index.index("=") + 1:index.rindex(";")])

@@ -3,28 +3,28 @@ place	form	Portuguese	English
 45003022008	παντας	todos	-
 45005006007	ἔτι	ainda	-
 45009033012	καὶ	e	-
-45009033012	πας	todo aquele	-
+45009033012	πας	todo aquele	everyone
 45010017011	Χριστοῦ	de Cristo	-
 45010017011	θεου	de Deus	-
 45015019008	πνεύματος	do Espírito	-
-45015019008	θεου	de Deus	-
+45015019008	θεου	de Deus	of God
 45016024002	χάρις	graça	grace
 45006011017	Ἰησοῦ	Jesus	-
-45006011017	κυριω	Senhor	-
+45006011017	κυριω	Senhor	Lord
 45008034004	Χριστὸς	Cristo	Christ
-45008034004	ιησους	Jesus	-
+45008034004	ιησους	Jesus	Jesus
 45004019009	σῶμα	corpo	-
-45004019009	ηδη	já	-
+45004019009	ηδη	já	already
 45010014003	ἐπικαλέσωνται	poderão invocar	can they call
 45010014003	επικαλεσονται	invocarão	will they call
 45013009028	σεαυτόν	a ti mesmo	-
 45013009028	εαυτον	a ti mesmo, ou a si mesmo	-
 45001031003	ἀστόργους	sem afeto pelos seus	-
-45001031003	ασπονδους	implacáveis	-
+45001031003	ασπονδους	implacáveis	implacable
 48005024004	Χριστοῦ	de Cristo	-
-48005024004	ιησου	Jesus	-
+48005024004	ιησου	Jesus	Jesus
 48003017008	θεοῦ	Deus	-
-48003017008	χριστον	Cristo	-
+48003017008	χριστον	Cristo	Christ
 48004026009	μήτηρ	mãe	-
 48004026009	παντων	de todos	of all
 48005014016	σεαυτόν	a ti mesmo	-
@@ -32,27 +32,27 @@ place	form	Portuguese	English
 48001008009	εὐαγγελίζηται	anunciasse	should proclaim
 48001008009	ευαγγελιζεται	anuncia	proclaims
 48004006016	ἡμῶν	nossos	-
-48004006016	υμων	de vocês	-
+48004006016	υμων	de vocês	your
 48004007012	διὰ	por meio de	-
-48004007012	χριστου	Cristo	-
+48004007012	χριστου	Cristo	Christ
 48006017011	τοῦ	do	of the
-48006017011	κυριου	Senhor	-
+48006017011	κυριου	Senhor	Lord
 48004028008	ἐστέ	vocês são	you are
 48004028008	εσμεν	nós somos	-
 48003001006	ἐβάσκανεν	enfeitiçou	-
 48003001006	μη	não	-
 48005019009	ἐστιν	são	-
-48005019009	μοιχεια	adultério	-
+48005019009	μοιχεια	adultério	adultery
 48006015005	ἐστιν	é	-
 48006015005	ισχυει	tem valor	counts
 49004009010	κατέβη	desceu	-
-49004009010	πρωτον	primeiro	-
+49004009010	πρωτον	primeiro	first
 49005024012	τοῖς	aos	to the
-49005024012	ιδιοις	próprios	-
+49005024012	ιδιοις	próprios	their own
 49003014009	πατέρα	Pai	-
 49003014009	ιησου	Jesus	-
 49005023014	αὐτὸς	ele mesmo	-
-49005023014	εστι	é	-
+49005023014	εστι	é	is
 49004028010	ἰδίαις	próprias	-
 49005030005	σώματος	corpo	-
 49005030005	οστεων	dos ossos	-
@@ -128,23 +128,22 @@ place	form	Portuguese	English
 49003008009	του θεου εν	de Deus em	of God in
 49003009013	και απο γενεων	e das gerações	and from the generations
 49003012007	εις την	para a	into the
-49005014008	αποκρυφον ιερεμιου	livro oculto de Jeremias	hidden book of Jeremiah
 49005030003	της σαρκος αυτου και εκ του σωματος	da carne dele e do corpo	of the flesh of him and of the body
 49006010002	αδελφοι μου	meus irmãos	my brothers
-45014006001	φρονων την ημεραν κυριω φρονει και ο μη	quem não dá valor ao dia não o faz para o Senhor	the one who does not regard the day does so for the Lord
-*	ιησου	Jesus	-
-*	ιησουν	Jesus	-
-*	ιησους	Jesus	-
-*	χριστου	de Cristo	-
+45014006001	φρονων την ημεραν κυριω φρονει και ο μη	e quem não dá valor ao dia não o faz para o Senhor	and the one who does not regard the day does not regard it for the Lord
+*	ιησου	Jesus	Jesus
+*	ιησουν	Jesus	Jesus
+*	ιησους	Jesus	Jesus
+*	χριστου	de Cristo	of Christ
 *	χριστω	Cristo	-
 *	χριστον	Cristo	-
 *	χριστος	Cristo	-
 *	θεου	de Deus	-
 *	θεος	Deus	-
-*	θεω	a Deus	-
+*	θεω	a Deus	to God
 *	θεον	Deus	-
-*	κυριου	do Senhor	-
-*	κυριω	ao Senhor	-
+*	κυριου	do Senhor	of the Lord
+*	κυριω	ao Senhor	to the Lord
 *	κυριος	Senhor	-
 *	κυριον	Senhor	-
 *	και	e	-
@@ -152,35 +151,35 @@ place	form	Portuguese	English
 *	γαρ	pois	-
 *	αλλα	mas	-
 *	ουν	portanto	-
-*	μη	não	-
-*	ου	não	-
-*	ουδε	nem	-
-*	ουτε	nem	-
-*	μηδε	nem	-
-*	ουκετι	não mais	-
-*	εν	em	-
-*	εκ	de	-
+*	μη	não	not
+*	ου	não	not
+*	ουδε	nem	nor
+*	ουτε	nem	nor
+*	μηδε	nem	nor
+*	ουκετι	já não	no longer
+*	εν	em	in
+*	εκ	de	from
 *	απο	de	-
 *	προς	para	-
-*	δια	por meio de	-
-*	επι	sobre	-
+*	δια	por meio de	through
+*	επι	sobre	on
 *	κατα	segundo	-
 *	συν	com	-
 *	περι	sobre	-
 *	υπερ	por	-
-*	ημων	nosso	-
-*	υμων	de vocês	-
-*	ημας	nós	-
-*	υμας	vocês	-
-*	ημεις	nós	-
-*	υμεις	vocês	-
-*	ημιν	a nós	-
+*	ημων	nosso	our
+*	υμων	de vocês	your
+*	ημας	nós	us
+*	υμας	vocês	you
+*	ημεις	nós	we
+*	υμεις	vocês	you
+*	ημιν	a nós	us
 *	υμιν	a vocês	-
-*	μου	meu	-
+*	μου	meu	my
 *	με	me	-
-*	αυτου	dele	-
-*	αυτων	deles	-
-*	αυτον	ele	-
+*	αυτου	dele	his
+*	αυτων	deles	their
+*	αυτον	ele	him
 *	αυτοις	a eles	-
 *	αυτοι	eles	-
 *	εαυτον	si mesmo	-
@@ -193,18 +192,18 @@ place	form	Portuguese	English
 *	ως	como	-
 *	καθαπερ	assim como	-
 *	νυν	agora	-
-*	ετι	ainda	-
+*	ετι	ainda	still
 *	εαν	se	-
-*	μονον	somente	-
+*	μονον	somente	only
 *	παντοτε	sempre	-
 *	παντες	todos	-
 *	παντας	todos	-
 *	παντων	de todos	-
-*	παντα	tudo	-
+*	παντα	tudo	all things
 *	πασιν	a todos	-
 *	πας	todo	-
 *	πνευμα	Espírito	-
-*	πνευματος	do Espírito	-
+*	πνευματος	do Espírito	of the Spirit
 *	αγιου	santo	-
 *	αγιω	santo	-
 *	σαρκος	carne	-
@@ -214,34 +213,34 @@ place	form	Portuguese	English
 *	δικαιοσυνην	justiça	-
 *	δικαιοσυνης	da justiça	-
 *	χαρις	graça	-
-*	νομου	da lei	-
+*	νομου	da lei	of the law
 *	ανθρωπου	homem	-
 *	ανθρωπος	homem	-
-*	πορνεια	imoralidade sexual	-
-*	μοιχεια	adultério	-
+*	πορνεια	imoralidade sexual	sexual immorality
+*	μοιχεια	adultério	adultery
 *	ευαγγελιου	do evangelho	-
 *	θεληματος	da vontade	-
 *	ημεραν	dia	-
 *	λεγει	diz	-
-*	λεγων	dizendo	-
+*	λεγων	dizendo	saying
 *	γεγραπται	está escrito	-
-*	γραφη	Escritura	-
+*	γραφη	Escritura	Scripture
 *	πετρος	Pedro	-
-*	ισαακ	Isaque	-
+*	ισαακ	Isaque	Isaac
 *	ισραηλ	Israel	-
 *	ψαλμος	salmo	-
 *	ησαιου	de Isaías	-
 *	ειρηνην	paz	-
-*	αληθεια	verdade	-
+*	αληθεια	verdade	truth
 *	εργον	obra	-
 *	εργων	obras	-
 *	εργα	obras	-
 *	αγνεια	pureza	-
-*	πρωτον	primeiro	-
+*	πρωτον	primeiro	first
 *	λοιπα	demais	-
 *	μαλλον	mais	-
 *	ασφαλως	com segurança	-
-*	ευρισκω	encontro	-
+*	ευρισκω	encontro	I find
 *	υπομενει	espera	-
 *	νεκρων	mortos	-
 *	ουδενα	ninguém	-
@@ -250,3 +249,153 @@ place	form	Portuguese	English
 *	τι	o que	-
 *	τις	quem	-
 *	ουτος	este	-
+49002005009	ου	por cuja	by whose
+49002005009	ου τη	por cuja	by whose
+48003016027	ου	de quem	of whom
+48005020005	ζηλοι	ciúmes	jealousies
+48006016006	στοιχουσιν	andam	they walk
+45013014014	επιθυμιαν	desejo	desire
+45013012008	αποθωμεθα	deixemos de lado	let us put away
+48001017002	απηλθον	fui embora	I went away
+49005005003	εστε	vocês são	you are
+49004019002	απηλπικοτες	tendo perdido a esperança	having lost hope
+49004019002	αφηλπικοτες	tendo perdido a esperança	having lost hope
+45014012007	αποδωσει	retribuirá	will give back
+*	ερρηθη	foi dito	it was said
+45001013002	οιομαι	penso	I think
+45001032006	ουκ εγνωσαν	não souberam	did not know
+45001032006	ουκ ενοησαν	não compreenderam	did not understand
+45002014012	ποιη	~	~
+45003009006	ητιασαμεθα	acusamos	we charged
+45003029001	μη	?	?
+45004009013	λεγωμεν	~	~
+45004019005	ου	não	not
+45004019009	ηδει	?	?
+45005011006	καυχωμεν	~	~
+45005019019	ανθρωπου	homem	man
+45006008010	τω	?	?
+45006016012	ου	~	~
+45008002012	με	me	me
+45008026008	δεησεως	da oração	of prayer
+45008030001	ου	~	~
+45008030008	ου	~	~
+45008032002	ουδε	nem mesmo	not even
+45008038009	ουτε εξουσια	nem autoridade	nor authority
+45008038011	ουτε εξουσιαι	nem autoridades	nor authorities
+45009020003	μενουν	?	?
+45009026008	κληθησονται	serão chamados	they will be called
+45009028005	εν δικαιωσυνη οτι λογον συντετμημενον	com justiça, porque uma palavra abreviada	in righteousness, because a shortened word
+45009028005	εν δικαιοσυνη οτει λογον συντεγμημενον	com justiça, porque uma palavra abreviada	in righteousness, because a shortened word
+45010001015	του	?	?
+45010005016	αυτοις	eles	them
+45010008003	η γραφη	a Escritura	the Scripture
+45010008003	γραφη	Escritura	Scripture
+45010012005	ου	?	?
+45010015012	των ευαγγελιζωμενων ειρηνην	dos que anunciam a paz	of those who proclaim peace
+45010015015	ευαγγελιζομενων	dos que anunciam	of those who proclaim
+45010019015	εθνη	~	~
+45011001008	κληρονομειαν	herança	inheritance
+45011001009	προεγνω	conheceu de antemão	he foreknew
+45011006012	εστι επει το εργον	é; senão a obra	is; otherwise the work
+45011006012	εργον ουκετι εστιν	a obra já não é	work is no longer
+45012010007	μη	?	?
+45012011009	καιρω	tempo	time
+45012013002	μνιαις	lembranças	remembrances
+45012017009	των	?	?
+45013001001	πασαις	~	~
+45013001016	εξουσιαι	autoridades	authorities
+45013003008	αγαθων	~	~
+45013003012	κακων	~	~
+45013009008	κλεψης	~	~
+45013009008	ου ψευδομαρτυρησης	não darás falso testemunho	you shall not bear false witness
+45013011009	ηδει	?	?
+45014003007	ου	?	?
+45014006001	αδελφοι ο φρονων την ημεραν κυριω φρονει και ο μη	irmãos; e quem não dá valor ao dia não o faz para o Senhor	brothers; and the one who does not regard the day does not regard it for the Lord
+45014007001	και ουδεις αυτω στρατευεται	?	?
+45014010007	εν τω μη εσθιειν	por não comer	in not eating
+45014011007	μη	?	?
+45014012007	θεω	a Deus	to God
+45014019013	φυλαξωμεν	guardemos	let us keep
+45014021017	λυπειται	se entristece	is grieved
+45015002002	υμων	de vocês	of you
+45015004008	προεγραφη	foi escrito antes	was written before
+45015007001	ου	?	?
+45015031011	δωροφορια	entrega de ofertas	bringing of gifts
+45015033005	ητω	esteja	may he be
+45016009007	κυριω	Senhor	Lord
+45016017017	η λεγοντας	ou dizendo	or saying
+45016018001	ου	?	?
+45016021001	ασπαζονται	~	~
+48001017002	ηλθον	fui	I went
+48002012014	ηλθεν	~	he came
+48002013011	συναπαχθηναι	~	~
+48003001006	τη αλληθεια μη πηθεσθαι	para não obedecer à verdade	so as not to obey the truth
+48003001006	τηι αληθειαι μη πιθεσθαι	para não obedecer à verdade	so as not to obey the truth
+48003011005	ουδεν	~	~
+48003014015	ευλογιαν	bênção	blessing
+48003019006	πραξαιων	das obras	of deeds
+48003019006	παραδοσεων	das tradições	of traditions
+48003028019	εν	um	one
+48003029003	εις εστε εν	vocês são um em	you are one in
+48003029004	χριστω	Cristo	Christ
+48004006004	θεου	de Deus	of God
+48004007012	μεν	?	?
+48004015001	τις	qual	what
+48004017011	δε τα κριττω χαρισματα	mas os dons melhores	but the better gifts
+48004021011	αναγινωσκετε	vocês leem	you read
+48005001013	ανεχεσθε	suportem	put up with
+48005011006	τι	?	?
+48005019009	μοιχειαι	adultérios	adulteries
+48005021001	φονοι	homicídios	murders
+48005021003	μωμοι	?	?
+48005026005	προσκαλουμενοι	chamando	calling
+48006001022	αυτος	você mesmo	yourself
+48006011002	ποικιλοις	diversas	various
+48006017005	μηδ	?	?
+48006017012	χριστου	Cristo	Christ
+49001001009	πασιν	todos	all
+49001009010	δοξης	?	?
+49001011004	εκληθημεν	fomos chamados	we were called
+49002008012	ημων	nós	us
+49002015016	κοινον	comum	common
+49002015016	μονον	?	?
+49002020010	λιθου	pedra	stone
+49003009013	και απο των γενεων	e das gerações	and from the generations
+49003009020	δια χριστου ιησου	por meio de Cristo Jesus	through Christ Jesus
+49003019011	πληρωθη	~	~
+49004007004	υμων	de vocês	of you
+49004009014	μερει	~	~
+49004028015	εχηται	~	~
+49005004007	τα	?	?
+49005004007	η	?	?
+49005006001	μηδ	?	?
+49005018009	μαλλον	antes	rather
+49005019008	εν χαριτι	com graça	with grace
+49005022002	υποτασσεσθαι	sejam submissas	be subject
+49005022005	υποτασσεσθε	sejam submissas	be subject
+49005023014	εστιν ο	é o	is the
+49005029001	ουδ	?	?
+49006005019	κυριω	Senhor	Lord
+49006010002	λοιπον	finalmente	finally
+49006011010	αντιστηναι	resistir	to resist
+49006019005	μη	?	?
+*	ταυτα	estas coisas	these things
+*	αδελφοι μου	meus irmãos	my brothers
+45006013001	μητε	nem	nor
+45011006011	χαρις ει δε εξ εργων ουκετι εστι	graça; mas, se é por obras, já não é	grace; but if by works, it is no longer
+45011006011	χαρις η δε εξ εργων ουκετι εστιν	graça; mas, se é por obras, já não é	grace; but if by works, it is no longer
+45011006011	ει δε εξ εργων ουκετι χαρις επι το εργον ουκετι εστιν	mas, se é por obras, já não graça; senão a obra já não é	but if by works, no longer grace; otherwise the work is no longer
+45015024006	ελευσομαι προς υμαι	irei a vocês	I will come to you
+45013004013	ποιεις	~	you do
+45005003006	καυχωμενοι	~	rejoicing
+49001020011	εκαθισεν	~	he seated
+49004029017	πιστεως	da fé	of faith
+45012003018	δι	?	?
+49006020011	δι	?	?
+45010005003	γραφη	?	?
+48005011009	επι	?	?
+49002011001	δια	?	?
+45002013005	μου	?	?
+48003023008	μονον	?	?
+48004005004	μονον	?	?
+48005009001	ουκ οιδατε οτι	vocês não sabem que	do you not know that

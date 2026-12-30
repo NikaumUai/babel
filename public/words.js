@@ -58,6 +58,8 @@ const Words = (() => {
   const link = (key, chapter, verse) =>
     `${path(key)}?chapter=${chapter}&verse=${verse}`;
 
+  const report = "https://github.com/Tokens4Humanity/babel/issues/new?template=reading.md";
+
   function tabs(active) {
     return Object.keys(letters)
       .map((key) => tabLink(path(key), "words", name(key), key === active))
@@ -99,8 +101,12 @@ const Words = (() => {
         `As cópias gregas antigas concordam em cerca de ${number(own.shares.secure[0], 0)} de cada 100 palavras. Em cerca de ${number(own.shares.disputed[0], 0)}, elas se dividem de um modo que pode mudar o sentido.`,
       )}</p>
       <p>${T(
-        "If you preach, teach, translate or argue from a single word, look it up first. You will see which copies support it, and which other Greek words your Bible translates the same way.",
-        "Se você prega, ensina, traduz ou argumenta a partir de uma só palavra, consulte-a antes. Você verá que cópias a apoiam e que outras palavras gregas a sua Bíblia traduz do mesmo jeito.",
+        "If you preach, teach, translate or argue from a single word, look it up first. You will see which copies support it, and which other Greek words a Bible translates the same way.",
+        "Se você prega, ensina, traduz ou argumenta a partir de uma só palavra, consulte-a antes. Você verá que cópias a apoiam e que outras palavras gregas uma Bíblia traduz do mesmo jeito.",
+      )}</p>
+      <p class="small">${T(
+        `No person who reads Greek has checked these labels yet. If one looks wrong, <a href="${report}" target="_blank" rel="noopener">report it on GitHub</a> with the verse and the word.`,
+        `Nenhuma pessoa que lê grego conferiu estas legendas ainda. Se alguma parecer errada, <a href="${report}" target="_blank" rel="noopener">avise no GitHub</a>, com o versículo e a palavra.`,
       )}</p>
       <div class="words-pick">
         <label>${T("Chapter", "Capítulo")} <select id="words-chapter">${own.lengths.map((_, i) => `<option>${i + 1}</option>`).join("")}</select></label>
@@ -144,8 +150,8 @@ const Words = (() => {
         "Um programa comparou as cópias e as traduções, e por isso algumas palavras estão mal classificadas. 200 decisões foram relidas, uma a uma, além de 63 disputas entre palavras que soavam iguais. Os vereditos estão publicados. Nenhuma pessoa fez essa releitura, e nenhuma pessoa que lê grego a conferiu ainda. As legendas em inglês e português ajudam, mas não são traduções. As legendas em português só aparecem onde foram escritas para este site.",
       )}</p>
       <p>${T(
-        `Each translation was matched to the Greek word by word in files made by others, and those matches sometimes slip to a neighbouring word. We hide the match where it looks wrong. That is whole verses in ${hidden(0)} of 734 for the King James, ${hidden(1)} for Young, ${hidden(2)} for the Berean and ${hidden(3)} for Almeida, which was matched by computer. We read 81 verses one by one in all four, among them the first of each chapter and many of the best known. Elsewhere, compare a surprising match with the verse itself.`,
-        `Cada tradução foi ligada ao grego, palavra por palavra, em arquivos feitos por outros, e a ligação às vezes escorrega para a palavra vizinha. Escondemos a ligação onde ela parece errada. Isso atinge versículos inteiros em ${hidden(0)} de 734 na King James, ${hidden(1)} em Young, ${hidden(2)} na Berean e ${hidden(3)} em Almeida, ligada por computador. Lemos 81 versículos, um a um, nas quatro, entre eles o primeiro de cada capítulo e muitos dos mais conhecidos. Nos demais, compare uma ligação estranha com o próprio versículo.`,
+        `Each translation was matched to the Greek word by word in files made by others, and those matches sometimes slip to a neighbouring word. We hide the match where it looks wrong. That is whole verses in ${hidden(0)} of 734 for the King James, ${hidden(1)} for Young and ${hidden(2)} for the Berean. Almeida was matched by computer, and in the 81 verses we read one by one only 34 were fully right, so it appears only as a whole verse. We read the same 81 in all four, among them the first of each chapter and many of the best known. Elsewhere, compare a surprising match with the verse itself.`,
+        `Cada tradução foi ligada ao grego, palavra por palavra, em arquivos feitos por terceiros, e a ligação às vezes escorrega para a palavra vizinha. Escondemos a ligação onde ela parece errada. Isso atinge versículos inteiros em ${hidden(0)} de 734 na King James, ${hidden(1)} em Young e ${hidden(2)} na Berean. A Almeida foi ligada por computador, e só 34 dos 81 versículos que lemos, um a um, estavam certos por inteiro. Por isso ela aparece só como versículo inteiro. Lemos os mesmos 81 nas quatro, entre eles o primeiro de cada capítulo e muitos dos mais conhecidos. Nos demais, compare uma ligação estranha com o próprio versículo.`,
       )}</p>
       <p>${T(
         "The pages compare words. They do not cover punctuation or accents, so they are silent on where the sentence ends in Romans 9:5 and on whether Junia in Romans 16:7 is a woman’s name. Copies made for reading in church often open a passage with a word such as “brothers”.",
@@ -239,7 +245,7 @@ const Words = (() => {
         )
         .join("")}</tbody></table>`;
     const alike = readings.some((r) => r[8] && r[4] === 6 && r[5].length > 1);
-    const order = pt ? [3, 0, 1, 2] : [0, 1, 2, 3];
+    const order = [0, 1, 2];
     const lines = order
       .map((i) => {
         const r = renderings[i];
@@ -275,9 +281,10 @@ const Words = (() => {
       const weight = (w) => w[2] === 3 ? -1 : w[2] * 100 + Math.max(0, ...w[5].map((r) => r[5].length));
       chosen = words.reduce((best, w, i) => (weight(w) > weight(words[best]) ? i : best), 0);
     }
-    const version = pt ? 3 : 0;
+    const version = 0;
     const counts = [0, 1, 2, 3].map((s) => words.filter((w) => w[2] === s).length);
     body.innerHTML = `<p class="verse words-verse">${esc(pt ? texts[1] : texts[0])} <span class="small">${T("King James", "Almeida, 1911")}</span></p>
+      ${pt ? '<p class="small">Sob cada palavra grega está a tradução da King James, em inglês. A Almeida aparece só como versículo inteiro.</p>' : ""}
       <p class="words-legend">${counts
         .map((n, s) => (n ? `<span><b class="words-key ${keys[s]}">${states()[s]}</b> ${n}</span>` : ""))
         .join("")}</p>

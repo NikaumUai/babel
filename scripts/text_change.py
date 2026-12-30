@@ -127,7 +127,7 @@ def word(node):
 
 def words(node, corrected):
     """Words of one verse as first written, or after the last correction. None marks a gap."""
-    if node.tag in SKIP:
+    if node.tag in SKIP or (not corrected and node.tag == TEI + "seg" and node.get("type") == "margin"):   # notes in the margin, not text
         return
     if node.tag == TEI + "w":
         yield word(node)
@@ -360,6 +360,37 @@ def judge(base, reading, lexicon):
     return best
 
 
+def respaced(kept, target):
+    """Read the letters with the word breaks of the reference: "ουκ ετι" as "ουκετι", and "καθεισ" as "καθ εισ". Early copies have no spaces, so the break is a later choice."""
+    kept = list(kept)
+    levels = [level(w) for w, _ in kept]
+    for i in range(len(kept) - 1, 0, -1):
+        one = level(kept[i - 1][0] + kept[i][0])
+        if (one in target and one not in levels[i - 1:i + 1] and kept[i - 1][0][-1:] != kept[i][0][:1]
+                and (levels.count(one) < target.count(one) or not {levels[i - 1], levels[i]} <= set(target))):
+            kept[i - 1:i + 1] = [(kept[i - 1][0] + kept[i][0], kept[i - 1][1] and kept[i][1])]
+            levels[i - 1:i + 1] = [one]
+    pairs = [(a, b) for a, b in zip(target, target[1:]) if levels.count(a) < target.count(a) and levels.count(b) < target.count(b)]
+    for i in range(len(kept) - 1, -1, -1):
+        text = kept[i][0]
+        cut = next((k for a, b in pairs for k in range(1, len(text)) if text[k - 1] != text[k] and level(text[:k]) == a and level(text[k:]) == b), 0)
+        if cut and levels[i] not in target:
+            kept[i:i + 1] = [(text[:cut], kept[i][1]), (text[cut:], kept[i][1])]
+            levels[i:i + 1] = [level(text[:cut]), level(text[cut:])]
+    return kept
+
+
+BEFORE_WHOM = {"δι", "αφ", "εξ", "εφ", "υφ", "περι", "παρ", "υπερ", "μεχρι", "μεχρισ", "αχρι", "αχρισ", "εωσ"}
+
+
+def says_not(kept, i, verse):
+    """Is this ου "not"? Without accents it is also "whose" or "whom": after a preposition, before a vowel (where "not" is ουκ or ουχ), and in Ephesians 2:5."""
+    if kept[i][0] in ("ουκ", "ουχ"):
+        return True
+    return (kept[i][0] == "ου" and verse != "49002005" and not (i and kept[i - 1][0] in BEFORE_WHOM)
+            and not (i + 1 < len(kept) and kept[i + 1][0][:1] in tuple("αεηιουω")))
+
+
 def compare(tokens, base, lexicon, cache={}):
     """Grade one verse of one copy.
 
@@ -367,7 +398,7 @@ def compare(tokens, base, lexicon, cache={}):
     Returns ([(rule, grade, reading)] per reference word, [(place, word, rule)] for added words). None marks lost text.
     """
     damaged = any(t is None for t in tokens)
-    kept = [t for t in tokens if t]
+    kept = respaced([t for t in tokens if t], [w["level"] for w in base])
     copy = tuple(level(w) for w, _ in kept)
     target = tuple(w["level"] for w in base)
     if (copy, target) not in cache:
@@ -420,6 +451,8 @@ def compare(tokens, base, lexicon, cache={}):
         if kept[i][1]:
             options = lexicon.forms.get(copy[i])
             rule = min(lost_word(l, lexicon.kind.get(l), lexicon.is_content(l)) for l, _ in options) if options else 7
+            if says_not(kept, i, base[0]["id"][:8]):
+                rule = 6
             added.append((where, kept[i][0], rule))
     return out, added
 
@@ -1388,10 +1421,10 @@ def report():
         return np.array(got)
     found = draw(late, good)
     copy, translation = float(np.median(rate(lost, seen, late))), float(np.median([loss(k) for k in good]))
-    out["main"] = {"late copies": len(late), "translations": good, "copy": share([copy, *np.percentile(found[:, 0], (2.5, 97.5))]),
+    out["main"] = {"late copies": len(late), "translations": good, "copy": share([copy, *np.percentile(found[:, 0], (2.5, 97.5))], 3),
                    "translation": share([translation, *np.percentile(found[:, 1], (2.5, 97.5))], 1),
                    "times": [round(float(v), 1) for v in (translation / copy, *np.percentile(found[:, 2], (2.5, 97.5)))],
-                   "most changed late copy": share([rate(lost, seen, late).max()])[0], "least changed translation": share([min(loss(k) for k in good)], 1)[0]}
+                   "most changed late copy": share([rate(lost, seen, late).max()], 3)[0], "least changed translation": share([min(loss(k) for k in good)], 1)[0]}
     unknown = (c.grades == UNKNOWN)
     edge = {"copy, unknown forms kept": np.median(rate(lost, seen | unknown, late)), "copy, unknown forms lost": np.median(rate(lost | unknown, seen | unknown, late)),
             "translation, untestable words kept": np.median([(cells[k]["n"] | cells[k]["d"] | cells[k]["m"]).sum() / (letters[k] != "-").sum() for k in good]),
@@ -1608,7 +1641,7 @@ def spelled(key):
 
 
 def written_labels():
-    """{(place or "*", levelled form): (Portuguese, English or "")}, written for this study. No other label is shown in Portuguese."""
+    """{(place or "*", levelled form): (Portuguese, English or "")}, written for this study. No other label is shown in Portuguese. "?" means that the meaning is not clear and no label is shown."""
     rows = [line.split("\t") for line in (OUT / "labels.tsv").read_text(encoding="utf8").splitlines()[1:]]
     return {(r[0], " ".join(level(plain(x)) for x in r[1].split())): (r[2], r[3].strip("-")) for r in rows}
 
@@ -1620,6 +1653,9 @@ ENGLISH = {("45013009", "εαυτον"): "yourself, or himself", ("48005014", "�
 ARTICLES = set("ο η το οι αι τα του τησ τω τη των τοισ ταισ τον την τουσ τασ".split())
 
 
+FRAGMENTS = set("of up on in out for to from with by at ye you i he it we they is was are were be hath have has the a an that who which not and".split())
+
+
 def hidden_matches(rendered, words):
     """{Bible: places} whose word match is not shown: found by the program or by reading the verses in alignment-check.tsv."""
     base = verse_table(words)
@@ -1627,6 +1663,9 @@ def hidden_matches(rendered, words):
     for k in SHOWN:
         verses, single = shifted(rendered[k], words, k == "JFA11")
         out[k] = single | {w["id"] for v in verses for w in base[v]}
+        if k in ("KJV", "YLT"):   # "of" for "proclaimed": the file tags one little word of a longer phrase
+            out[k] |= {w["id"] for w in words if w["content"] and rendered[k].get(w["id"]) and set(rendered[k][w["id"]]) <= FRAGMENTS
+                       and w["lemma"] not in ("ειμι", "ενι", "εχω", "γινομαι", "υπαρχω")}
     for line in (OUT / "alignment-check.tsv").read_text(encoding="utf8").splitlines()[1:]:
         verse, k, _, which = line.split("\t")
         out[k] |= {w["id"] for w in base[verse]} if which == "all" else {base[verse][int(n) - 1]["id"] for n in which.split() if n != "-"}
@@ -1670,6 +1709,11 @@ def page():
         usual[w["lemma"]][re.sub(r"[\[\]]", "", w["gloss"])] += 1
     lemmas_of = lambda form: {l for l, _ in lexicon.forms.get(level(form), ())} & set(heads)
 
+    def sense(lemma, code):
+        """What a gloss depends on. Subject and object forms of a noun share one gloss."""
+        parts = grammar(code)
+        return (lemma, *parts) if code.startswith("V") else (lemma, *parts[:3], parts[3][:1].translate({ord(x): "" for x in "NAV"}))
+
     def meaning(form, place, instead=None):
         """Short English and Portuguese labels. Another form of the word it stands in for gets "~" where no form-specific gloss exists."""
         if not form:
@@ -1678,12 +1722,12 @@ def page():
         same = bool(instead) and instead in lemmas
         local, english = by_hand_label.get((place, level(form))) or by_hand_label.get(("*", level(form))) or ("~" if same else "", "")
         if english:
-            return [english, local]
+            return [english.strip("?"), local.strip("?")]
         if (place[:8], plain(form)) in ENGLISH:
             return [ENGLISH[place[:8], plain(form)], local]
-        if same:
-            return [exact.most_common(1)[0][0].strip("- ") if exact else "~", local]
-        return [(exact or (usual[lemmas[0]] if lemmas else collections.Counter({"": 1}))).most_common(1)[0][0].strip("- "), local]
+        # A gloss is shown only when the form can mean one thing: one dictionary word in one grammatical form.
+        clear = exact and len({sense(l, g) for l, g in lexicon.forms.get(level(form), ())}) == 1
+        return [exact.most_common(1)[0][0].strip("- ") if clear else "~" if same else "", local]
     ending = lambda text: re.sub("σ(?= |$)", "ς", text)   # sigma as printed at the end of a word
     early = early_witnesses(c)
     texts = {k: spelled(k) for k in SHOWN}
@@ -1722,7 +1766,7 @@ def page():
                 for x in sorted(bag, key=lambda x: (x.startswith("="), x)):
                     want = bag[x]
                     if x in transcripts:
-                        text = [t[0] for t in transcripts[x].get((int(verse[2:5]), int(verse[5:])), []) if t]
+                        text = [t[0] for t in respaced([t for t in transcripts[x].get((int(verse[2:5]), int(verse[5:])), []) if t], [w["level"] for w in ws])]
                         near = [level(t) for t in text]
                         spans = [(j - i, i, j) for i in range(len(text)) for j in range(i + len(want), min(len(text), i + 2 * len(want) + 4) + 1) if set(want) <= set(near[i:j])]
                         _, i, j = min(spans) if spans else (0, 0, 0)
@@ -1740,19 +1784,21 @@ def page():
                     if olds or count * 20 >= (later & seen).sum():
                         phrase = collections.Counter(" ".join(spoken[x]) for x in who).most_common(1)[0][0]
                         glosses = [meaning(t, w["id"]) for t in phrase.split()]
-                        known = [x[1] for t, x in zip(phrase.split(), glosses) if t not in ARTICLES]
-                        local, english = by_hand_label.get((w["id"], " ".join(map(level, phrase.split())))) or (" ".join(known) if all(known) and "~" not in known else "", "")
-                        extra.append([2, ending(phrase), english or " ".join(x[0] for x in glosses if x[0]), local, max(max(bag[x].values()) for x in who),
+                        # Glosses strung together do not make a phrase, so an added phrase has a label only when it was written by hand or has one main word.
+                        known = [x for t, x in zip(phrase.split(), glosses) if t not in ARTICLES]
+                        local, english = by_hand_label.get((w["id"], " ".join(map(level, phrase.split())))) or (" " in phrase and by_hand_label.get(("*", " ".join(map(level, phrase.split()))))) or (known[0][::-1] if len(known) == 1 else ("", ""))
+                        extra.append([2, ending(phrase), english.strip("?~"), local.strip("?~"), max(max(bag[x].values()) for x in who),
                                       olds, count, sum(v for e, v in editions.items() if e in who), 0])
                 out += sorted(extra, key=lambda e: (-len(e[5]), -e[6], e[1]))
                 shown = []
-                for k in SHOWN:
+                for k in SHOWN[:3]:   # Almeida was matched by computer and is wrong too often to show word by word
                     r = rendered[k].get(w["id"])
                     if not r or w["kind"] == "det" or w["id"] in unseen[k]:   # 0 none found, 1 looks wrong and is hidden, 2 articles are not matched
                         shown.append(2 if w["kind"] == "det" else 1 if w["id"] in unseen[k] else 0)
                         continue
                     capital = {tidy(t): t for t in reversed(re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", texts[k].get(verse, "")))}
-                    phrase = " ".join(capital.get(t, t) for t in r)
+                    # The King James often says a word twice for one Greek word, or follows a longer Greek text. Each is shown once.
+                    phrase = " ".join(capital.get(t, t) for t in (dict.fromkeys(r) if k == "KJV" else r))
                     token = main(k, r, w["lemma"])
                     others = [[heads[l], m] for l, m in behind[k][token].most_common(8) if l != w["lemma"] and m >= 3
                               and m >= 0.05 * sum(behind[k][token].values()) and m >= 0.2 * of_word[k][l]][:3] if w["content"] else []
