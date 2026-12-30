@@ -128,7 +128,8 @@ const home =
       await p.waitForSelector(".study");
       assert.equal(await p.locator(".study table").count(), 2);
       assert.equal(await p.locator(".study-steps li").count(), 5);
-      assert.equal(await p.locator("#answers article").count(), 3);
+      assert.equal(await p.locator("#answers article").count(), 5);
+      assert.equal(await p.locator("#answers dd").count(), 20);
       assert.equal(
         await p.locator('#reading a[href*="stackexchange.com"]').count(),
         0,

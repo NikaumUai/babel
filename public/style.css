@@ -2625,6 +2625,30 @@ nav a {
   font-size: 14px;
   margin-bottom: 4px;
 }
+.study h3 small {
+  color: var(--muted);
+  font:
+    400 14px/1.4 Inter,
+    sans-serif;
+  margin-left: 8px;
+}
+.study dl {
+  margin: 10px 0 0;
+}
+.study dl div {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 20px;
+  padding: 6px 0;
+  line-height: 1.55;
+}
+.study dt {
+  color: var(--muted);
+  font-size: 14px;
+}
+.study dd {
+  margin: 0;
+}
 .study .kind.babel {
   color: var(--blue);
 }
@@ -2648,7 +2672,8 @@ nav a {
   .exchange {
     padding: 18px 0;
   }
-  .study-groups {
+  .study-groups,
+  .study dl div {
     display: block;
   }
   .study table + table {

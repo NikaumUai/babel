@@ -187,6 +187,7 @@ for case in db["interpretations"]["cases"]:
     assert all(s["kind"] in ("text","reading","babel") for s in case["steps"])
     cited=[s for s in case["steps"] if s["kind"]=="reading"]+case["answers"]
     assert all(row["sources"] for row in cited)
+    assert all(field in a for a in case["answers"] for field in ("when","younger","elder","stake","ask"))
     assert all(s["url"].startswith("https://") and s["title"] for part in ("steps","open","answers") for row in case[part] for s in row["sources"])
 assert len(references["ratings"])==51
 for i,r in references["ratings"].items():

@@ -157,6 +157,12 @@ ${out(item.thread, T("Discussion", "Debate"))}</details>`
       reading: T("Interpretation", "Interpretação"),
       babel: T("Our synthesis", "Síntese nossa"),
     };
+    const fields = [
+      ["younger", T("Younger son", "Filho mais novo")],
+      ["elder", T("Elder son", "Filho mais velho")],
+      ["stake", T("What was at stake", "O que estava em jogo")],
+      ["ask", T("A question to ask", "Uma pergunta a fazer")],
+    ];
     const table = (g) =>
       `<table><caption>${tr(g.title)}</caption><thead><tr><td></td>${g.columns.map((c) => `<th scope="col">${tr(c.name)} <small>${verses(c.verses)}</small></th>`).join("")}</tr></thead>
 <tbody>${item.rows.map((r, i) => `<tr><th scope="row">${tr(r)}</th>${g.columns.map((c) => `<td>${tr(c.cells[i])}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
@@ -166,8 +172,9 @@ ${out(item.thread, T("Discussion", "Debate"))}</details>`
 <ol class="study-steps">${item.steps.map((s) => `<li><p class="kind ${s.kind}">${kinds[s.kind]} · ${verses(s.verses)}</p><h3>${tr(s.title)}</h3><p>${tr(s)}</p>${cite(s.sources)}</li>`).join("")}</ol>
 <h2>${T("What Luke leaves open", "O que Lucas deixa em aberto")}</h2>
 <ul class="study-open">${item.open.map((o) => `<li><p>${tr(o)}</p>${cite(o.sources)}</li>`).join("")}</ul>
-<h2>${T("Other readings", "Outras leituras")}</h2>
-<div id="answers">${item.answers.map((a) => `<article><h3>${tr(a.name)}</h3><p>${tr(a)}</p>${cite(a.sources)}</article>`).join("")}</div></section>`;
+<h2>${T("How others have read it", "Como outros leram")}</h2>
+<p>${tr(item.debate)}</p>
+<div id="answers">${item.answers.map((a) => `<article><h3>${tr(a.name)} <small>${tr(a.when)}</small></h3><dl>${fields.map(([k, name]) => `<div><dt>${name}</dt><dd>${tr(a[k])}</dd></div>`).join("")}</dl>${cite(a.sources)}</article>`).join("")}</div></section>`;
   }
   return { html, bind, article };
 })();

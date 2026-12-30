@@ -422,33 +422,47 @@
           "en": "The sheep and the coin are searched for. No one is said to go looking for the younger son.",
           "pt": "A ovelha e a moeda são procuradas. O texto não diz que alguém foi procurar o filho mais novo.",
           "sources": []
+        },
+        {
+          "en": "How much should the details carry? Tertullian agrees that the sheep, the coin and the sons serve one purpose, since the same grumbling prompts them all. He also warns that pressing details such as the ten coins or the broom can lead away from the truth. That caution applies to our comparison too.",
+          "pt": "Quanto peso os detalhes aguentam? Tertuliano concorda que a ovelha, a moeda e os filhos têm um só propósito, pois a mesma murmuração dá origem a todos. Ele também avisa que forçar detalhes, como as dez moedas ou a vassoura, pode afastar da verdade. O aviso vale também para a nossa comparação.",
+          "sources": [
+            {
+              "url": "https://www.newadvent.org/fathers/0407.htm",
+              "title": {
+                "en": "On Modesty, chapters 8–9",
+                "pt": "Sobre a modéstia, capítulos 8–9"
+              }
+            }
+          ]
         }
       ],
       "answers": [
         {
           "name": {
-            "en": "Augustine",
-            "pt": "Agostinho"
-          },
-          "en": "The sons are two peoples. The elder is the Jews. The younger is the Gentiles, who forget their Creator, squander his gifts and return. This is a Christian reading and does not describe Judaism.",
-          "pt": "Os filhos são dois povos. O mais velho são os judeus. O mais novo são os gentios, que esquecem o Criador, desperdiçam seus dons e voltam. Essa é uma leitura cristã e não descreve o judaísmo.",
-          "sources": [
-            {
-              "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
-              "title": {
-                "en": "Sermon 112A",
-                "pt": "Sermão 112A"
-              }
-            }
-          ]
-        },
-        {
-          "name": {
             "en": "Tertullian",
             "pt": "Tertuliano"
           },
-          "en": "The younger son is a pagan coming to God for the first time, rather than a Christian who sinned after baptism. The elder son fits the Jews only in his envy.",
-          "pt": "O filho mais novo é um pagão que chega a Deus pela primeira vez, e não um cristão que pecou depois do batismo. O mais velho só corresponde aos judeus na inveja.",
+          "when": {
+            "en": "Early 3rd century",
+            "pt": "Início do século III"
+          },
+          "younger": {
+            "en": "A pagan who comes to God for the first time. The robe restores what Adam lost, the ring seals his profession of faith and the feast is the Eucharist.",
+            "pt": "Um pagão que chega a Deus pela primeira vez. A roupa devolve o que Adão perdeu, o anel sela a profissão de fé e a festa é a Eucaristia."
+          },
+          "elder": {
+            "en": "He rejects the common view that this is the Jewish people. In his polemic, Israel could not claim to have never disobeyed. Only the envy fits.",
+            "pt": "Ele rejeita a leitura comum de que seria o povo judeu. Em sua polêmica, Israel não poderia dizer que nunca desobedeceu. Só a inveja combina."
+          },
+          "stake": {
+            "en": "Whether the Church should pardon grave sins after baptism. If the younger son were a fallen Christian, Tertullian fears, no one would be afraid to sin.",
+            "pt": "Se a Igreja deveria perdoar pecados graves depois do batismo. Se o filho mais novo fosse um cristão caído, teme Tertuliano, ninguém teria medo de pecar."
+          },
+          "ask": {
+            "en": "The young man is already a son before he leaves. Can he stand for someone who has never known the father?",
+            "pt": "O jovem já é filho antes de partir. Ele pode representar alguém que nunca conheceu o pai?"
+          },
           "sources": [
             {
               "url": "https://www.newadvent.org/fathers/0407.htm",
@@ -461,22 +475,163 @@
         },
         {
           "name": {
-            "en": "Catechism of the Catholic Church",
-            "pt": "Catecismo da Igreja Católica"
+            "en": "Ambrose",
+            "pt": "Ambrósio"
           },
-          "en": "The merciful father stands at the center. The younger son’s misery, reflection, confession and journey home describe conversion and repentance.",
-          "pt": "O pai misericordioso está no centro. A miséria, a reflexão, a confissão e a volta do filho mais novo descrevem a conversão e o arrependimento.",
+          "when": {
+            "en": "4th century",
+            "pt": "Século IV"
+          },
+          "younger": {
+            "en": "A believer cut off from the altar who repents. The kiss is peace, the ring is faith and the calf is Christ.",
+            "pt": "Um fiel afastado do altar que se arrepende. O beijo é a paz, o anel é a fé e o bezerro é Cristo."
+          },
+          "elder": {
+            "en": "He does not discuss him here.",
+            "pt": "Ele não trata do mais velho neste trecho."
+          },
+          "stake": {
+            "en": "The Novatians refused to reconcile people guilty of the gravest sins. Ambrose answers that the father forgives even a sin “against heaven”, so the Church must too.",
+            "pt": "Os novacianos se recusavam a reconciliar quem cometia os pecados mais graves. Ambrósio responde que o pai perdoa até o pecado “contra o céu”, e a Igreja deve fazer o mesmo."
+          },
+          "ask": {
+            "en": "What is lost when the story ends at the feast and the elder son drops out?",
+            "pt": "O que se perde quando a história acaba na festa e o filho mais velho some?"
+          },
           "sources": [
+            {
+              "url": "https://www.newadvent.org/fathers/34062.htm",
+              "title": {
+                "en": "Concerning Repentance II.3",
+                "pt": "Sobre a penitência II.3"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Augustine",
+            "pt": "Agostinho"
+          },
+          "when": {
+            "en": "4th–5th centuries",
+            "pt": "Séculos IV–V"
+          },
+          "younger": {
+            "en": "The Gentiles. They forget their Creator and go hungry for truth. The son must return to himself before he can return to the father.",
+            "pt": "Os gentios. Eles esquecem o Criador e passam fome da verdade. O filho precisa voltar a si antes de voltar ao pai."
+          },
+          "elder": {
+            "en": "The Jews, who stayed near and worshiped one God. He is “always with” the father and yet outside the house. In this sermon he does go in, once the father himself speaks to him.",
+            "pt": "Os judeus, que ficaram perto e adoraram um só Deus. Ele está “sempre com” o pai e, ainda assim, fora da casa. Neste sermão ele acaba entrando, quando o próprio pai fala com ele."
+          },
+          "stake": {
+            "en": "How Jews and Gentiles come to share one Church. This is a Christian view of Judaism, written to argue for conversion. It does not describe how Jews understand themselves.",
+            "pt": "Como judeus e gentios passam a formar uma só Igreja. É uma visão cristã do judaísmo, escrita para defender a conversão. Não descreve como os judeus entendem a si mesmos."
+          },
+          "ask": {
+            "en": "Luke stops before the elder son answers. What changes when an interpreter supplies the ending?",
+            "pt": "Lucas para antes da resposta do mais velho. O que muda quando o intérprete completa o final?"
+          },
+          "sources": [
+            {
+              "url": "https://www.sermonindex.net/books/writings-augustine-of-hippo/296",
+              "title": {
+                "en": "Sermon 112A",
+                "pt": "Sermão 112A"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "John Calvin",
+            "pt": "João Calvino"
+          },
+          "when": {
+            "en": "16th century",
+            "pt": "Século XVI"
+          },
+          "younger": {
+            "en": "Every sinner who tires of folly and turns to God. The father does more than forgive. He goes out to meet him.",
+            "pt": "Todo pecador que se cansa da insensatez e se volta para Deus. O pai faz mais do que perdoar. Ele vai ao encontro."
+          },
+          "elder": {
+            "en": "The scribes who grumble, rather than the Jewish nation. Jesus grants their claim to obedience for the sake of argument. Even then, they would have no reason to resent a brother’s pardon.",
+            "pt": "Os escribas que murmuram, e não a nação judaica. Jesus aceita, só para argumentar, que eles foram obedientes. Mesmo assim, não teriam motivo para se ressentir do perdão do irmão."
+          },
+          "stake": {
+            "en": "Who may set limits to God’s grace. The father’s welcome costs the elder son nothing.",
+            "pt": "Quem pode pôr limites à graça de Deus. A acolhida do pai não tira nada do filho mais velho."
+          },
+          "ask": {
+            "en": "If the obedience is granted only for argument, how should we hear “thou art ever with me”?",
+            "pt": "Se a obediência é aceita só como argumento, como ouvir “tu sempre estás comigo”?"
+          },
+          "sources": [
+            {
+              "url": "https://biblehub.com/commentaries/calvin/luke/15.htm",
+              "title": {
+                "en": "Commentary on Luke 15:11–32",
+                "pt": "Comentário a Lucas 15,11–32"
+              }
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "John Paul II and the Catechism",
+            "pt": "João Paulo II e o Catecismo"
+          },
+          "when": {
+            "en": "1980–1992",
+            "pt": "1980–1992"
+          },
+          "younger": {
+            "en": "Every human being who wants a life apart from God. Beneath the hunger lies the loss of his dignity as a son. The Catechism follows his steps as a path of conversion.",
+            "pt": "Todo ser humano que quer viver longe de Deus. Por trás da fome está a perda da dignidade de filho. O Catecismo segue seus passos como um caminho de conversão."
+          },
+          "elder": {
+            "en": "Every human being is also this brother. Sure of himself and jealous, he too needs conversion, and the feast is incomplete without him.",
+            "pt": "Todo ser humano é também esse irmão. Seguro de si e ciumento, ele também precisa de conversão, e a festa fica incompleta sem ele."
+          },
+          "stake": {
+            "en": "Reconciliation with God and between people. The parable becomes the story of a divided human family.",
+            "pt": "A reconciliação com Deus e entre as pessoas. A parábola vira a história de uma família humana dividida."
+          },
+          "ask": {
+            "en": "If everyone is both brothers, do we still hear the challenge to the particular people who complained in 15:2?",
+            "pt": "Se todos somos os dois irmãos, ainda ouvimos o desafio às pessoas que reclamaram em 15,2?"
+          },
+          "sources": [
+            {
+              "url": "https://www.vatican.va/content/john-paul-ii/en/apost_exhortations/documents/hf_jp-ii_exh_02121984_reconciliatio-et-paenitentia.html",
+              "title": {
+                "en": "Reconciliatio et paenitentia, §§5–6",
+                "pt": "Reconciliatio et paenitentia, §§5–6"
+              }
+            },
+            {
+              "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_30111980_dives-in-misericordia.html",
+              "title": {
+                "en": "Dives in misericordia, §§5–6",
+                "pt": "Dives in misericordia, §§5–6"
+              }
+            },
             {
               "url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/v_the_many_forms_of_penance_in_christian_life.html",
               "title": {
-                "en": "§1439",
-                "pt": "§1439"
+                "en": "Catechism §1439",
+                "pt": "Catecismo §1439"
               }
             }
           ]
         }
-      ]
+      ],
+      "debate": {
+        "en": "The same story has settled very different arguments. Tertullian and Ambrose use it to give opposite answers to one question: can a Christian who falls be restored? Augustine and Calvin disagree about the elder son. John Paul II asks readers to find themselves in both.",
+        "pt": "A mesma história já serviu a argumentos bem diferentes. Tertuliano e Ambrósio a usam para dar respostas opostas a uma pergunta: um cristão que cai pode ser restaurado? Agostinho e Calvino discordam sobre o filho mais velho. João Paulo II convida o leitor a se ver nos dois."
+      }
     }
   ]
 }
