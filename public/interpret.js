@@ -19,7 +19,7 @@ const Interpret = (() => {
 ${subviews(false)}
 <input type="search" placeholder="${hint}" aria-label="${hint}" id="quote-search" disabled>
 <div id="found" aria-live="polite"></div>
-<div class="part-links">${db.interpretations.cases.map((x) => `<a href="${link(x.refs[0])}">${label(x.refs[0])}</a>`).join("")}</div>
+<div class="part-links">${db.interpretations.cases.map((x) => `<a href="${link(x.refs[0])}">${label(x.refs[0])}${x.name ? " · " + tr(x.name) : ""}</a>`).join("")}</div>
 <div id="reading">${T("Loading…", "Carregando…")}</div></section>`;
   }
 
@@ -198,7 +198,10 @@ ${item.word.text.map((w) => `<p>${tr(w)}</p>`).join("")}
 <p class="cite">${links(item.word.sources)}</p>
 <h2>${T("Four questions", "Quatro perguntas")}</h2>
 <p>${T("Each voice gives its answer in one line. Open the reasoning when you want to see how the author got there.", "Cada voz dá sua resposta em uma linha. Abra o raciocínio quando quiser ver como o autor chegou até ela.")}</p>
-${item.debate.map(dispute).join("")}</section>`;
+${item.debate.map(dispute).join("")}
+<h2>${T("Join the discussion", "Entre na discussão")}</h2>
+<p>${T("Readers discuss this passage on Biblical Hermeneutics, a forum where anyone can answer. The answers there are open to debate, so check the reasons each one gives.", "Leitores discutem esta passagem no Biblical Hermeneutics, um fórum em inglês onde qualquer pessoa pode responder. As respostas ali estão abertas ao debate, então confira as razões que cada uma apresenta.")}</p>
+<ul class="discussions">${item.discussions.map((s) => `<li>${out(s.url, tr(s.title))}</li>`).join("")}</ul></section>`;
   }
   return { html, bind, article };
 })();

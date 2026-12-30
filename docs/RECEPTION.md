@@ -16,6 +16,8 @@ The order within a dispute follows the argument. It does not mean that each writ
 
 The background comes from general reference works: the *Catholic Encyclopedia* of 1907–1912, which writes from a Catholic point of view, and Wikipedia. It places a reading in its time. Where the author does not state a motive, the link between the two is our inference. The bishop’s edict in *On Modesty* is often attributed to Callistus of Rome, but Tertullian does not name him.
 
+The page closes with links to related Biblical Hermeneutics questions. They invite readers to continue the discussion and are not used as sources.
+
 Every voice is a published one, and the page has no reading of its own. The link between the coin and the elder son comes from Nicholas Lunn, who credits Roland Meynet with the same observation, and from a sermon by Rodrigo Silva. Meynet was not consulted. The sermon was read in an automatic transcript of the video.
 
 The Greek of Matthew and John was checked in the [SBLGNT files](../research/editions/) here, and Luke in the same MorphGNT edition online.

@@ -150,8 +150,8 @@ const home =
       await p.locator(".turns summary").first().click();
       assert(await p.locator(".turns .cite a").first().isVisible());
       assert.equal(
-        await p.locator('#reading a[href*="stackexchange.com"]').count(),
-        0,
+        await p.locator('#reading .discussions a[href*="stackexchange.com"]').count(),
+        3,
       );
       await shot("two-sons");
       await p.fill(

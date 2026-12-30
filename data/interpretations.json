@@ -138,6 +138,10 @@
         "luke.15.11",
         "luke.15.2"
       ],
+      "name": {
+        "en": "The two sons",
+        "pt": "Os dois filhos"
+      },
       "question": {
         "en": "Who is lost in the parable of the two sons?",
         "pt": "Quem está perdido na parábola dos dois filhos?"
@@ -2017,6 +2021,29 @@
               "pt": "Você entraria?"
             }
           ]
+        }
+      ],
+      "discussions": [
+        {
+          "url": "https://hermeneutics.stackexchange.com/questions/44213/in-the-parable-of-the-prodigal-son-who-does-the-first-son-symbolise",
+          "title": {
+            "en": "Who does the elder son stand for?",
+            "pt": "Quem o filho mais velho representa?"
+          }
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/questions/49686/is-luke-15-intended-as-an-argument-for-against-or-to-qualify-the-idea-of-irreco",
+          "title": {
+            "en": "Does Luke 15 say that someone who abandons the faith can return?",
+            "pt": "Lucas 15 diz que quem abandona a fé pode voltar?"
+          }
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/questions/14291/the-99-people-in-luke-15-dont-need-to-repent-or-dont-think-they-need-to",
+          "title": {
+            "en": "Do the ninety-nine not need to repent, or do they only think so?",
+            "pt": "Os noventa e nove não precisam se arrepender, ou só acham que não?"
+          }
         }
       ]
     }
