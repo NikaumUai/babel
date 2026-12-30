@@ -89,7 +89,7 @@ One correction was made. The Senate file lacks a new deadline that EC 136 put in
 
 ## Files and how to repeat it
 
-- [One row per provision](../data/brazil-1988-provisions.tsv): birth, every change with its date and amendment, status, words from 1988, topics from [amendments.js](../public/amendments.js) and a link to the Senate record. It has 3,724 rows.
+- [One row per provision](../data/brazil-1988-provisions.tsv): birth, every change with its date and amendment, status, words from 1988, topics from [amendments.js](../public/amendments.js) and a link to the Senate record. It has 3,697 rows.
 - [Summary](../data/brazil-1988-summary.json) · [checks, with every disagreement](../data/brazil-1988-crosscheck.json) · [German comparison](../data/brazil-germany-text-age.json) · [stored versions](../research/constitution/brazil-1988-versions.json.gz)
 
 ~~~sh
