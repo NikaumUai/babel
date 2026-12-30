@@ -133,6 +133,7 @@ const rows = () => db.passages.filter((p) => p.concept === concept);
 const page = () => {
   const [section, view] = Site.parts();
   if (section === "books" && ["dispute", "contradictions"].includes(view)) return view;
+  if (Site.path() === Underworld.path) return "underworld";
   return section || "translations";
 };
 const refs = (sources) =>
@@ -264,7 +265,9 @@ function headerHTML() {
       ? "books"
       : page() === "interpret"
         ? "connections"
-        : page();
+        : page() === "underworld"
+          ? "translations"
+          : page();
   return Site.resources(
     '<div class="bar"><a href="/" class="brand"><img alt="" src="assets/babel.svg">Babel</a><nav>' +
       Object.entries(pages)
@@ -898,6 +901,11 @@ function translations() {
         ) +
         " →</a>"
       : "") +
+    (concept === "hell"
+      ? `<a href="${Underworld.path}" class="explore-link">` +
+        T("See all 88 places", "Ver os 88 trechos") +
+        " →</a>"
+      : "") +
     (concept === "christ"
       ? '<a href="/holy/evidence" class="explore-link">' +
         T(
@@ -1397,6 +1405,7 @@ function pageHTML() {
         dispute: CanonDispute.html,
         contradictions: Contradictions.html,
         interpret: Interpret.html,
+        underworld: Underworld.html,
         prayers: Church.prayers,
         religions: Religions.html,
         church: Church.html,
@@ -1449,6 +1458,7 @@ function render() {
   bindViewer();
   Timeline.bind();
   ConnectionMap.init();
+  Underworld.bind();
   if (page() === "interpret") Interpret.bind();
   if (page() === "church") Church.bind();
   if (page() === "religions") Religions.bind();
@@ -1572,6 +1582,7 @@ function change(a, value) {
     );
   }
   if (key === "series") {
+    value ??= b;
     if (!Object.hasOwn(db.series, value)) return;
     seriesId = value;
     neighbors = false;
@@ -1674,7 +1685,7 @@ function change(a, value) {
   if (key === "spaces" || key === "continuous") spaced = key === "spaces";
   if (key === "reveal") reveal = !reveal;
   render();
-  if (key === "layer" || key === "focusVerse")
+  if (key === "layer" || key === "focusVerse" || (key === "series" && b))
     document
       .querySelector('[data-act="' + a + '"]')
       .focus({ preventScroll: true });

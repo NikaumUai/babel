@@ -125,6 +125,7 @@ function contrast() {
         "church/history",
         "church/person/local-joao_paulo_ferreira_ielo",
         "translations",
+        "translations/hell/every-place",
         "authors",
         "books",
         "evidence",

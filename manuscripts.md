@@ -4271,6 +4271,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/speech.mjs](tests/speech.mjs)
 - [tests/theme.cjs](tests/theme.cjs)
 - [tests/timelines.cjs](tests/timelines.cjs)
+- [tests/underworld.cjs](tests/underworld.cjs)
 - [tests/underworld.py](tests/underworld.py)
 - [tests/video.mjs](tests/video.mjs)
 - [tests/voices.py](tests/voices.py)
