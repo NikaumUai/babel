@@ -1,0 +1,101 @@
+place	Bible	Greek word	dictionary form	grade	rendering	reader's guess	verdict
+45001004016	KJV	κυρίου	κύριος	missing	-	-	tool error
+45002002001	KJV	οἴδαμεν	οἶδα	different	sure	βεβαιοσ	blurred
+45004017007	KJV	τέθεικά	τίθημι	near	made	γινομαι	blurred
+45005014022	KJV	τύπος	τύπος	near	figure	παραβολη	blurred
+45005018016	KJV	δικαιώματος	δικαίωμα	near	righteousness	δικαιοσυνη	blurred
+45006007003	KJV	ἀποθανὼν	ἀποθνῄσκω	near	dead	νεκροσ	blurred
+45006009012	KJV	κυριεύει	κυριεύω	different	hath dominion	κρατοσ	tool error
+45007003029	KJV	ἑτέρῳ	ἕτερος	near	another	αλλοσ	blurred
+45007019006	KJV	ἀγαθόν	ἀγαθός	near	good	καλοσ	blurred
+45009010009	KJV	κοίτην	κοίτη	near	conceived	συλλαμβανω	blurred
+45010019006	KJV	ἔγνω	γινώσκω	near	did know	οιδα	blurred
+45014010022	KJV	θεοῦ	θεός	missing	-	-	other Greek text
+45014014020	KJV	κοινόν	κοινός	near	unclean	ακαθαρτοσ	blurred
+45014022014	KJV	κρίνων	κρίνω	near	condemneth	κατακρινω	blurred
+45015006002	KJV	ὁμοθυμαδὸν	ὁμοθυμαδόν	different	mind	νουσ	blurred
+45016017018	KJV	ποιοῦντας	ποιέω	different	cause	αιτια	blurred
+48001016015	KJV	προσανεθέμην	προσανατίθημι	different	conferred	συμβαλλω	blurred
+48001018001	KJV	Ἔπειτα	ἔπειτα	near	then	τοτε	blurred
+48002008009	KJV	ἐνήργησεν	ἐνεργέω	different	mighty	δυνατοσ	blurred
+48002013006	KJV	λοιποὶ	λοιπός	different	other	αλλοσ	blurred
+49001020013	KJV	δεξιᾷ	δεξιός	near	hand	χειρ	tool error
+49002006002	KJV	συνήγειρεν	συνεγείρω	near	raised together	εγειρω	tool error
+49003009010	KJV	ἀποκεκρυμμένου	ἀποκρύπτω	near	hid	κρυπτω	fine shade
+49004013002	KJV	καταντήσωμεν	καταντάω	near	we come	ερχομαι	blurred
+49004031004	KJV	θυμὸς	θυμός	near	wrath	οργη	blurred
+49004032014	KJV	ἐχαρίσατο	χαρίζομαι	near	forgiven	αφιημι	blurred
+49005007004	KJV	συμμέτοχοι	συμμέτοχος	different	partakers	μετοχοσ	fine shade
+45001029011	YLT	δόλου	δόλος	different	deceit	πλανη	blurred
+45002022002	YLT	λέγων	λέγω	different	thou who art saying	ωδινω	tool error
+45003025015	YLT	δικαιοσύνης	δικαιοσύνη	missing	-	-	tool error
+45004004012	YLT	ὀφείλημα	ὀφείλημα	near	debt	οφειλη	fine shade
+45006020007	YLT	ἐλεύθεροι	ἐλεύθερος	different	free from	αμεριμνοσ	tool error
+45008014008	YLT	εἰσιν	εἰμί	different	of god	θεοσ	tool error
+45009022014	YLT	ἤνεγκεν	φέρω	near	did endure	υπομενω	blurred
+45010015014	YLT	εὐαγγελιζομένων	εὐαγγελίζω	near	proclaiming good tidings	ευαγγελιον	tool error
+45011025027	YLT	ἐθνῶν	ἔθνος	different	the	πασ	tool error
+45012010002	YLT	φιλαδελφίᾳ	φιλαδελφία	near	in love of brethren	αγαπη	tool error
+45012012006	YLT	ὑπομένοντες	ὑπομένω	near	enduring	μενω	fine shade
+45012020018	YLT	σωρεύσεις	σωρεύω	different	thou shalt heap	μοιχευω	tool error
+45015019012	YLT	Ἰερουσαλὴμ	Ἰερουσαλήμ	different	from	σοφοσ	tool error
+45015020007	YLT	ὠνομάσθη	ὀνομάζω	near	was named	λεγω	blurred
+45016005016	YLT	Ἀσίας	Ἀσία	near	of achaia	αχαια	other Greek text
+48005004001	YLT	κατηργήθητε	καταργέω	near	ye were freed	ελευθεροω	blurred
+48006014005	YLT	καυχᾶσθαι	καυχάομαι	different	to glory	δοξα	tool error
+49002007015	YLT	χρηστότητι	χρηστότης	different	kindness	ελεοσ	blurred
+49006013005	YLT	πανοπλίαν	πανοπλία	near	whole armour	οπλον	tool error
+45001010009	BSB	ἤδη	ἤδη	near	now	νυν	blurred
+45001011007	BSB	μεταδῶ	μεταδίδωμι	different	i may impart	ζωοποιεω	tool error
+45001027023	BSB	ἀσχημοσύνην	ἀσχημοσύνη	different	with other	ετεροσ	tool error
+45002003001	BSB	λογίζῃ	λογίζομαι	different	do you think	δοκεω	blurred
+45002003017	BSB	ἐκφεύξῃ	ἐκφεύγω	near	will escape	φευγω	fine shade
+45002028006	BSB	φανερῷ	φανερός	different	is	ειμι	tool error
+45003025013	BSB	ἔνδειξιν	ἔνδειξις	different	to demonstrate	ποιεω	blurred
+45008026023	BSB	στεναγμοῖς	στεναγμός	different	with groans	εχω	tool error
+45008033002	BSB	ἐγκαλέσει	ἐγκαλέω	different	will bring any charge	φερω	tool error
+45011001004	BSB	ἀπώσατο	ἀπωθέομαι	different	reject	παραιτεομαι	blurred
+45011008012	BSB	βλέπειν	βλέπω	near	could not see	οραω	blurred
+45012003019	BSB	φρονεῖν	φρονέω	missing	-	-	blurred
+45012017006	BSB	προνοούμενοι	προνοέω	different	carefully consider	προσεχω	blurred
+45012021012	BSB	κακόν	κακός	near	evil	πονηροσ	blurred
+45014003007	BSB	ἐξουθενείτω	ἐξουθενέω	different	must not belittle	αφιημι	tool error
+45015006002	BSB	ὁμοθυμαδὸν	ὁμοθυμαδόν	different	with one mind	μεταμελομαι	tool error
+45015020014	BSB	οἰκοδομῶ	οἰκοδομέω	different	i would not be building	επιβαρεω	tool error
+45015023001	BSB	νυνὶ	νυνί	near	now that	νυν	fine shade
+45015026016	BSB	Ἰερουσαλήμ	Ἰερουσαλήμ	near	jerusalem	ιεροσολυμα	fine shade
+45016006004	BSB	πολλὰ	πολύς	different	very hard	κοπιαω	tool error
+48002006013	BSB	πρόσωπον	πρόσωπον	near	does not show favoritism	προσωπολημπτησ	blurred
+48002016039	BSB	σάρξ	σάρξ	different	no one	πασ	blurred
+48003014018	BSB	λάβωμεν	λαμβάνω	near	we might receive	απολαμβανω	fine shade
+48004013007	BSB	σαρκὸς	σάρξ	different	an illness	αγγελοσ	blurred
+48005003001	BSB	μαρτύρομαι	μαρτύρομαι	different	i testify	μαρτυρεω	fine shade
+49003018010	BSB	πλάτος	πλάτος	different	width	δωδεκα	tool error
+49004014023	BSB	πλάνης	πλάνη	near	deceitful	πλανοσ	fine shade
+49005003009	BSB	ὀνομαζέσθω	ὀνομάζω	different	there must not be even a hint	ειμι	blurred
+45001013009	RV09	προεθέμην	προτίθεμαι	different	propuesto	κρινω	tool error
+45002015012	RV09	συμμαρτυρούσης	συμμαρτυρέω	near	testimonio	μαρτυρεω	fine shade
+45005015035	RV09	Χριστοῦ	Χριστός	missing	-	-	tool error
+45006019001	RV09	ἀνθρώπινον	ἀνθρώπινος	missing	-	-	tool error
+45007006003	RV09	κατηργήθημεν	καταργέω	near	libres	ελευθεροσ	blurred
+45007024001	RV09	ταλαίπωρος	ταλαίπωρος	different	miserable	ελεεινοσ	blurred
+45008007018	RV09	δύναται	δύναμαι	different	tampoco	ομοιωσ	tool error
+45008013014	RV09	σώματος	σῶμα	near	carne	σαρξ	blurred
+45008039011	RV09	χωρίσαι	χωρίζω	different	apartar	διαστρεφω	blurred
+45011030005	RV09	ἠπειθήσατε	ἀπειθέω	different	tiempo	καιροσ	tool error
+45013013011	RV09	κοίταις	κοίτη	different	en	σαββατον	tool error
+45016017008	RV09	διχοστασίας	διχοστασία	near	disensiones	σχισμα	blurred
+48002016037	RV09	δικαιωθήσεται	δικαιόω	different	fuésemos	γινομαι	tool error
+48003013009	RV09	γενόμενος	γίνομαι	near	hecho	ποιεω	blurred
+48004003012	RV09	ἤμεθα	εἰμί	missing	-	-	tool error
+48004008005	RV09	εἰδότες	οἶδα	near	conociendo	επιγινωσκω	blurred
+48005014006	RV09	ἑνὶ	εἷς	different	sola	μονοσ	blurred
+48005021017	RV09	πράσσοντες	πράσσω	near	hacen	ποιεω	blurred
+49001018005	RV09	καρδίας	καρδία	missing	-	-	other Greek text
+49002002022	RV09	ἐνεργοῦντος	ἐνεργέω	different	obra	εργον	tool error
+49003009010	RV09	ἀποκεκρυμμένου	ἀποκρύπτω	near	escondido	κρυπτω	fine shade
+49004001009	RV09	ἀξίως	ἀξίως	near	digno	αξιοσ	fine shade
+49004016020	RV09	μέρους	μέρος	missing	-	-	blurred
+49004017005	RV09	μαρτύρομαι	μαρτύρομαι	near	requiero	διαμαρτυρομαι	blurred
+49006003006	RV09	ἔσῃ	εἰμί	different	seas	περιβαλλω	tool error
+49006024013	RV09	ἀφθαρσίᾳ	ἀφθαρσία	different	sinceridad	ειλικρινεια	blurred

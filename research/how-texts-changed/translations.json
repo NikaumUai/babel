@@ -1,0 +1,5985 @@
+{
+ "printed texts, whole New Testament": {
+  "RP": {
+   "added article": 697,
+   "added connective": 780,
+   "added meaning": 1130,
+   "added shade": 825,
+   "added unknown": 1,
+   "article": 411,
+   "connective": 559,
+   "meaning": 1206,
+   "order": 1196,
+   "same": 131693,
+   "shade": 1908,
+   "spelling": 709,
+   "unknown": 41
+  },
+  "TR": {
+   "added article": 745,
+   "added connective": 833,
+   "added meaning": 1157,
+   "added shade": 870,
+   "added unknown": 3,
+   "article": 417,
+   "connective": 520,
+   "meaning": 1053,
+   "order": 1243,
+   "same": 131877,
+   "shade": 1844,
+   "spelling": 682,
+   "unknown": 105
+  },
+  "WH": {
+   "added article": 61,
+   "added connective": 68,
+   "added meaning": 88,
+   "added shade": 64,
+   "article": 195,
+   "connective": 197,
+   "meaning": 523,
+   "order": 97,
+   "same": 136123,
+   "shade": 390,
+   "spelling": 105,
+   "unknown": 111
+  }
+ },
+ "translations": {
+  "ARM": {
+   "books": {
+    "40": {
+     "different": 1,
+     "kept": 9,
+     "missing": 13,
+     "near": 3,
+     "untestable": 3
+    },
+    "41": {
+     "different": 2,
+     "kept": 12,
+     "missing": 5,
+     "near": 1,
+     "untestable": 7
+    },
+    "42": {
+     "different": 593,
+     "kept": 5434,
+     "missing": 585,
+     "near": 773,
+     "untestable": 1329
+    },
+    "43": {
+     "different": 9,
+     "kept": 76,
+     "missing": 25,
+     "near": 15,
+     "untestable": 10
+    }
+   },
+   "content words linked in the letters": 0.0,
+   "key": "ARM",
+   "letter verses covered": 0.0,
+   "letters": {
+    "different": 0,
+    "kept": 0,
+    "missing": 0,
+    "near": 0,
+    "untestable": 0
+   },
+   "name": "Armenian",
+   "names": {
+    "different": 2,
+    "kept": 324,
+    "missing": 16,
+    "near": 16,
+    "untestable": 81
+   },
+   "pairs": {
+    "ανθρωποσ/ανηρ": [
+     0.818,
+     96,
+     26
+    ],
+    "αποστελλω/πεμπω": [
+     0.819,
+     24,
+     9
+    ],
+    "δαιμονιον/διαβολοσ": [
+     1.0,
+     21,
+     5
+    ],
+    "ετεροσ/αλλοσ": [
+     0.676,
+     29,
+     11
+    ],
+    "θεοσ/κυριοσ": [
+     0.994,
+     120,
+     98
+    ],
+    "καινοσ/νεοσ": [
+     0.529,
+     5,
+     7
+    ],
+    "καιροσ/χρονοσ": [
+     0.711,
+     11,
+     7
+    ],
+    "κοσμοσ/αιων": [
+     0.917,
+     6,
+     6
+    ],
+    "λαοσ/οχλοσ": [
+     0.764,
+     33,
+     42
+    ],
+    "λογοσ/ρημα": [
+     0.5,
+     34,
+     16
+    ],
+    "παιδιον/τεκνον": [
+     1.0,
+     11,
+     14
+    ],
+    "σημειον/δυναμισ": [
+     1.0,
+     10,
+     13
+    ],
+    "ψυχη/πνευμα": [
+     0.9,
+     13,
+     30
+    ]
+   },
+   "placebo": {
+    "different": 1160,
+    "kept": 19,
+    "missing": 119,
+    "near": 121,
+    "untestable": 310
+   },
+   "prefix": 0,
+   "year": 420
+  },
+  "AVD": {
+   "books": {
+    "40": {
+     "different": 423,
+     "kept": 6012,
+     "missing": 649,
+     "near": 784,
+     "untestable": 1163
+    },
+    "41": {
+     "different": 242,
+     "kept": 3654,
+     "missing": 488,
+     "near": 545,
+     "untestable": 541
+    },
+    "42": {
+     "different": 504,
+     "kept": 5722,
+     "missing": 761,
+     "near": 945,
+     "untestable": 1473
+    },
+    "43": {
+     "different": 283,
+     "kept": 4692,
+     "missing": 755,
+     "near": 646,
+     "untestable": 847
+    },
+    "44": {
+     "different": 685,
+     "kept": 5185,
+     "missing": 607,
+     "near": 1056,
+     "untestable": 1811
+    },
+    "45": {
+     "different": 205,
+     "kept": 1937,
+     "missing": 182,
+     "near": 317,
+     "untestable": 701
+    },
+    "46": {
+     "different": 218,
+     "kept": 1914,
+     "missing": 253,
+     "near": 326,
+     "untestable": 683
+    },
+    "47": {
+     "different": 153,
+     "kept": 1043,
+     "missing": 127,
+     "near": 189,
+     "untestable": 474
+    },
+    "48": {
+     "different": 61,
+     "kept": 654,
+     "missing": 85,
+     "near": 89,
+     "untestable": 211
+    },
+    "49": {
+     "different": 54,
+     "kept": 705,
+     "missing": 83,
+     "near": 92,
+     "untestable": 208
+    },
+    "50": {
+     "different": 83,
+     "kept": 417,
+     "missing": 45,
+     "near": 83,
+     "untestable": 156
+    },
+    "51": {
+     "different": 48,
+     "kept": 428,
+     "missing": 44,
+     "near": 56,
+     "untestable": 160
+    },
+    "52": {
+     "different": 35,
+     "kept": 409,
+     "missing": 53,
+     "near": 44,
+     "untestable": 124
+    },
+    "53": {
+     "different": 17,
+     "kept": 236,
+     "missing": 18,
+     "near": 25,
+     "untestable": 76
+    },
+    "54": {
+     "different": 77,
+     "kept": 454,
+     "missing": 64,
+     "near": 105,
+     "untestable": 238
+    },
+    "55": {
+     "different": 40,
+     "kept": 318,
+     "missing": 40,
+     "near": 69,
+     "untestable": 193
+    },
+    "56": {
+     "different": 25,
+     "kept": 203,
+     "missing": 25,
+     "near": 33,
+     "untestable": 107
+    },
+    "57": {
+     "different": 10,
+     "kept": 90,
+     "missing": 9,
+     "near": 14,
+     "untestable": 30
+    },
+    "58": {
+     "different": 228,
+     "kept": 1350,
+     "missing": 109,
+     "near": 288,
+     "untestable": 589
+    },
+    "59": {
+     "different": 51,
+     "kept": 466,
+     "missing": 50,
+     "near": 104,
+     "untestable": 253
+    },
+    "60": {
+     "different": 75,
+     "kept": 463,
+     "missing": 30,
+     "near": 88,
+     "untestable": 241
+    },
+    "61": {
+     "different": 55,
+     "kept": 291,
+     "missing": 34,
+     "near": 65,
+     "untestable": 164
+    },
+    "62": {
+     "different": 47,
+     "kept": 618,
+     "missing": 127,
+     "near": 55,
+     "untestable": 87
+    },
+    "63": {
+     "different": 3,
+     "kept": 78,
+     "missing": 7,
+     "near": 14,
+     "untestable": 11
+    },
+    "64": {
+     "different": 8,
+     "kept": 57,
+     "missing": 6,
+     "near": 17,
+     "untestable": 20
+    },
+    "65": {
+     "different": 16,
+     "kept": 135,
+     "missing": 18,
+     "near": 28,
+     "untestable": 65
+    },
+    "66": {
+     "different": 181,
+     "kept": 3056,
+     "missing": 276,
+     "near": 324,
+     "untestable": 953
+    }
+   },
+   "content words linked in the letters": 0.937,
+   "key": "AVD",
+   "letter verses covered": 1.0,
+   "letters": {
+    "different": 320,
+    "kept": 3296,
+    "missing": 350,
+    "near": 498,
+    "untestable": 1120
+   },
+   "name": "Van Dyck, Arabic",
+   "names": {
+    "different": 42,
+    "kept": 3791,
+    "missing": 53,
+    "near": 204,
+    "untestable": 536
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.536,
+     142,
+     25
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.936,
+     547,
+     212
+    ],
+    "αποστελλω/πεμπω": [
+     0.623,
+     131,
+     79
+    ],
+    "γεεννα/αδησ": [
+     0.979,
+     12,
+     10
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.949,
+     63,
+     37
+    ],
+    "δουλοσ/διακονοσ": [
+     0.919,
+     124,
+     29
+    ],
+    "εκκλησια/συναγωγη": [
+     0.965,
+     113,
+     56
+    ],
+    "ετεροσ/αλλοσ": [
+     0.518,
+     96,
+     148
+    ],
+    "ζωη/βιοσ": [
+     0.761,
+     135,
+     10
+    ],
+    "θαλασσα/λιμνη": [
+     0.989,
+     90,
+     10
+    ],
+    "θεοσ/κυριοσ": [
+     0.987,
+     1296,
+     705
+    ],
+    "ιερον/ναοσ": [
+     0.71,
+     29,
+     45
+    ],
+    "καινοσ/νεοσ": [
+     0.652,
+     42,
+     23
+    ],
+    "καιροσ/χρονοσ": [
+     0.758,
+     84,
+     53
+    ],
+    "κοσμοσ/αιων": [
+     0.96,
+     185,
+     120
+    ],
+    "κρινω/κατακρινω": [
+     0.56,
+     114,
+     17
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.702,
+     705,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.96,
+     141,
+     174
+    ],
+    "λογοσ/ρημα": [
+     0.559,
+     326,
+     67
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.691,
+     34,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.977,
+     192,
+     66
+    ],
+    "οιδα/γινωσκω": [
+     0.577,
+     35,
+     219
+    ],
+    "παιδιον/τεκνον": [
+     0.763,
+     51,
+     99
+    ],
+    "ποιμαινω/βοσκω": [
+     0.652,
+     11,
+     9
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.799,
+     66,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.643,
+     146,
+     142
+    ],
+    "σημειον/δυναμισ": [
+     0.937,
+     77,
+     119
+    ],
+    "ψυχη/πνευμα": [
+     0.97,
+     101,
+     374
+    ]
+   },
+   "placebo": {
+    "different": 786,
+    "kept": 3,
+    "missing": 85,
+    "near": 44,
+    "untestable": 182
+   },
+   "prefix": 0,
+   "year": 1865
+  },
+  "BSB": {
+   "books": {
+    "40": {
+     "different": 983,
+     "kept": 6439,
+     "missing": 137,
+     "near": 1193,
+     "untestable": 277
+    },
+    "41": {
+     "different": 718,
+     "kept": 3763,
+     "missing": 89,
+     "near": 782,
+     "untestable": 118
+    },
+    "42": {
+     "different": 1232,
+     "kept": 6071,
+     "missing": 109,
+     "near": 1530,
+     "untestable": 463
+    },
+    "43": {
+     "different": 828,
+     "kept": 5214,
+     "missing": 85,
+     "near": 948,
+     "untestable": 142
+    },
+    "44": {
+     "different": 1631,
+     "kept": 5104,
+     "missing": 144,
+     "near": 1785,
+     "untestable": 680
+    },
+    "45": {
+     "different": 493,
+     "kept": 2114,
+     "missing": 32,
+     "near": 485,
+     "untestable": 213
+    },
+    "46": {
+     "different": 648,
+     "kept": 2043,
+     "missing": 47,
+     "near": 483,
+     "untestable": 173
+    },
+    "47": {
+     "different": 373,
+     "kept": 1076,
+     "missing": 29,
+     "near": 359,
+     "untestable": 149
+    },
+    "48": {
+     "different": 185,
+     "kept": 692,
+     "missing": 20,
+     "near": 150,
+     "untestable": 53
+    },
+    "49": {
+     "different": 138,
+     "kept": 760,
+     "missing": 21,
+     "near": 156,
+     "untestable": 56
+    },
+    "50": {
+     "different": 157,
+     "kept": 436,
+     "missing": 11,
+     "near": 132,
+     "untestable": 48
+    },
+    "51": {
+     "different": 97,
+     "kept": 465,
+     "missing": 7,
+     "near": 121,
+     "untestable": 46
+    },
+    "52": {
+     "different": 105,
+     "kept": 422,
+     "missing": 13,
+     "near": 96,
+     "untestable": 29
+    },
+    "53": {
+     "different": 69,
+     "kept": 233,
+     "missing": 4,
+     "near": 50,
+     "untestable": 16
+    },
+    "54": {
+     "different": 162,
+     "kept": 513,
+     "missing": 5,
+     "near": 169,
+     "untestable": 89
+    },
+    "55": {
+     "different": 77,
+     "kept": 392,
+     "missing": 6,
+     "near": 113,
+     "untestable": 72
+    },
+    "56": {
+     "different": 63,
+     "kept": 204,
+     "missing": 1,
+     "near": 80,
+     "untestable": 45
+    },
+    "57": {
+     "different": 25,
+     "kept": 99,
+     "missing": 1,
+     "near": 20,
+     "untestable": 8
+    },
+    "58": {
+     "different": 500,
+     "kept": 1378,
+     "missing": 34,
+     "near": 444,
+     "untestable": 208
+    },
+    "59": {
+     "different": 163,
+     "kept": 505,
+     "missing": 16,
+     "near": 162,
+     "untestable": 78
+    },
+    "60": {
+     "different": 147,
+     "kept": 484,
+     "missing": 9,
+     "near": 187,
+     "untestable": 70
+    },
+    "61": {
+     "different": 138,
+     "kept": 296,
+     "missing": 11,
+     "near": 98,
+     "untestable": 66
+    },
+    "62": {
+     "different": 86,
+     "kept": 712,
+     "missing": 17,
+     "near": 102,
+     "untestable": 17
+    },
+    "63": {
+     "different": 19,
+     "kept": 71,
+     "missing": 4,
+     "near": 13,
+     "untestable": 6
+    },
+    "64": {
+     "different": 18,
+     "kept": 60,
+     "missing": 3,
+     "near": 17,
+     "untestable": 10
+    },
+    "65": {
+     "different": 56,
+     "kept": 140,
+     "missing": 4,
+     "near": 40,
+     "untestable": 22
+    },
+    "66": {
+     "different": 610,
+     "kept": 3349,
+     "missing": 127,
+     "near": 510,
+     "untestable": 186
+    }
+   },
+   "content words linked in the letters": 0.987,
+   "key": "BSB",
+   "letter verses covered": 0.997,
+   "letters": {
+    "different": 816,
+    "kept": 3566,
+    "missing": 73,
+    "near": 791,
+    "untestable": 322
+   },
+   "name": "Berean, English",
+   "names": {
+    "different": 147,
+    "kept": 3829,
+    "missing": 51,
+    "near": 194,
+    "untestable": 403
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.602,
+     142,
+     25
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.684,
+     537,
+     208
+    ],
+    "αποστελλω/πεμπω": [
+     0.631,
+     131,
+     79
+    ],
+    "γεεννα/αδησ": [
+     1.0,
+     12,
+     10
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.968,
+     63,
+     36
+    ],
+    "δουλοσ/διακονοσ": [
+     0.607,
+     124,
+     29
+    ],
+    "εκκλησια/συναγωγη": [
+     0.982,
+     113,
+     56
+    ],
+    "ετεροσ/αλλοσ": [
+     0.539,
+     97,
+     151
+    ],
+    "ζωη/βιοσ": [
+     0.967,
+     130,
+     10
+    ],
+    "θαλασσα/λιμνη": [
+     0.961,
+     90,
+     11
+    ],
+    "θεοσ/κυριοσ": [
+     0.99,
+     1288,
+     708
+    ],
+    "ιερον/ναοσ": [
+     0.621,
+     29,
+     45
+    ],
+    "καινοσ/νεοσ": [
+     0.743,
+     40,
+     23
+    ],
+    "καιροσ/χρονοσ": [
+     0.633,
+     84,
+     53
+    ],
+    "κοσμοσ/αιων": [
+     0.947,
+     182,
+     119
+    ],
+    "κρινω/κατακρινω": [
+     0.738,
+     114,
+     17
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.81,
+     708,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.921,
+     140,
+     173
+    ],
+    "λογοσ/ρημα": [
+     0.636,
+     325,
+     67
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.803,
+     33,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.962,
+     192,
+     65
+    ],
+    "οιδα/γινωσκω": [
+     0.668,
+     294,
+     221
+    ],
+    "παιδιον/τεκνον": [
+     0.776,
+     52,
+     99
+    ],
+    "ποιμαινω/βοσκω": [
+     0.977,
+     11,
+     9
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.909,
+     66,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.872,
+     135,
+     139
+    ],
+    "σημειον/δυναμισ": [
+     0.948,
+     76,
+     119
+    ],
+    "συ S/συ P": [
+     0.58,
+     1033,
+     1784
+    ],
+    "ψυχη/πνευμα": [
+     0.977,
+     102,
+     377
+    ]
+   },
+   "placebo": {
+    "different": 935,
+    "kept": 16,
+    "missing": 20,
+    "near": 78,
+    "untestable": 51
+   },
+   "prefix": 0,
+   "year": 2022
+  },
+  "GOTH": {
+   "books": {
+    "40": {
+     "different": 143,
+     "kept": 1632,
+     "missing": 96,
+     "near": 207,
+     "untestable": 144
+    },
+    "41": {
+     "different": 276,
+     "kept": 3565,
+     "missing": 162,
+     "near": 420,
+     "untestable": 308
+    },
+    "42": {
+     "different": 401,
+     "kept": 4438,
+     "missing": 176,
+     "near": 630,
+     "untestable": 576
+    },
+    "43": {
+     "different": 203,
+     "kept": 3416,
+     "missing": 102,
+     "near": 368,
+     "untestable": 157
+    },
+    "45": {
+     "different": 95,
+     "kept": 957,
+     "missing": 84,
+     "near": 150,
+     "untestable": 120
+    },
+    "46": {
+     "different": 127,
+     "kept": 1073,
+     "missing": 136,
+     "near": 162,
+     "untestable": 148
+    },
+    "47": {
+     "different": 136,
+     "kept": 1236,
+     "missing": 83,
+     "near": 211,
+     "untestable": 247
+    },
+    "48": {
+     "different": 48,
+     "kept": 578,
+     "missing": 51,
+     "near": 69,
+     "untestable": 76
+    },
+    "49": {
+     "different": 52,
+     "kept": 718,
+     "missing": 52,
+     "near": 82,
+     "untestable": 87
+    },
+    "50": {
+     "different": 46,
+     "kept": 320,
+     "missing": 35,
+     "near": 56,
+     "untestable": 65
+    },
+    "51": {
+     "different": 28,
+     "kept": 392,
+     "missing": 34,
+     "near": 55,
+     "untestable": 63
+    },
+    "52": {
+     "different": 29,
+     "kept": 343,
+     "missing": 25,
+     "near": 49,
+     "untestable": 31
+    },
+    "53": {
+     "different": 14,
+     "kept": 195,
+     "missing": 12,
+     "near": 21,
+     "untestable": 28
+    },
+    "54": {
+     "different": 81,
+     "kept": 515,
+     "missing": 45,
+     "near": 87,
+     "untestable": 127
+    },
+    "55": {
+     "different": 53,
+     "kept": 354,
+     "missing": 24,
+     "near": 65,
+     "untestable": 99
+    },
+    "56": {
+     "different": 17,
+     "kept": 96,
+     "missing": 6,
+     "near": 12,
+     "untestable": 20
+    },
+    "57": {
+     "different": 9,
+     "kept": 42,
+     "missing": 4,
+     "near": 4,
+     "untestable": 8
+    }
+   },
+   "content words linked in the letters": 0.942,
+   "key": "GOTH",
+   "letter verses covered": 0.604,
+   "letters": {
+    "different": 195,
+    "kept": 2253,
+    "missing": 187,
+    "near": 301,
+    "untestable": 283
+   },
+   "name": "Gothic",
+   "names": {
+    "different": 8,
+    "kept": 1510,
+    "missing": 41,
+    "near": 43,
+    "untestable": 171
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.596,
+     72,
+     11
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.913,
+     247,
+     60
+    ],
+    "αποστελλω/πεμπω": [
+     0.764,
+     65,
+     44
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.955,
+     44,
+     15
+    ],
+    "δουλοσ/διακονοσ": [
+     0.982,
+     56,
+     22
+    ],
+    "εκκλησια/συναγωγη": [
+     1.0,
+     40,
+     21
+    ],
+    "ετεροσ/αλλοσ": [
+     0.701,
+     49,
+     60
+    ],
+    "ζωη/βιοσ": [
+     0.917,
+     52,
+     6
+    ],
+    "θαλασσα/λιμνη": [
+     1.0,
+     32,
+     5
+    ],
+    "θεοσ/κυριοσ": [
+     0.987,
+     514,
+     332
+    ],
+    "ιερον/ναοσ": [
+     0.56,
+     21,
+     12
+    ],
+    "καινοσ/νεοσ": [
+     0.837,
+     17,
+     15
+    ],
+    "καιροσ/χρονοσ": [
+     0.717,
+     37,
+     18
+    ],
+    "κοσμοσ/αιων": [
+     1.0,
+     88,
+     37
+    ],
+    "κρινω/κατακρινω": [
+     0.931,
+     36,
+     5
+    ],
+    "λαοσ/οχλοσ": [
+     0.579,
+     39,
+     92
+    ],
+    "λογοσ/ρημα": [
+     0.661,
+     136,
+     39
+    ],
+    "νομοσ/εντολη": [
+     1.0,
+     91,
+     29
+    ],
+    "παιδιον/τεκνον": [
+     0.74,
+     27,
+     47
+    ],
+    "σαρξ/σωμα": [
+     0.574,
+     82,
+     72
+    ],
+    "σημειον/δυναμισ": [
+     1.0,
+     22,
+     55
+    ],
+    "ψυχη/πνευμα": [
+     1.0,
+     38,
+     138
+    ]
+   },
+   "placebo": {
+    "different": 2999,
+    "kept": 57,
+    "missing": 143,
+    "near": 278,
+    "untestable": 401
+   },
+   "prefix": 0,
+   "year": 350
+  },
+  "GREEK": {
+   "books": {
+    "40": {
+     "different": 22,
+     "kept": 8061,
+     "missing": 0,
+     "near": 19,
+     "untestable": 929
+    },
+    "41": {
+     "different": 15,
+     "kept": 4910,
+     "missing": 0,
+     "near": 12,
+     "untestable": 533
+    },
+    "42": {
+     "different": 26,
+     "kept": 7922,
+     "missing": 0,
+     "near": 26,
+     "untestable": 1431
+    },
+    "43": {
+     "different": 33,
+     "kept": 6496,
+     "missing": 0,
+     "near": 25,
+     "untestable": 669
+    },
+    "44": {
+     "different": 15,
+     "kept": 7361,
+     "missing": 0,
+     "near": 18,
+     "untestable": 1950
+    },
+    "45": {
+     "different": 5,
+     "kept": 2723,
+     "missing": 0,
+     "near": 16,
+     "untestable": 598
+    },
+    "46": {
+     "different": 7,
+     "kept": 2769,
+     "missing": 0,
+     "near": 15,
+     "untestable": 603
+    },
+    "47": {
+     "different": 8,
+     "kept": 1505,
+     "missing": 0,
+     "near": 7,
+     "untestable": 466
+    },
+    "48": {
+     "different": 6,
+     "kept": 898,
+     "missing": 0,
+     "near": 2,
+     "untestable": 194
+    },
+    "49": {
+     "different": 4,
+     "kept": 967,
+     "missing": 0,
+     "near": 5,
+     "untestable": 166
+    },
+    "50": {
+     "different": 4,
+     "kept": 620,
+     "missing": 0,
+     "near": 3,
+     "untestable": 157
+    },
+    "51": {
+     "different": 3,
+     "kept": 596,
+     "missing": 0,
+     "near": 2,
+     "untestable": 135
+    },
+    "52": {
+     "different": 3,
+     "kept": 557,
+     "missing": 0,
+     "near": 1,
+     "untestable": 104
+    },
+    "53": {
+     "different": 0,
+     "kept": 322,
+     "missing": 0,
+     "near": 0,
+     "untestable": 50
+    },
+    "54": {
+     "different": 4,
+     "kept": 684,
+     "missing": 0,
+     "near": 2,
+     "untestable": 248
+    },
+    "55": {
+     "different": 1,
+     "kept": 488,
+     "missing": 0,
+     "near": 1,
+     "untestable": 170
+    },
+    "56": {
+     "different": 1,
+     "kept": 290,
+     "missing": 0,
+     "near": 0,
+     "untestable": 102
+    },
+    "57": {
+     "different": 2,
+     "kept": 131,
+     "missing": 0,
+     "near": 0,
+     "untestable": 20
+    },
+    "58": {
+     "different": 4,
+     "kept": 1881,
+     "missing": 0,
+     "near": 6,
+     "untestable": 673
+    },
+    "59": {
+     "different": 4,
+     "kept": 696,
+     "missing": 0,
+     "near": 3,
+     "untestable": 221
+    },
+    "60": {
+     "different": 1,
+     "kept": 637,
+     "missing": 0,
+     "near": 5,
+     "untestable": 254
+    },
+    "61": {
+     "different": 0,
+     "kept": 435,
+     "missing": 0,
+     "near": 1,
+     "untestable": 173
+    },
+    "62": {
+     "different": 1,
+     "kept": 859,
+     "missing": 0,
+     "near": 2,
+     "untestable": 72
+    },
+    "63": {
+     "different": 0,
+     "kept": 100,
+     "missing": 0,
+     "near": 1,
+     "untestable": 12
+    },
+    "64": {
+     "different": 1,
+     "kept": 75,
+     "missing": 0,
+     "near": 2,
+     "untestable": 30
+    },
+    "65": {
+     "different": 0,
+     "kept": 194,
+     "missing": 0,
+     "near": 0,
+     "untestable": 68
+    },
+    "66": {
+     "different": 27,
+     "kept": 4100,
+     "missing": 0,
+     "near": 9,
+     "untestable": 657
+    }
+   },
+   "content words linked in the letters": 1.0,
+   "key": "GREEK",
+   "letter verses covered": 1.0,
+   "letters": {
+    "different": 15,
+    "kept": 4588,
+    "missing": 0,
+    "near": 23,
+    "untestable": 958
+   },
+   "name": "Greek itself",
+   "names": {
+    "different": 4,
+    "kept": 4060,
+    "missing": 0,
+    "near": 1,
+    "untestable": 561
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.907,
+     143,
+     25
+    ],
+    "ανθρωποσ/ανηρ": [
+     1.0,
+     550,
+     216
+    ],
+    "αποστελλω/πεμπω": [
+     0.951,
+     132,
+     79
+    ],
+    "γεεννα/αδησ": [
+     0.954,
+     12,
+     10
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.992,
+     63,
+     37
+    ],
+    "δουλοσ/διακονοσ": [
+     0.996,
+     126,
+     29
+    ],
+    "εκκλησια/συναγωγη": [
+     1.0,
+     114,
+     56
+    ],
+    "ετεροσ/αλλοσ": [
+     0.99,
+     97,
+     154
+    ],
+    "ζωη/βιοσ": [
+     1.0,
+     135,
+     10
+    ],
+    "θαλασσα/λιμνη": [
+     0.984,
+     91,
+     11
+    ],
+    "θεοσ/κυριοσ": [
+     1.0,
+     1307,
+     714
+    ],
+    "ιερον/ναοσ": [
+     0.989,
+     30,
+     45
+    ],
+    "καινοσ/νεοσ": [
+     0.964,
+     42,
+     23
+    ],
+    "καιροσ/χρονοσ": [
+     1.0,
+     85,
+     53
+    ],
+    "κοσμοσ/αιων": [
+     1.0,
+     185,
+     122
+    ],
+    "κρινω/κατακρινω": [
+     0.765,
+     115,
+     17
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.99,
+     714,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.999,
+     142,
+     174
+    ],
+    "λογοσ/ρημα": [
+     1.0,
+     330,
+     67
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.728,
+     34,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.997,
+     194,
+     66
+    ],
+    "οιδα/γινωσκω": [
+     0.968,
+     296,
+     221
+    ],
+    "παιδιον/τεκνον": [
+     1.0,
+     52,
+     99
+    ],
+    "ποιμαινω/βοσκω": [
+     0.859,
+     11,
+     9
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.936,
+     66,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.997,
+     147,
+     142
+    ],
+    "σημειον/δυναμισ": [
+     1.0,
+     77,
+     119
+    ],
+    "συ S/συ P": [
+     1.0,
+     1063,
+     1834
+    ],
+    "ψυχη/πνευμα": [
+     1.0,
+     102,
+     379
+    ]
+   },
+   "placebo": {
+    "different": 811,
+    "kept": 12,
+    "missing": 0,
+    "near": 76,
+    "untestable": 201
+   },
+   "prefix": 0,
+   "year": 0
+  },
+  "IRVAsm": {
+   "books": {
+    "40": {
+     "different": 1466,
+     "kept": 4460,
+     "missing": 673,
+     "near": 1180,
+     "untestable": 288
+    },
+    "41": {
+     "different": 953,
+     "kept": 2736,
+     "missing": 594,
+     "near": 734,
+     "untestable": 164
+    },
+    "42": {
+     "different": 1841,
+     "kept": 4364,
+     "missing": 1184,
+     "near": 1463,
+     "untestable": 548
+    },
+    "43": {
+     "different": 1010,
+     "kept": 3789,
+     "missing": 1217,
+     "near": 982,
+     "untestable": 219
+    },
+    "44": {
+     "different": 2100,
+     "kept": 3360,
+     "missing": 1227,
+     "near": 1288,
+     "untestable": 641
+    },
+    "45": {
+     "different": 534,
+     "kept": 1583,
+     "missing": 320,
+     "near": 478,
+     "untestable": 177
+    },
+    "46": {
+     "different": 696,
+     "kept": 1327,
+     "missing": 377,
+     "near": 459,
+     "untestable": 154
+    },
+    "47": {
+     "different": 466,
+     "kept": 711,
+     "missing": 220,
+     "near": 334,
+     "untestable": 140
+    },
+    "48": {
+     "different": 205,
+     "kept": 475,
+     "missing": 86,
+     "near": 143,
+     "untestable": 58
+    },
+    "49": {
+     "different": 145,
+     "kept": 377,
+     "missing": 131,
+     "near": 135,
+     "untestable": 40
+    },
+    "50": {
+     "different": 167,
+     "kept": 321,
+     "missing": 61,
+     "near": 111,
+     "untestable": 54
+    },
+    "51": {
+     "different": 131,
+     "kept": 286,
+     "missing": 93,
+     "near": 109,
+     "untestable": 51
+    },
+    "52": {
+     "different": 126,
+     "kept": 285,
+     "missing": 62,
+     "near": 89,
+     "untestable": 28
+    },
+    "53": {
+     "different": 61,
+     "kept": 148,
+     "missing": 54,
+     "near": 43,
+     "untestable": 9
+    },
+    "54": {
+     "different": 216,
+     "kept": 347,
+     "missing": 84,
+     "near": 135,
+     "untestable": 83
+    },
+    "55": {
+     "different": 110,
+     "kept": 262,
+     "missing": 56,
+     "near": 95,
+     "untestable": 70
+    },
+    "56": {
+     "different": 88,
+     "kept": 164,
+     "missing": 27,
+     "near": 72,
+     "untestable": 42
+    },
+    "57": {
+     "different": 36,
+     "kept": 73,
+     "missing": 10,
+     "near": 24,
+     "untestable": 10
+    },
+    "58": {
+     "different": 507,
+     "kept": 935,
+     "missing": 349,
+     "near": 361,
+     "untestable": 174
+    },
+    "59": {
+     "different": 188,
+     "kept": 336,
+     "missing": 105,
+     "near": 164,
+     "untestable": 77
+    },
+    "60": {
+     "different": 177,
+     "kept": 370,
+     "missing": 96,
+     "near": 153,
+     "untestable": 79
+    },
+    "61": {
+     "different": 109,
+     "kept": 159,
+     "missing": 53,
+     "near": 91,
+     "untestable": 58
+    },
+    "62": {
+     "different": 115,
+     "kept": 474,
+     "missing": 120,
+     "near": 146,
+     "untestable": 8
+    },
+    "63": {
+     "different": 18,
+     "kept": 64,
+     "missing": 7,
+     "near": 21,
+     "untestable": 3
+    },
+    "64": {
+     "different": 24,
+     "kept": 46,
+     "missing": 10,
+     "near": 17,
+     "untestable": 11
+    },
+    "65": {
+     "different": 49,
+     "kept": 99,
+     "missing": 37,
+     "near": 39,
+     "untestable": 21
+    },
+    "66": {
+     "different": 599,
+     "kept": 2512,
+     "missing": 590,
+     "near": 577,
+     "untestable": 206
+    }
+   },
+   "content words linked in the letters": 0.89,
+   "key": "IRVAsm",
+   "letter verses covered": 0.85,
+   "letters": {
+    "different": 884,
+    "kept": 2435,
+    "missing": 537,
+    "near": 756,
+    "untestable": 275
+   },
+   "name": "Revised, Assamese",
+   "names": {
+    "different": 179,
+    "kept": 3206,
+    "missing": 231,
+    "near": 243,
+    "untestable": 378
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.608,
+     127,
+     24
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.76,
+     482,
+     164
+    ],
+    "αποστελλω/πεμπω": [
+     0.652,
+     122,
+     76
+    ],
+    "γεεννα/αδησ": [
+     0.854,
+     10,
+     7
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.941,
+     59,
+     31
+    ],
+    "δουλοσ/διακονοσ": [
+     0.831,
+     111,
+     26
+    ],
+    "εκκλησια/συναγωγη": [
+     0.927,
+     92,
+     29
+    ],
+    "ετεροσ/αλλοσ": [
+     0.612,
+     69,
+     126
+    ],
+    "ζωη/βιοσ": [
+     0.707,
+     125,
+     8
+    ],
+    "θαλασσα/λιμνη": [
+     0.844,
+     88,
+     11
+    ],
+    "θεοσ/κυριοσ": [
+     0.985,
+     1136,
+     610
+    ],
+    "ιερον/ναοσ": [
+     0.727,
+     25,
+     41
+    ],
+    "καινοσ/νεοσ": [
+     0.701,
+     36,
+     22
+    ],
+    "καιροσ/χρονοσ": [
+     0.656,
+     58,
+     40
+    ],
+    "κοσμοσ/αιων": [
+     0.922,
+     166,
+     83
+    ],
+    "κρινω/κατακρινω": [
+     0.729,
+     96,
+     17
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.626,
+     610,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.644,
+     111,
+     159
+    ],
+    "λογοσ/ρημα": [
+     0.679,
+     282,
+     46
+    ],
+    "νομοσ/εντολη": [
+     0.94,
+     169,
+     58
+    ],
+    "οιδα/γινωσκω": [
+     0.657,
+     269,
+     199
+    ],
+    "παιδιον/τεκνον": [
+     0.848,
+     42,
+     89
+    ],
+    "ποιμαινω/βοσκω": [
+     0.833,
+     9,
+     9
+    ],
+    "σαρξ/σωμα": [
+     0.824,
+     132,
+     118
+    ],
+    "σημειον/δυναμισ": [
+     0.959,
+     70,
+     95
+    ],
+    "συ S/συ P": [
+     0.957,
+     899,
+     1611
+    ],
+    "ψυχη/πνευμα": [
+     0.925,
+     79,
+     324
+    ]
+   },
+   "placebo": {
+    "different": 759,
+    "kept": 4,
+    "missing": 86,
+    "near": 61,
+    "untestable": 57
+   },
+   "prefix": 5,
+   "year": 2019
+  },
+  "IRVBen": {
+   "books": {
+    "40": {
+     "different": 1603,
+     "kept": 2552,
+     "missing": 1686,
+     "near": 753,
+     "untestable": 247
+    },
+    "41": {
+     "different": 682,
+     "kept": 1237,
+     "missing": 1203,
+     "near": 415,
+     "untestable": 101
+    },
+    "42": {
+     "different": 1667,
+     "kept": 4349,
+     "missing": 1478,
+     "near": 1445,
+     "untestable": 463
+    },
+    "43": {
+     "different": 832,
+     "kept": 3087,
+     "missing": 536,
+     "near": 811,
+     "untestable": 177
+    },
+    "44": {
+     "different": 1924,
+     "kept": 3890,
+     "missing": 1350,
+     "near": 1506,
+     "untestable": 614
+    },
+    "45": {
+     "different": 513,
+     "kept": 1420,
+     "missing": 752,
+     "near": 511,
+     "untestable": 130
+    },
+    "46": {
+     "different": 654,
+     "kept": 1636,
+     "missing": 439,
+     "near": 510,
+     "untestable": 155
+    },
+    "47": {
+     "different": 458,
+     "kept": 617,
+     "missing": 507,
+     "near": 285,
+     "untestable": 111
+    },
+    "48": {
+     "different": 202,
+     "kept": 553,
+     "missing": 114,
+     "near": 174,
+     "untestable": 57
+    },
+    "49": {
+     "different": 203,
+     "kept": 576,
+     "missing": 99,
+     "near": 193,
+     "untestable": 71
+    },
+    "50": {
+     "different": 177,
+     "kept": 330,
+     "missing": 92,
+     "near": 135,
+     "untestable": 50
+    },
+    "51": {
+     "different": 149,
+     "kept": 347,
+     "missing": 87,
+     "near": 107,
+     "untestable": 46
+    },
+    "52": {
+     "different": 99,
+     "kept": 323,
+     "missing": 108,
+     "near": 86,
+     "untestable": 39
+    },
+    "53": {
+     "different": 67,
+     "kept": 194,
+     "missing": 43,
+     "near": 53,
+     "untestable": 15
+    },
+    "54": {
+     "different": 174,
+     "kept": 294,
+     "missing": 75,
+     "near": 143,
+     "untestable": 86
+    },
+    "55": {
+     "different": 112,
+     "kept": 202,
+     "missing": 46,
+     "near": 92,
+     "untestable": 58
+    },
+    "56": {
+     "different": 84,
+     "kept": 129,
+     "missing": 92,
+     "near": 56,
+     "untestable": 32
+    },
+    "57": {
+     "different": 27,
+     "kept": 77,
+     "missing": 29,
+     "near": 13,
+     "untestable": 7
+    },
+    "58": {
+     "different": 487,
+     "kept": 854,
+     "missing": 222,
+     "near": 361,
+     "untestable": 197
+    },
+    "59": {
+     "different": 147,
+     "kept": 303,
+     "missing": 78,
+     "near": 141,
+     "untestable": 75
+    },
+    "60": {
+     "different": 195,
+     "kept": 404,
+     "missing": 61,
+     "near": 156,
+     "untestable": 72
+    },
+    "61": {
+     "different": 113,
+     "kept": 207,
+     "missing": 131,
+     "near": 89,
+     "untestable": 69
+    },
+    "62": {
+     "different": 132,
+     "kept": 466,
+     "missing": 205,
+     "near": 125,
+     "untestable": 6
+    },
+    "63": {
+     "different": 19,
+     "kept": 60,
+     "missing": 15,
+     "near": 16,
+     "untestable": 3
+    },
+    "64": {
+     "different": 20,
+     "kept": 52,
+     "missing": 11,
+     "near": 20,
+     "untestable": 5
+    },
+    "65": {
+     "different": 59,
+     "kept": 97,
+     "missing": 41,
+     "near": 45,
+     "untestable": 20
+    },
+    "66": {
+     "different": 721,
+     "kept": 2218,
+     "missing": 439,
+     "near": 626,
+     "untestable": 192
+    }
+   },
+   "content words linked in the letters": 0.827,
+   "key": "IRVBen",
+   "letter verses covered": 0.997,
+   "letters": {
+    "different": 918,
+    "kept": 2549,
+    "missing": 965,
+    "near": 878,
+    "untestable": 258
+   },
+   "name": "Revised, Bengali",
+   "names": {
+    "different": 225,
+    "kept": 2852,
+    "missing": 558,
+    "near": 178,
+    "untestable": 344
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.586,
+     106,
+     17
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.797,
+     383,
+     178
+    ],
+    "αποστελλω/πεμπω": [
+     0.647,
+     92,
+     68
+    ],
+    "γεεννα/αδησ": [
+     0.783,
+     10,
+     9
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.894,
+     54,
+     19
+    ],
+    "δουλοσ/διακονοσ": [
+     0.637,
+     107,
+     24
+    ],
+    "εκκλησια/συναγωγη": [
+     0.942,
+     98,
+     55
+    ],
+    "ετεροσ/αλλοσ": [
+     0.605,
+     81,
+     110
+    ],
+    "ζωη/βιοσ": [
+     0.668,
+     116,
+     6
+    ],
+    "θαλασσα/λιμνη": [
+     0.898,
+     76,
+     11
+    ],
+    "θεοσ/κυριοσ": [
+     0.99,
+     1156,
+     617
+    ],
+    "ιερον/ναοσ": [
+     0.654,
+     23,
+     30
+    ],
+    "καινοσ/νεοσ": [
+     0.757,
+     33,
+     19
+    ],
+    "καιροσ/χρονοσ": [
+     0.754,
+     29,
+     22
+    ],
+    "κοσμοσ/αιων": [
+     0.949,
+     150,
+     83
+    ],
+    "κρινω/κατακρινω": [
+     0.787,
+     99,
+     13
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.753,
+     617,
+     8
+    ],
+    "λαοσ/οχλοσ": [
+     0.71,
+     121,
+     128
+    ],
+    "λογοσ/ρημα": [
+     0.656,
+     251,
+     54
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.75,
+     32,
+     5
+    ],
+    "νομοσ/εντολη": [
+     0.949,
+     136,
+     52
+    ],
+    "οιδα/γινωσκω": [
+     0.7,
+     224,
+     161
+    ],
+    "παιδιον/τεκνον": [
+     0.817,
+     37,
+     82
+    ],
+    "ποιμαινω/βοσκω": [
+     0.913,
+     9,
+     8
+    ],
+    "σαρξ/σωμα": [
+     0.687,
+     134,
+     124
+    ],
+    "σημειον/δυναμισ": [
+     0.858,
+     51,
+     94
+    ],
+    "συ S/συ P": [
+     0.975,
+     772,
+     1462
+    ],
+    "ψυχη/πνευμα": [
+     0.909,
+     77,
+     305
+    ]
+   },
+   "placebo": {
+    "different": 852,
+    "kept": 7,
+    "missing": 114,
+    "near": 67,
+    "untestable": 60
+   },
+   "prefix": 5,
+   "year": 2019
+  },
+  "IRVHin": {
+   "books": {
+    "40": {
+     "different": 1150,
+     "kept": 5661,
+     "missing": 539,
+     "near": 1346,
+     "untestable": 324
+    },
+    "41": {
+     "different": 249,
+     "kept": 642,
+     "missing": 124,
+     "near": 180,
+     "untestable": 53
+    },
+    "42": {
+     "different": 1430,
+     "kept": 5516,
+     "missing": 493,
+     "near": 1493,
+     "untestable": 465
+    },
+    "43": {
+     "different": 234,
+     "kept": 1148,
+     "missing": 131,
+     "near": 295,
+     "untestable": 58
+    },
+    "44": {
+     "different": 1726,
+     "kept": 4947,
+     "missing": 318,
+     "near": 1726,
+     "untestable": 601
+    },
+    "45": {
+     "different": 652,
+     "kept": 1906,
+     "missing": 49,
+     "near": 565,
+     "untestable": 165
+    },
+    "46": {
+     "different": 727,
+     "kept": 1866,
+     "missing": 30,
+     "near": 616,
+     "untestable": 155
+    },
+    "47": {
+     "different": 451,
+     "kept": 966,
+     "missing": 39,
+     "near": 397,
+     "untestable": 123
+    },
+    "48": {
+     "different": 155,
+     "kept": 670,
+     "missing": 43,
+     "near": 186,
+     "untestable": 46
+    },
+    "49": {
+     "different": 181,
+     "kept": 661,
+     "missing": 49,
+     "near": 184,
+     "untestable": 49
+    },
+    "50": {
+     "different": 149,
+     "kept": 400,
+     "missing": 41,
+     "near": 148,
+     "untestable": 46
+    },
+    "51": {
+     "different": 107,
+     "kept": 433,
+     "missing": 39,
+     "near": 111,
+     "untestable": 46
+    },
+    "52": {
+     "different": 115,
+     "kept": 403,
+     "missing": 13,
+     "near": 110,
+     "untestable": 24
+    },
+    "53": {
+     "different": 54,
+     "kept": 227,
+     "missing": 15,
+     "near": 61,
+     "untestable": 15
+    },
+    "54": {
+     "different": 242,
+     "kept": 409,
+     "missing": 38,
+     "near": 170,
+     "untestable": 79
+    },
+    "55": {
+     "different": 122,
+     "kept": 324,
+     "missing": 27,
+     "near": 120,
+     "untestable": 67
+    },
+    "56": {
+     "different": 96,
+     "kept": 172,
+     "missing": 5,
+     "near": 87,
+     "untestable": 33
+    },
+    "57": {
+     "different": 31,
+     "kept": 88,
+     "missing": 4,
+     "near": 18,
+     "untestable": 7
+    },
+    "58": {
+     "different": 598,
+     "kept": 1258,
+     "missing": 59,
+     "near": 464,
+     "untestable": 185
+    },
+    "59": {
+     "different": 171,
+     "kept": 439,
+     "missing": 65,
+     "near": 175,
+     "untestable": 74
+    },
+    "60": {
+     "different": 164,
+     "kept": 467,
+     "missing": 26,
+     "near": 177,
+     "untestable": 63
+    },
+    "61": {
+     "different": 146,
+     "kept": 233,
+     "missing": 4,
+     "near": 95,
+     "untestable": 54
+    },
+    "62": {
+     "different": 92,
+     "kept": 541,
+     "missing": 21,
+     "near": 109,
+     "untestable": 4
+    },
+    "64": {
+     "different": 18,
+     "kept": 64,
+     "missing": 3,
+     "near": 15,
+     "untestable": 8
+    },
+    "65": {
+     "different": 56,
+     "kept": 117,
+     "missing": 21,
+     "near": 48,
+     "untestable": 20
+    },
+    "66": {
+     "different": 200,
+     "kept": 785,
+     "missing": 26,
+     "near": 193,
+     "untestable": 88
+    }
+   },
+   "content words linked in the letters": 0.975,
+   "key": "IRVHin",
+   "letter verses covered": 0.995,
+   "letters": {
+    "different": 988,
+    "kept": 3237,
+    "missing": 141,
+    "near": 935,
+    "untestable": 260
+   },
+   "name": "Revised, Hindi",
+   "names": {
+    "different": 80,
+    "kept": 3102,
+    "missing": 55,
+    "near": 177,
+    "untestable": 373
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.686,
+     99,
+     12
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.784,
+     414,
+     193
+    ],
+    "αποστελλω/πεμπω": [
+     0.553,
+     87,
+     54
+    ],
+    "γεεννα/αδησ": [
+     0.958,
+     12,
+     8
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.988,
+     42,
+     27
+    ],
+    "δουλοσ/διακονοσ": [
+     0.985,
+     101,
+     25
+    ],
+    "εκκλησια/συναγωγη": [
+     0.964,
+     98,
+     47
+    ],
+    "ετεροσ/αλλοσ": [
+     0.535,
+     91,
+     92
+    ],
+    "ζωη/βιοσ": [
+     0.757,
+     90,
+     7
+    ],
+    "θαλασσα/λιμνη": [
+     0.799,
+     56,
+     6
+    ],
+    "θεοσ/κυριοσ": [
+     0.99,
+     1103,
+     630
+    ],
+    "ιερον/ναοσ": [
+     0.528,
+     24,
+     26
+    ],
+    "καινοσ/νεοσ": [
+     0.815,
+     26,
+     21
+    ],
+    "καιροσ/χρονοσ": [
+     0.661,
+     71,
+     42
+    ],
+    "κοσμοσ/αιων": [
+     0.829,
+     103,
+     86
+    ],
+    "κρινω/κατακρινω": [
+     0.736,
+     88,
+     13
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.701,
+     630,
+     9
+    ],
+    "λαοσ/οχλοσ": [
+     0.805,
+     125,
+     128
+    ],
+    "λογοσ/ρημα": [
+     0.623,
+     262,
+     54
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.88,
+     23,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.985,
+     179,
+     46
+    ],
+    "οιδα/γινωσκω": [
+     0.742,
+     210,
+     158
+    ],
+    "παιδιον/τεκνον": [
+     0.863,
+     38,
+     81
+    ],
+    "ποιμαινω/βοσκω": [
+     0.833,
+     9,
+     5
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.859,
+     48,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.885,
+     124,
+     135
+    ],
+    "σημειον/δυναμισ": [
+     0.961,
+     51,
+     102
+    ],
+    "συ S/συ P": [
+     0.963,
+     810,
+     1498
+    ],
+    "ψυχη/πνευμα": [
+     0.91,
+     80,
+     324
+    ]
+   },
+   "placebo": {
+    "different": 942,
+    "kept": 5,
+    "missing": 43,
+    "near": 58,
+    "untestable": 52
+   },
+   "prefix": 5,
+   "year": 2019
+  },
+  "JFA11": {
+   "books": {
+    "40": {
+     "different": 1088,
+     "kept": 4670,
+     "missing": 1717,
+     "near": 823,
+     "untestable": 733
+    },
+    "41": {
+     "different": 655,
+     "kept": 2676,
+     "missing": 1244,
+     "near": 527,
+     "untestable": 368
+    },
+    "42": {
+     "different": 1114,
+     "kept": 4547,
+     "missing": 1847,
+     "near": 985,
+     "untestable": 912
+    },
+    "43": {
+     "different": 767,
+     "kept": 4053,
+     "missing": 1292,
+     "near": 657,
+     "untestable": 454
+    },
+    "44": {
+     "different": 1094,
+     "kept": 4237,
+     "missing": 1836,
+     "near": 1080,
+     "untestable": 1097
+    },
+    "45": {
+     "different": 439,
+     "kept": 1660,
+     "missing": 607,
+     "near": 291,
+     "untestable": 345
+    },
+    "46": {
+     "different": 473,
+     "kept": 1658,
+     "missing": 648,
+     "near": 294,
+     "untestable": 321
+    },
+    "47": {
+     "different": 311,
+     "kept": 852,
+     "missing": 385,
+     "near": 180,
+     "untestable": 258
+    },
+    "48": {
+     "different": 118,
+     "kept": 583,
+     "missing": 185,
+     "near": 107,
+     "untestable": 107
+    },
+    "49": {
+     "different": 103,
+     "kept": 664,
+     "missing": 176,
+     "near": 94,
+     "untestable": 105
+    },
+    "50": {
+     "different": 122,
+     "kept": 357,
+     "missing": 145,
+     "near": 73,
+     "untestable": 87
+    },
+    "51": {
+     "different": 95,
+     "kept": 385,
+     "missing": 122,
+     "near": 56,
+     "untestable": 78
+    },
+    "52": {
+     "different": 96,
+     "kept": 333,
+     "missing": 123,
+     "near": 62,
+     "untestable": 51
+    },
+    "53": {
+     "different": 42,
+     "kept": 207,
+     "missing": 54,
+     "near": 33,
+     "untestable": 36
+    },
+    "54": {
+     "different": 137,
+     "kept": 415,
+     "missing": 140,
+     "near": 102,
+     "untestable": 144
+    },
+    "55": {
+     "different": 79,
+     "kept": 305,
+     "missing": 101,
+     "near": 53,
+     "untestable": 122
+    },
+    "56": {
+     "different": 53,
+     "kept": 177,
+     "missing": 54,
+     "near": 47,
+     "untestable": 62
+    },
+    "57": {
+     "different": 17,
+     "kept": 89,
+     "missing": 15,
+     "near": 13,
+     "untestable": 19
+    },
+    "58": {
+     "different": 388,
+     "kept": 1123,
+     "missing": 460,
+     "near": 246,
+     "untestable": 347
+    },
+    "59": {
+     "different": 131,
+     "kept": 414,
+     "missing": 154,
+     "near": 88,
+     "untestable": 137
+    },
+    "60": {
+     "different": 134,
+     "kept": 408,
+     "missing": 161,
+     "near": 70,
+     "untestable": 124
+    },
+    "61": {
+     "different": 84,
+     "kept": 240,
+     "missing": 138,
+     "near": 61,
+     "untestable": 86
+    },
+    "62": {
+     "different": 69,
+     "kept": 620,
+     "missing": 136,
+     "near": 65,
+     "untestable": 44
+    },
+    "63": {
+     "different": 12,
+     "kept": 68,
+     "missing": 16,
+     "near": 9,
+     "untestable": 8
+    },
+    "64": {
+     "different": 15,
+     "kept": 47,
+     "missing": 23,
+     "near": 8,
+     "untestable": 9
+    },
+    "65": {
+     "different": 38,
+     "kept": 108,
+     "missing": 63,
+     "near": 24,
+     "untestable": 29
+    },
+    "66": {
+     "different": 484,
+     "kept": 2764,
+     "missing": 819,
+     "near": 355,
+     "untestable": 368
+    }
+   },
+   "content words linked in the letters": 0.827,
+   "key": "JFA11",
+   "letter verses covered": 1.0,
+   "letters": {
+    "different": 660,
+    "kept": 2907,
+    "missing": 968,
+    "near": 492,
+    "untestable": 557
+   },
+   "name": "Almeida, Portuguese",
+   "names": {
+    "different": 52,
+    "kept": 3668,
+    "missing": 312,
+    "near": 166,
+    "untestable": 428
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.664,
+     128,
+     21
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.849,
+     418,
+     185
+    ],
+    "αποστελλω/πεμπω": [
+     0.614,
+     93,
+     66
+    ],
+    "γεεννα/αδησ": [
+     0.607,
+     9,
+     7
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.971,
+     51,
+     33
+    ],
+    "δουλοσ/διακονοσ": [
+     0.858,
+     115,
+     26
+    ],
+    "εκκλησια/συναγωγη": [
+     0.973,
+     92,
+     45
+    ],
+    "ετεροσ/αλλοσ": [
+     0.559,
+     72,
+     133
+    ],
+    "ζωη/βιοσ": [
+     0.685,
+     120,
+     8
+    ],
+    "θαλασσα/λιμνη": [
+     0.927,
+     48,
+     10
+    ],
+    "θεοσ/κυριοσ": [
+     0.996,
+     1174,
+     638
+    ],
+    "ιερον/ναοσ": [
+     0.503,
+     28,
+     41
+    ],
+    "καινοσ/νεοσ": [
+     0.619,
+     39,
+     22
+    ],
+    "καιροσ/χρονοσ": [
+     0.527,
+     69,
+     45
+    ],
+    "κοσμοσ/αιων": [
+     0.888,
+     168,
+     56
+    ],
+    "κρινω/κατακρινω": [
+     0.731,
+     93,
+     14
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.823,
+     638,
+     8
+    ],
+    "λαοσ/οχλοσ": [
+     0.922,
+     125,
+     116
+    ],
+    "λογοσ/ρημα": [
+     0.62,
+     290,
+     58
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.792,
+     30,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.952,
+     155,
+     63
+    ],
+    "οιδα/γινωσκω": [
+     0.73,
+     248,
+     183
+    ],
+    "παιδιον/τεκνον": [
+     0.914,
+     41,
+     91
+    ],
+    "ποιμαινω/βοσκω": [
+     0.812,
+     8,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.954,
+     133,
+     129
+    ],
+    "σημειον/δυναμισ": [
+     0.86,
+     67,
+     97
+    ],
+    "συ S/συ P": [
+     0.849,
+     811,
+     1451
+    ],
+    "ψυχη/πνευμα": [
+     0.981,
+     87,
+     334
+    ]
+   },
+   "placebo": {
+    "different": 720,
+    "kept": 13,
+    "missing": 185,
+    "near": 67,
+    "untestable": 115
+   },
+   "prefix": 0,
+   "year": 1911
+  },
+  "KJV": {
+   "books": {
+    "40": {
+     "different": 687,
+     "kept": 6711,
+     "missing": 177,
+     "near": 1195,
+     "untestable": 261
+    },
+    "41": {
+     "different": 406,
+     "kept": 3866,
+     "missing": 256,
+     "near": 821,
+     "untestable": 121
+    },
+    "42": {
+     "different": 758,
+     "kept": 6462,
+     "missing": 294,
+     "near": 1423,
+     "untestable": 468
+    },
+    "43": {
+     "different": 439,
+     "kept": 5515,
+     "missing": 167,
+     "near": 937,
+     "untestable": 165
+    },
+    "44": {
+     "different": 1023,
+     "kept": 5529,
+     "missing": 313,
+     "near": 1759,
+     "untestable": 720
+    },
+    "45": {
+     "different": 270,
+     "kept": 2256,
+     "missing": 73,
+     "near": 505,
+     "untestable": 238
+    },
+    "46": {
+     "different": 333,
+     "kept": 2317,
+     "missing": 71,
+     "near": 486,
+     "untestable": 187
+    },
+    "47": {
+     "different": 237,
+     "kept": 1194,
+     "missing": 68,
+     "near": 297,
+     "untestable": 190
+    },
+    "48": {
+     "different": 98,
+     "kept": 763,
+     "missing": 27,
+     "near": 142,
+     "untestable": 70
+    },
+    "49": {
+     "different": 93,
+     "kept": 801,
+     "missing": 33,
+     "near": 144,
+     "untestable": 71
+    },
+    "50": {
+     "different": 96,
+     "kept": 470,
+     "missing": 29,
+     "near": 131,
+     "untestable": 58
+    },
+    "51": {
+     "different": 62,
+     "kept": 513,
+     "missing": 18,
+     "near": 79,
+     "untestable": 64
+    },
+    "52": {
+     "different": 62,
+     "kept": 455,
+     "missing": 22,
+     "near": 96,
+     "untestable": 30
+    },
+    "53": {
+     "different": 33,
+     "kept": 260,
+     "missing": 10,
+     "near": 50,
+     "untestable": 19
+    },
+    "54": {
+     "different": 100,
+     "kept": 550,
+     "missing": 21,
+     "near": 161,
+     "untestable": 106
+    },
+    "55": {
+     "different": 75,
+     "kept": 396,
+     "missing": 14,
+     "near": 99,
+     "untestable": 76
+    },
+    "56": {
+     "different": 48,
+     "kept": 229,
+     "missing": 9,
+     "near": 60,
+     "untestable": 47
+    },
+    "57": {
+     "different": 10,
+     "kept": 104,
+     "missing": 3,
+     "near": 22,
+     "untestable": 14
+    },
+    "58": {
+     "different": 314,
+     "kept": 1525,
+     "missing": 54,
+     "near": 438,
+     "untestable": 233
+    },
+    "59": {
+     "different": 92,
+     "kept": 569,
+     "missing": 21,
+     "near": 140,
+     "untestable": 102
+    },
+    "60": {
+     "different": 82,
+     "kept": 543,
+     "missing": 20,
+     "near": 156,
+     "untestable": 96
+    },
+    "61": {
+     "different": 77,
+     "kept": 330,
+     "missing": 20,
+     "near": 112,
+     "untestable": 70
+    },
+    "62": {
+     "different": 45,
+     "kept": 744,
+     "missing": 15,
+     "near": 117,
+     "untestable": 13
+    },
+    "63": {
+     "different": 4,
+     "kept": 88,
+     "missing": 3,
+     "near": 14,
+     "untestable": 4
+    },
+    "64": {
+     "different": 8,
+     "kept": 60,
+     "missing": 2,
+     "near": 19,
+     "untestable": 13
+    },
+    "65": {
+     "different": 26,
+     "kept": 159,
+     "missing": 13,
+     "near": 41,
+     "untestable": 23
+    },
+    "66": {
+     "different": 301,
+     "kept": 3601,
+     "missing": 186,
+     "near": 515,
+     "untestable": 187
+    }
+   },
+   "content words linked in the letters": 0.976,
+   "key": "KJV",
+   "letter verses covered": 1.0,
+   "letters": {
+    "different": 461,
+    "kept": 3820,
+    "missing": 133,
+    "near": 791,
+    "untestable": 379
+   },
+   "name": "King James, English",
+   "names": {
+    "different": 27,
+    "kept": 3934,
+    "missing": 96,
+    "near": 151,
+    "untestable": 418
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.626,
+     139,
+     25
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.643,
+     539,
+     210
+    ],
+    "αποστελλω/πεμπω": [
+     0.66,
+     129,
+     79
+    ],
+    "γεεννα/αδησ": [
+     0.5,
+     11,
+     10
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.835,
+     60,
+     37
+    ],
+    "δουλοσ/διακονοσ": [
+     0.861,
+     123,
+     29
+    ],
+    "εκκλησια/συναγωγη": [
+     0.982,
+     113,
+     56
+    ],
+    "ετεροσ/αλλοσ": [
+     0.553,
+     95,
+     151
+    ],
+    "ζωη/βιοσ": [
+     0.756,
+     131,
+     10
+    ],
+    "θαλασσα/λιμνη": [
+     0.978,
+     90,
+     10
+    ],
+    "θεοσ/κυριοσ": [
+     0.997,
+     1286,
+     687
+    ],
+    "ιερον/ναοσ": [
+     0.5,
+     29,
+     45
+    ],
+    "καινοσ/νεοσ": [
+     0.707,
+     42,
+     23
+    ],
+    "καιροσ/χρονοσ": [
+     0.59,
+     79,
+     50
+    ],
+    "κοσμοσ/αιων": [
+     0.825,
+     184,
+     96
+    ],
+    "κρινω/κατακρινω": [
+     0.888,
+     112,
+     17
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.706,
+     687,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.762,
+     141,
+     173
+    ],
+    "λογοσ/ρημα": [
+     0.5,
+     324,
+     66
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.632,
+     34,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.997,
+     192,
+     66
+    ],
+    "οιδα/γινωσκω": [
+     0.632,
+     289,
+     217
+    ],
+    "παιδιον/τεκνον": [
+     0.819,
+     49,
+     98
+    ],
+    "ποιμαινω/βοσκω": [
+     0.601,
+     11,
+     9
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.951,
+     66,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.991,
+     146,
+     142
+    ],
+    "σημειον/δυναμισ": [
+     0.929,
+     77,
+     119
+    ],
+    "συ S/συ P": [
+     0.993,
+     1043,
+     1792
+    ],
+    "ψυχη/πνευμα": [
+     0.993,
+     100,
+     375
+    ]
+   },
+   "placebo": {
+    "different": 884,
+    "kept": 20,
+    "missing": 27,
+    "near": 104,
+    "untestable": 65
+   },
+   "prefix": 0,
+   "year": 1611
+  },
+  "LSG": {
+   "books": {
+    "40": {
+     "different": 1850,
+     "kept": 4389,
+     "missing": 1387,
+     "near": 936,
+     "untestable": 469
+    },
+    "41": {
+     "different": 987,
+     "kept": 2635,
+     "missing": 1014,
+     "near": 581,
+     "untestable": 247
+    },
+    "42": {
+     "different": 1684,
+     "kept": 4348,
+     "missing": 1539,
+     "near": 1144,
+     "untestable": 686
+    },
+    "43": {
+     "different": 1309,
+     "kept": 3655,
+     "missing": 1174,
+     "near": 775,
+     "untestable": 310
+    },
+    "44": {
+     "different": 1913,
+     "kept": 3538,
+     "missing": 1617,
+     "near": 1240,
+     "untestable": 1036
+    },
+    "45": {
+     "different": 703,
+     "kept": 1357,
+     "missing": 600,
+     "near": 353,
+     "untestable": 329
+    },
+    "46": {
+     "different": 793,
+     "kept": 1290,
+     "missing": 648,
+     "near": 366,
+     "untestable": 297
+    },
+    "47": {
+     "different": 500,
+     "kept": 614,
+     "missing": 388,
+     "near": 243,
+     "untestable": 231
+    },
+    "48": {
+     "different": 224,
+     "kept": 447,
+     "missing": 201,
+     "near": 127,
+     "untestable": 101
+    },
+    "49": {
+     "different": 256,
+     "kept": 496,
+     "missing": 192,
+     "near": 100,
+     "untestable": 98
+    },
+    "50": {
+     "different": 311,
+     "kept": 168,
+     "missing": 159,
+     "near": 77,
+     "untestable": 69
+    },
+    "51": {
+     "different": 133,
+     "kept": 346,
+     "missing": 105,
+     "near": 83,
+     "untestable": 69
+    },
+    "52": {
+     "different": 127,
+     "kept": 289,
+     "missing": 106,
+     "near": 83,
+     "untestable": 60
+    },
+    "53": {
+     "different": 94,
+     "kept": 148,
+     "missing": 70,
+     "near": 26,
+     "untestable": 34
+    },
+    "54": {
+     "different": 225,
+     "kept": 315,
+     "missing": 187,
+     "near": 98,
+     "untestable": 113
+    },
+    "55": {
+     "different": 152,
+     "kept": 206,
+     "missing": 140,
+     "near": 68,
+     "untestable": 94
+    },
+    "56": {
+     "different": 126,
+     "kept": 98,
+     "missing": 62,
+     "near": 54,
+     "untestable": 53
+    },
+    "57": {
+     "different": 37,
+     "kept": 57,
+     "missing": 37,
+     "near": 14,
+     "untestable": 8
+    },
+    "58": {
+     "different": 646,
+     "kept": 840,
+     "missing": 451,
+     "near": 312,
+     "untestable": 315
+    },
+    "59": {
+     "different": 207,
+     "kept": 323,
+     "missing": 161,
+     "near": 114,
+     "untestable": 119
+    },
+    "60": {
+     "different": 190,
+     "kept": 321,
+     "missing": 172,
+     "near": 101,
+     "untestable": 113
+    },
+    "61": {
+     "different": 147,
+     "kept": 180,
+     "missing": 105,
+     "near": 75,
+     "untestable": 102
+    },
+    "62": {
+     "different": 175,
+     "kept": 515,
+     "missing": 118,
+     "near": 90,
+     "untestable": 36
+    },
+    "63": {
+     "different": 23,
+     "kept": 53,
+     "missing": 19,
+     "near": 11,
+     "untestable": 7
+    },
+    "64": {
+     "different": 22,
+     "kept": 36,
+     "missing": 21,
+     "near": 11,
+     "untestable": 12
+    },
+    "65": {
+     "different": 64,
+     "kept": 72,
+     "missing": 56,
+     "near": 29,
+     "untestable": 41
+    },
+    "66": {
+     "different": 946,
+     "kept": 2385,
+     "missing": 725,
+     "near": 412,
+     "untestable": 322
+    }
+   },
+   "content words linked in the letters": 0.822,
+   "key": "LSG",
+   "letter verses covered": 1.0,
+   "letters": {
+    "different": 1183,
+    "kept": 2300,
+    "missing": 993,
+    "near": 580,
+    "untestable": 528
+   },
+   "name": "Segond, French",
+   "names": {
+    "different": 418,
+    "kept": 2700,
+    "missing": 973,
+    "near": 130,
+    "untestable": 398
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.655,
+     113,
+     21
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.631,
+     478,
+     178
+    ],
+    "αποστελλω/πεμπω": [
+     0.683,
+     108,
+     59
+    ],
+    "γεεννα/αδησ": [
+     0.95,
+     7,
+     10
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.971,
+     51,
+     30
+    ],
+    "δουλοσ/διακονοσ": [
+     0.787,
+     113,
+     24
+    ],
+    "εκκλησια/συναγωγη": [
+     0.916,
+     102,
+     50
+    ],
+    "ετεροσ/αλλοσ": [
+     0.586,
+     86,
+     135
+    ],
+    "ζωη/βιοσ": [
+     0.739,
+     121,
+     7
+    ],
+    "θαλασσα/λιμνη": [
+     0.917,
+     72,
+     8
+    ],
+    "θεοσ/κυριοσ": [
+     0.921,
+     1084,
+     630
+    ],
+    "ιερον/ναοσ": [
+     0.5,
+     25,
+     42
+    ],
+    "καινοσ/νεοσ": [
+     0.556,
+     36,
+     23
+    ],
+    "καιροσ/χρονοσ": [
+     0.599,
+     67,
+     37
+    ],
+    "κοσμοσ/αιων": [
+     0.884,
+     151,
+     87
+    ],
+    "κρινω/κατακρινω": [
+     0.737,
+     94,
+     15
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.766,
+     630,
+     8
+    ],
+    "λαοσ/οχλοσ": [
+     0.916,
+     125,
+     156
+    ],
+    "λογοσ/ρημα": [
+     0.626,
+     288,
+     62
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.737,
+     19,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.888,
+     170,
+     59
+    ],
+    "οιδα/γινωσκω": [
+     0.691,
+     265,
+     191
+    ],
+    "παιδιον/τεκνον": [
+     0.655,
+     47,
+     82
+    ],
+    "ποιμαινω/βοσκω": [
+     0.775,
+     10,
+     7
+    ],
+    "σαρξ/σωμα": [
+     0.891,
+     121,
+     127
+    ],
+    "σημειον/δυναμισ": [
+     0.727,
+     72,
+     103
+    ],
+    "συ S/συ P": [
+     0.885,
+     796,
+     1603
+    ],
+    "ψυχη/πνευμα": [
+     0.887,
+     86,
+     269
+    ]
+   },
+   "placebo": {
+    "different": 725,
+    "kept": 7,
+    "missing": 201,
+    "near": 84,
+    "untestable": 83
+   },
+   "prefix": 0,
+   "year": 1910
+  },
+  "OCS": {
+   "books": {
+    "40": {
+     "different": 365,
+     "kept": 6275,
+     "missing": 67,
+     "near": 688,
+     "untestable": 380
+    },
+    "41": {
+     "different": 277,
+     "kept": 4309,
+     "missing": 65,
+     "near": 442,
+     "untestable": 260
+    },
+    "42": {
+     "different": 481,
+     "kept": 6855,
+     "missing": 71,
+     "near": 887,
+     "untestable": 914
+    },
+    "43": {
+     "different": 240,
+     "kept": 5566,
+     "missing": 83,
+     "near": 548,
+     "untestable": 259
+    }
+   },
+   "content words linked in the letters": 0.0,
+   "key": "OCS",
+   "letter verses covered": 0.0,
+   "letters": {
+    "different": 0,
+    "kept": 0,
+    "missing": 0,
+    "near": 0,
+    "untestable": 0
+   },
+   "name": "Old Church Slavonic",
+   "names": {
+    "different": 7,
+    "kept": 1595,
+    "missing": 22,
+    "near": 25,
+    "untestable": 151
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.751,
+     62,
+     18
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.984,
+     315,
+     44
+    ],
+    "αποστελλω/πεμπω": [
+     0.812,
+     91,
+     45
+    ],
+    "δαιμονιον/διαβολοσ": [
+     1.0,
+     53,
+     10
+    ],
+    "δουλοσ/διακονοσ": [
+     1.0,
+     70,
+     8
+    ],
+    "ετεροσ/αλλοσ": [
+     0.662,
+     44,
+     88
+    ],
+    "ζωη/βιοσ": [
+     0.97,
+     50,
+     6
+    ],
+    "θαλασσα/λιμνη": [
+     0.978,
+     45,
+     5
+    ],
+    "θεοσ/κυριοσ": [
+     0.993,
+     283,
+     240
+    ],
+    "ιερον/ναοσ": [
+     0.681,
+     42,
+     19
+    ],
+    "καινοσ/νεοσ": [
+     0.764,
+     14,
+     10
+    ],
+    "καιροσ/χρονοσ": [
+     0.751,
+     30,
+     14
+    ],
+    "κοσμοσ/αιων": [
+     1.0,
+     84,
+     32
+    ],
+    "κρινω/κατακρινω": [
+     0.903,
+     31,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.997,
+     50,
+     144
+    ],
+    "λογοσ/ρημα": [
+     0.982,
+     122,
+     36
+    ],
+    "νομοσ/εντολη": [
+     0.992,
+     30,
+     25
+    ],
+    "παιδιον/τεκνον": [
+     0.973,
+     37,
+     37
+    ],
+    "σαρξ/σωμα": [
+     1.0,
+     22,
+     36
+    ],
+    "σημειον/δυναμισ": [
+     0.99,
+     48,
+     37
+    ],
+    "ψυχη/πνευμα": [
+     0.995,
+     47,
+     96
+    ]
+   },
+   "placebo": {
+    "different": 4345,
+    "kept": 97,
+    "missing": 53,
+    "near": 415,
+    "untestable": 440
+   },
+   "prefix": 0,
+   "year": 1000
+  },
+  "OHCB": {
+   "books": {
+    "40": {
+     "different": 1239,
+     "kept": 5287,
+     "missing": 716,
+     "near": 1391,
+     "untestable": 398
+    },
+    "41": {
+     "different": 835,
+     "kept": 3225,
+     "missing": 301,
+     "near": 946,
+     "untestable": 163
+    },
+    "42": {
+     "different": 1514,
+     "kept": 5166,
+     "missing": 401,
+     "near": 1746,
+     "untestable": 578
+    },
+    "43": {
+     "different": 809,
+     "kept": 4595,
+     "missing": 431,
+     "near": 1141,
+     "untestable": 247
+    },
+    "44": {
+     "different": 1629,
+     "kept": 4579,
+     "missing": 586,
+     "near": 1808,
+     "untestable": 742
+    },
+    "45": {
+     "different": 544,
+     "kept": 1759,
+     "missing": 172,
+     "near": 616,
+     "untestable": 246
+    },
+    "46": {
+     "different": 581,
+     "kept": 1752,
+     "missing": 230,
+     "near": 622,
+     "untestable": 207
+    },
+    "47": {
+     "different": 393,
+     "kept": 872,
+     "missing": 135,
+     "near": 397,
+     "untestable": 189
+    },
+    "48": {
+     "different": 171,
+     "kept": 570,
+     "missing": 100,
+     "near": 187,
+     "untestable": 72
+    },
+    "49": {
+     "different": 229,
+     "kept": 573,
+     "missing": 59,
+     "near": 207,
+     "untestable": 74
+    },
+    "50": {
+     "different": 140,
+     "kept": 345,
+     "missing": 69,
+     "near": 163,
+     "untestable": 67
+    },
+    "51": {
+     "different": 134,
+     "kept": 363,
+     "missing": 37,
+     "near": 144,
+     "untestable": 58
+    },
+    "52": {
+     "different": 108,
+     "kept": 353,
+     "missing": 74,
+     "near": 94,
+     "untestable": 36
+    },
+    "53": {
+     "different": 65,
+     "kept": 196,
+     "missing": 25,
+     "near": 69,
+     "untestable": 17
+    },
+    "54": {
+     "different": 218,
+     "kept": 397,
+     "missing": 46,
+     "near": 180,
+     "untestable": 97
+    },
+    "55": {
+     "different": 124,
+     "kept": 307,
+     "missing": 22,
+     "near": 127,
+     "untestable": 80
+    },
+    "56": {
+     "different": 85,
+     "kept": 161,
+     "missing": 22,
+     "near": 78,
+     "untestable": 47
+    },
+    "57": {
+     "different": 24,
+     "kept": 85,
+     "missing": 9,
+     "near": 25,
+     "untestable": 10
+    },
+    "58": {
+     "different": 497,
+     "kept": 1112,
+     "missing": 153,
+     "near": 565,
+     "untestable": 237
+    },
+    "59": {
+     "different": 173,
+     "kept": 393,
+     "missing": 57,
+     "near": 200,
+     "untestable": 101
+    },
+    "60": {
+     "different": 163,
+     "kept": 414,
+     "missing": 46,
+     "near": 196,
+     "untestable": 78
+    },
+    "61": {
+     "different": 120,
+     "kept": 234,
+     "missing": 40,
+     "near": 140,
+     "untestable": 75
+    },
+    "62": {
+     "different": 84,
+     "kept": 624,
+     "missing": 31,
+     "near": 182,
+     "untestable": 13
+    },
+    "63": {
+     "different": 12,
+     "kept": 61,
+     "missing": 8,
+     "near": 28,
+     "untestable": 4
+    },
+    "64": {
+     "different": 20,
+     "kept": 45,
+     "missing": 14,
+     "near": 18,
+     "untestable": 11
+    },
+    "65": {
+     "different": 50,
+     "kept": 103,
+     "missing": 42,
+     "near": 41,
+     "untestable": 26
+    },
+    "66": {
+     "different": 573,
+     "kept": 2900,
+     "missing": 254,
+     "near": 729,
+     "untestable": 337
+    }
+   },
+   "content words linked in the letters": 0.941,
+   "key": "OHCB",
+   "letter verses covered": 0.999,
+   "letters": {
+    "different": 944,
+    "kept": 2902,
+    "missing": 331,
+    "near": 1010,
+    "untestable": 392
+   },
+   "name": "Contemporary, Hausa",
+   "names": {
+    "different": 31,
+    "kept": 3948,
+    "missing": 26,
+    "near": 222,
+    "untestable": 397
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.648,
+     140,
+     25
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.765,
+     535,
+     200
+    ],
+    "αποστελλω/πεμπω": [
+     0.557,
+     127,
+     78
+    ],
+    "γεεννα/αδησ": [
+     0.868,
+     12,
+     9
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.984,
+     63,
+     36
+    ],
+    "δουλοσ/διακονοσ": [
+     0.78,
+     126,
+     29
+    ],
+    "εκκλησια/συναγωγη": [
+     0.987,
+     114,
+     56
+    ],
+    "ετεροσ/αλλοσ": [
+     0.569,
+     95,
+     152
+    ],
+    "ζωη/βιοσ": [
+     0.865,
+     133,
+     10
+    ],
+    "θαλασσα/λιμνη": [
+     0.85,
+     90,
+     11
+    ],
+    "θεοσ/κυριοσ": [
+     0.996,
+     1300,
+     708
+    ],
+    "ιερον/ναοσ": [
+     0.766,
+     28,
+     44
+    ],
+    "καινοσ/νεοσ": [
+     0.773,
+     42,
+     23
+    ],
+    "καιροσ/χρονοσ": [
+     0.711,
+     81,
+     47
+    ],
+    "κοσμοσ/αιων": [
+     0.951,
+     183,
+     112
+    ],
+    "κρινω/κατακρινω": [
+     0.734,
+     109,
+     17
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.929,
+     708,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.878,
+     141,
+     171
+    ],
+    "λογοσ/ρημα": [
+     0.556,
+     320,
+     64
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.985,
+     34,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.912,
+     192,
+     65
+    ],
+    "οιδα/γινωσκω": [
+     0.584,
+     291,
+     217
+    ],
+    "παιδιον/τεκνον": [
+     0.709,
+     50,
+     38
+    ],
+    "ποιμαινω/βοσκω": [
+     0.5,
+     11,
+     9
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.924,
+     66,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.787,
+     141,
+     137
+    ],
+    "σημειον/δυναμισ": [
+     0.892,
+     75,
+     119
+    ],
+    "ψυχη/πνευμα": [
+     0.976,
+     88,
+     373
+    ]
+   },
+   "placebo": {
+    "different": 844,
+    "kept": 17,
+    "missing": 100,
+    "near": 84,
+    "untestable": 55
+   },
+   "prefix": 0,
+   "year": 2020
+  },
+  "ONAV": {
+   "books": {
+    "40": {
+     "different": 980,
+     "kept": 5593,
+     "missing": 248,
+     "near": 1015,
+     "untestable": 1195
+    },
+    "41": {
+     "different": 628,
+     "kept": 3445,
+     "missing": 168,
+     "near": 689,
+     "untestable": 540
+    },
+    "42": {
+     "different": 1046,
+     "kept": 5461,
+     "missing": 205,
+     "near": 1201,
+     "untestable": 1492
+    },
+    "43": {
+     "different": 885,
+     "kept": 4220,
+     "missing": 323,
+     "near": 890,
+     "untestable": 905
+    },
+    "44": {
+     "different": 1739,
+     "kept": 4095,
+     "missing": 438,
+     "near": 1331,
+     "untestable": 1734
+    },
+    "45": {
+     "different": 478,
+     "kept": 1776,
+     "missing": 71,
+     "near": 411,
+     "untestable": 606
+    },
+    "46": {
+     "different": 558,
+     "kept": 1683,
+     "missing": 96,
+     "near": 433,
+     "untestable": 624
+    },
+    "47": {
+     "different": 344,
+     "kept": 918,
+     "missing": 33,
+     "near": 271,
+     "untestable": 410
+    },
+    "48": {
+     "different": 161,
+     "kept": 591,
+     "missing": 27,
+     "near": 151,
+     "untestable": 170
+    },
+    "49": {
+     "different": 147,
+     "kept": 664,
+     "missing": 29,
+     "near": 110,
+     "untestable": 192
+    },
+    "50": {
+     "different": 135,
+     "kept": 379,
+     "missing": 21,
+     "near": 98,
+     "untestable": 151
+    },
+    "51": {
+     "different": 97,
+     "kept": 407,
+     "missing": 17,
+     "near": 76,
+     "untestable": 139
+    },
+    "52": {
+     "different": 90,
+     "kept": 385,
+     "missing": 13,
+     "near": 83,
+     "untestable": 94
+    },
+    "53": {
+     "different": 52,
+     "kept": 221,
+     "missing": 3,
+     "near": 35,
+     "untestable": 61
+    },
+    "54": {
+     "different": 168,
+     "kept": 416,
+     "missing": 17,
+     "near": 124,
+     "untestable": 213
+    },
+    "55": {
+     "different": 109,
+     "kept": 286,
+     "missing": 8,
+     "near": 92,
+     "untestable": 165
+    },
+    "56": {
+     "different": 65,
+     "kept": 175,
+     "missing": 7,
+     "near": 47,
+     "untestable": 99
+    },
+    "57": {
+     "different": 27,
+     "kept": 75,
+     "missing": 1,
+     "near": 16,
+     "untestable": 34
+    },
+    "58": {
+     "different": 584,
+     "kept": 1069,
+     "missing": 68,
+     "near": 396,
+     "untestable": 447
+    },
+    "59": {
+     "different": 194,
+     "kept": 354,
+     "missing": 28,
+     "near": 135,
+     "untestable": 213
+    },
+    "60": {
+     "different": 186,
+     "kept": 389,
+     "missing": 14,
+     "near": 110,
+     "untestable": 198
+    },
+    "61": {
+     "different": 132,
+     "kept": 246,
+     "missing": 11,
+     "near": 83,
+     "untestable": 137
+    },
+    "62": {
+     "different": 130,
+     "kept": 569,
+     "missing": 63,
+     "near": 105,
+     "untestable": 67
+    },
+    "63": {
+     "different": 11,
+     "kept": 67,
+     "missing": 5,
+     "near": 17,
+     "untestable": 13
+    },
+    "64": {
+     "different": 23,
+     "kept": 52,
+     "missing": 1,
+     "near": 14,
+     "untestable": 18
+    },
+    "65": {
+     "different": 64,
+     "kept": 106,
+     "missing": 7,
+     "near": 29,
+     "untestable": 56
+    },
+    "66": {
+     "different": 514,
+     "kept": 2634,
+     "missing": 208,
+     "near": 481,
+     "untestable": 953
+    }
+   },
+   "content words linked in the letters": 0.977,
+   "key": "ONAV",
+   "letter verses covered": 1.0,
+   "letters": {
+    "different": 786,
+    "kept": 3031,
+    "missing": 127,
+    "near": 672,
+    "untestable": 968
+   },
+   "name": "New Arabic",
+   "names": {
+    "different": 108,
+    "kept": 3657,
+    "missing": 90,
+    "near": 229,
+    "untestable": 538
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.567,
+     143,
+     25
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.862,
+     530,
+     182
+    ],
+    "αποστελλω/πεμπω": [
+     0.613,
+     131,
+     79
+    ],
+    "γεεννα/αδησ": [
+     0.929,
+     12,
+     10
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.944,
+     62,
+     36
+    ],
+    "δουλοσ/διακονοσ": [
+     0.919,
+     126,
+     29
+    ],
+    "εκκλησια/συναγωγη": [
+     0.949,
+     114,
+     55
+    ],
+    "ετεροσ/αλλοσ": [
+     0.536,
+     93,
+     147
+    ],
+    "ζωη/βιοσ": [
+     0.724,
+     135,
+     10
+    ],
+    "θαλασσα/λιμνη": [
+     0.761,
+     89,
+     10
+    ],
+    "θεοσ/κυριοσ": [
+     0.987,
+     1294,
+     706
+    ],
+    "ιερον/ναοσ": [
+     0.693,
+     28,
+     44
+    ],
+    "καινοσ/νεοσ": [
+     0.838,
+     42,
+     23
+    ],
+    "καιροσ/χρονοσ": [
+     0.682,
+     85,
+     47
+    ],
+    "κοσμοσ/αιων": [
+     0.925,
+     184,
+     121
+    ],
+    "κρινω/κατακρινω": [
+     0.52,
+     114,
+     17
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.795,
+     706,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.925,
+     142,
+     171
+    ],
+    "λογοσ/ρημα": [
+     0.573,
+     327,
+     62
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.618,
+     34,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.937,
+     193,
+     65
+    ],
+    "οιδα/γινωσκω": [
+     0.682,
+     292,
+     218
+    ],
+    "παιδιον/τεκνον": [
+     0.752,
+     51,
+     99
+    ],
+    "ποιμαινω/βοσκω": [
+     0.52,
+     11,
+     9
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.845,
+     66,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.678,
+     141,
+     140
+    ],
+    "σημειον/δυναμισ": [
+     0.856,
+     77,
+     119
+    ],
+    "συ S/συ P": [
+     0.885,
+     1023,
+     1736
+    ],
+    "ψυχη/πνευμα": [
+     0.951,
+     98,
+     373
+    ]
+   },
+   "placebo": {
+    "different": 838,
+    "kept": 9,
+    "missing": 27,
+    "near": 68,
+    "untestable": 158
+   },
+   "prefix": 0,
+   "year": 2012
+  },
+  "RUSSYN": {
+   "books": {
+    "40": {
+     "different": 2687,
+     "kept": 1981,
+     "missing": 2976,
+     "near": 577,
+     "untestable": 807
+    },
+    "41": {
+     "different": 1626,
+     "kept": 1122,
+     "missing": 1947,
+     "near": 381,
+     "untestable": 388
+    },
+    "42": {
+     "different": 2762,
+     "kept": 1728,
+     "missing": 3117,
+     "near": 745,
+     "untestable": 976
+    },
+    "43": {
+     "different": 2088,
+     "kept": 1710,
+     "missing": 2393,
+     "near": 528,
+     "untestable": 504
+    },
+    "44": {
+     "different": 2956,
+     "kept": 1143,
+     "missing": 3268,
+     "near": 698,
+     "untestable": 1275
+    },
+    "45": {
+     "different": 1055,
+     "kept": 475,
+     "missing": 1158,
+     "near": 214,
+     "untestable": 427
+    },
+    "46": {
+     "different": 1021,
+     "kept": 493,
+     "missing": 1208,
+     "near": 246,
+     "untestable": 422
+    },
+    "47": {
+     "different": 592,
+     "kept": 214,
+     "missing": 684,
+     "near": 142,
+     "untestable": 346
+    },
+    "48": {
+     "different": 336,
+     "kept": 147,
+     "missing": 413,
+     "near": 73,
+     "untestable": 131
+    },
+    "49": {
+     "different": 332,
+     "kept": 200,
+     "missing": 377,
+     "near": 66,
+     "untestable": 167
+    },
+    "50": {
+     "different": 242,
+     "kept": 123,
+     "missing": 271,
+     "near": 48,
+     "untestable": 100
+    },
+    "51": {
+     "different": 230,
+     "kept": 99,
+     "missing": 268,
+     "near": 38,
+     "untestable": 101
+    },
+    "52": {
+     "different": 206,
+     "kept": 125,
+     "missing": 218,
+     "near": 41,
+     "untestable": 75
+    },
+    "53": {
+     "different": 127,
+     "kept": 74,
+     "missing": 101,
+     "near": 33,
+     "untestable": 37
+    },
+    "54": {
+     "different": 268,
+     "kept": 108,
+     "missing": 315,
+     "near": 55,
+     "untestable": 192
+    },
+    "55": {
+     "different": 166,
+     "kept": 95,
+     "missing": 222,
+     "near": 51,
+     "untestable": 120
+    },
+    "56": {
+     "different": 108,
+     "kept": 50,
+     "missing": 151,
+     "near": 11,
+     "untestable": 73
+    },
+    "57": {
+     "different": 49,
+     "kept": 31,
+     "missing": 46,
+     "near": 8,
+     "untestable": 14
+    },
+    "58": {
+     "different": 752,
+     "kept": 303,
+     "missing": 907,
+     "near": 137,
+     "untestable": 465
+    },
+    "59": {
+     "different": 243,
+     "kept": 95,
+     "missing": 350,
+     "near": 66,
+     "untestable": 170
+    },
+    "60": {
+     "different": 283,
+     "kept": 89,
+     "missing": 337,
+     "near": 40,
+     "untestable": 148
+    },
+    "61": {
+     "different": 176,
+     "kept": 62,
+     "missing": 213,
+     "near": 37,
+     "untestable": 121
+    },
+    "62": {
+     "different": 342,
+     "kept": 139,
+     "missing": 343,
+     "near": 67,
+     "untestable": 43
+    },
+    "63": {
+     "different": 34,
+     "kept": 17,
+     "missing": 41,
+     "near": 8,
+     "untestable": 13
+    },
+    "64": {
+     "different": 31,
+     "kept": 26,
+     "missing": 37,
+     "near": 3,
+     "untestable": 11
+    },
+    "65": {
+     "different": 66,
+     "kept": 16,
+     "missing": 121,
+     "near": 10,
+     "untestable": 49
+    },
+    "66": {
+     "different": 1573,
+     "kept": 748,
+     "missing": 1586,
+     "near": 277,
+     "untestable": 606
+    }
+   },
+   "content words linked in the letters": 0.65,
+   "key": "RUSSYN",
+   "letter verses covered": 0.997,
+   "letters": {
+    "different": 1723,
+    "kept": 822,
+    "missing": 1948,
+    "near": 353,
+    "untestable": 725
+   },
+   "name": "Synodal, Russian",
+   "names": {
+    "different": 1363,
+    "kept": 1005,
+    "missing": 1425,
+    "near": 142,
+    "untestable": 608
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.588,
+     96,
+     19
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.643,
+     364,
+     148
+    ],
+    "αποστελλω/πεμπω": [
+     0.6,
+     87,
+     60
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.611,
+     42,
+     25
+    ],
+    "δουλοσ/διακονοσ": [
+     0.643,
+     96,
+     16
+    ],
+    "εκκλησια/συναγωγη": [
+     0.701,
+     75,
+     43
+    ],
+    "ετεροσ/αλλοσ": [
+     0.537,
+     61,
+     116
+    ],
+    "ζωη/βιοσ": [
+     0.622,
+     64,
+     6
+    ],
+    "θαλασσα/λιμνη": [
+     0.567,
+     52,
+     5
+    ],
+    "θεοσ/κυριοσ": [
+     0.712,
+     765,
+     482
+    ],
+    "ιερον/ναοσ": [
+     0.661,
+     24,
+     35
+    ],
+    "καινοσ/νεοσ": [
+     0.653,
+     26,
+     21
+    ],
+    "καιροσ/χρονοσ": [
+     0.594,
+     54,
+     37
+    ],
+    "κοσμοσ/αιων": [
+     0.72,
+     110,
+     65
+    ],
+    "κρινω/κατακρινω": [
+     0.586,
+     81,
+     10
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.621,
+     482,
+     6
+    ],
+    "λαοσ/οχλοσ": [
+     0.57,
+     92,
+     125
+    ],
+    "λογοσ/ρημα": [
+     0.605,
+     238,
+     49
+    ],
+    "νομοσ/εντολη": [
+     0.735,
+     114,
+     46
+    ],
+    "οιδα/γινωσκω": [
+     0.564,
+     198,
+     156
+    ],
+    "παιδιον/τεκνον": [
+     0.5,
+     37,
+     65
+    ],
+    "ποιμαινω/βοσκω": [
+     0.75,
+     8,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.684,
+     91,
+     88
+    ],
+    "σημειον/δυναμισ": [
+     0.62,
+     54,
+     71
+    ],
+    "συ S/συ P": [
+     0.741,
+     687,
+     1203
+    ],
+    "ψυχη/πνευμα": [
+     0.744,
+     70,
+     236
+    ]
+   },
+   "placebo": {
+    "different": 516,
+    "kept": 6,
+    "missing": 413,
+    "near": 47,
+    "untestable": 118
+   },
+   "prefix": 0,
+   "year": 1876
+  },
+  "RV09": {
+   "books": {
+    "40": {
+     "different": 681,
+     "kept": 6199,
+     "missing": 414,
+     "near": 1046,
+     "untestable": 691
+    },
+    "41": {
+     "different": 424,
+     "kept": 3587,
+     "missing": 406,
+     "near": 730,
+     "untestable": 323
+    },
+    "42": {
+     "different": 852,
+     "kept": 5847,
+     "missing": 580,
+     "near": 1211,
+     "untestable": 915
+    },
+    "43": {
+     "different": 390,
+     "kept": 5216,
+     "missing": 376,
+     "near": 762,
+     "untestable": 479
+    },
+    "44": {
+     "different": 918,
+     "kept": 5234,
+     "missing": 608,
+     "near": 1429,
+     "untestable": 1155
+    },
+    "45": {
+     "different": 273,
+     "kept": 2148,
+     "missing": 160,
+     "near": 384,
+     "untestable": 377
+    },
+    "46": {
+     "different": 308,
+     "kept": 2118,
+     "missing": 198,
+     "near": 407,
+     "untestable": 363
+    },
+    "47": {
+     "different": 242,
+     "kept": 1087,
+     "missing": 98,
+     "near": 261,
+     "untestable": 298
+    },
+    "48": {
+     "different": 117,
+     "kept": 691,
+     "missing": 57,
+     "near": 132,
+     "untestable": 103
+    },
+    "49": {
+     "different": 93,
+     "kept": 771,
+     "missing": 60,
+     "near": 94,
+     "untestable": 124
+    },
+    "50": {
+     "different": 86,
+     "kept": 438,
+     "missing": 47,
+     "near": 110,
+     "untestable": 103
+    },
+    "51": {
+     "different": 67,
+     "kept": 475,
+     "missing": 35,
+     "near": 75,
+     "untestable": 84
+    },
+    "52": {
+     "different": 73,
+     "kept": 426,
+     "missing": 36,
+     "near": 61,
+     "untestable": 69
+    },
+    "53": {
+     "different": 25,
+     "kept": 242,
+     "missing": 21,
+     "near": 48,
+     "untestable": 36
+    },
+    "54": {
+     "different": 113,
+     "kept": 491,
+     "missing": 46,
+     "near": 135,
+     "untestable": 153
+    },
+    "55": {
+     "different": 62,
+     "kept": 360,
+     "missing": 32,
+     "near": 95,
+     "untestable": 111
+    },
+    "56": {
+     "different": 43,
+     "kept": 205,
+     "missing": 17,
+     "near": 57,
+     "untestable": 71
+    },
+    "57": {
+     "different": 9,
+     "kept": 94,
+     "missing": 9,
+     "near": 21,
+     "untestable": 20
+    },
+    "58": {
+     "different": 286,
+     "kept": 1433,
+     "missing": 123,
+     "near": 350,
+     "untestable": 372
+    },
+    "59": {
+     "different": 93,
+     "kept": 533,
+     "missing": 30,
+     "near": 121,
+     "untestable": 147
+    },
+    "60": {
+     "different": 108,
+     "kept": 489,
+     "missing": 48,
+     "near": 107,
+     "untestable": 145
+    },
+    "61": {
+     "different": 83,
+     "kept": 298,
+     "missing": 35,
+     "near": 98,
+     "untestable": 95
+    },
+    "62": {
+     "different": 51,
+     "kept": 716,
+     "missing": 49,
+     "near": 89,
+     "untestable": 29
+    },
+    "63": {
+     "different": 5,
+     "kept": 79,
+     "missing": 6,
+     "near": 11,
+     "untestable": 12
+    },
+    "64": {
+     "different": 12,
+     "kept": 60,
+     "missing": 8,
+     "near": 11,
+     "untestable": 17
+    },
+    "65": {
+     "different": 37,
+     "kept": 128,
+     "missing": 22,
+     "near": 35,
+     "untestable": 40
+    },
+    "66": {
+     "different": 383,
+     "kept": 3286,
+     "missing": 310,
+     "near": 466,
+     "untestable": 345
+    }
+   },
+   "content words linked in the letters": 0.95,
+   "key": "RV09",
+   "letter verses covered": 1.0,
+   "letters": {
+    "different": 483,
+    "kept": 3610,
+    "missing": 277,
+    "near": 610,
+    "untestable": 604
+   },
+   "name": "Reina-Valera, Spanish",
+   "names": {
+    "different": 23,
+    "kept": 3728,
+    "missing": 265,
+    "near": 191,
+    "untestable": 419
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.711,
+     140,
+     25
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.839,
+     449,
+     209
+    ],
+    "αποστελλω/πεμπω": [
+     0.628,
+     128,
+     79
+    ],
+    "γεεννα/αδησ": [
+     0.528,
+     12,
+     9
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.992,
+     60,
+     37
+    ],
+    "δουλοσ/διακονοσ": [
+     0.947,
+     126,
+     29
+    ],
+    "εκκλησια/συναγωγη": [
+     0.969,
+     112,
+     56
+    ],
+    "ετεροσ/αλλοσ": [
+     0.581,
+     92,
+     144
+    ],
+    "ζωη/βιοσ": [
+     0.846,
+     133,
+     10
+    ],
+    "θαλασσα/λιμνη": [
+     1.0,
+     90,
+     10
+    ],
+    "θεοσ/κυριοσ": [
+     0.994,
+     1250,
+     695
+    ],
+    "ιερον/ναοσ": [
+     0.509,
+     29,
+     44
+    ],
+    "καινοσ/νεοσ": [
+     0.703,
+     42,
+     23
+    ],
+    "καιροσ/χρονοσ": [
+     0.5,
+     81,
+     46
+    ],
+    "κοσμοσ/αιων": [
+     0.974,
+     185,
+     73
+    ],
+    "κρινω/κατακρινω": [
+     0.783,
+     110,
+     17
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.763,
+     695,
+     9
+    ],
+    "λαοσ/οχλοσ": [
+     0.929,
+     141,
+     168
+    ],
+    "λογοσ/ρημα": [
+     0.647,
+     320,
+     65
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.742,
+     33,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.995,
+     191,
+     65
+    ],
+    "οιδα/γινωσκω": [
+     0.766,
+     284,
+     216
+    ],
+    "παιδιον/τεκνον": [
+     0.949,
+     49,
+     98
+    ],
+    "ποιμαινω/βοσκω": [
+     0.545,
+     11,
+     9
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.932,
+     66,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.984,
+     143,
+     142
+    ],
+    "σημειον/δυναμισ": [
+     0.952,
+     77,
+     115
+    ],
+    "συ S/συ P": [
+     0.877,
+     953,
+     1697
+    ],
+    "ψυχη/πνευμα": [
+     0.992,
+     98,
+     371
+    ]
+   },
+   "placebo": {
+    "different": 845,
+    "kept": 13,
+    "missing": 57,
+    "near": 75,
+    "untestable": 110
+   },
+   "prefix": 0,
+   "year": 1909
+  },
+  "VULG": {
+   "books": {
+    "40": {
+     "different": 393,
+     "kept": 7257,
+     "missing": 179,
+     "near": 704,
+     "untestable": 283
+    },
+    "41": {
+     "different": 312,
+     "kept": 4003,
+     "missing": 426,
+     "near": 431,
+     "untestable": 142
+    },
+    "42": {
+     "different": 502,
+     "kept": 7072,
+     "missing": 288,
+     "near": 838,
+     "untestable": 508
+    },
+    "43": {
+     "different": 240,
+     "kept": 5833,
+     "missing": 322,
+     "near": 482,
+     "untestable": 165
+    },
+    "44": {
+     "different": 578,
+     "kept": 5499,
+     "missing": 733,
+     "near": 898,
+     "untestable": 622
+    },
+    "45": {
+     "different": 131,
+     "kept": 1754,
+     "missing": 303,
+     "near": 216,
+     "untestable": 162
+    },
+    "46": {
+     "different": 159,
+     "kept": 2155,
+     "missing": 208,
+     "near": 237,
+     "untestable": 155
+    },
+    "47": {
+     "different": 99,
+     "kept": 924,
+     "missing": 159,
+     "near": 121,
+     "untestable": 122
+    },
+    "48": {
+     "different": 38,
+     "kept": 551,
+     "missing": 102,
+     "near": 46,
+     "untestable": 40
+    },
+    "49": {
+     "different": 36,
+     "kept": 491,
+     "missing": 29,
+     "near": 48,
+     "untestable": 41
+    },
+    "50": {
+     "different": 30,
+     "kept": 316,
+     "missing": 38,
+     "near": 49,
+     "untestable": 35
+    },
+    "51": {
+     "different": 10,
+     "kept": 160,
+     "missing": 23,
+     "near": 14,
+     "untestable": 17
+    },
+    "52": {
+     "different": 27,
+     "kept": 326,
+     "missing": 54,
+     "near": 43,
+     "untestable": 14
+    },
+    "53": {
+     "different": 12,
+     "kept": 167,
+     "missing": 11,
+     "near": 12,
+     "untestable": 7
+    },
+    "54": {
+     "different": 5,
+     "kept": 10,
+     "missing": 2,
+     "near": 1,
+     "untestable": 3
+    },
+    "55": {
+     "different": 11,
+     "kept": 111,
+     "missing": 8,
+     "near": 27,
+     "untestable": 23
+    },
+    "56": {
+     "different": 15,
+     "kept": 125,
+     "missing": 17,
+     "near": 20,
+     "untestable": 27
+    },
+    "57": {
+     "different": 2,
+     "kept": 69,
+     "missing": 10,
+     "near": 16,
+     "untestable": 11
+    },
+    "58": {
+     "different": 1,
+     "kept": 12,
+     "missing": 9,
+     "near": 2,
+     "untestable": 0
+    },
+    "65": {
+     "different": 1,
+     "kept": 3,
+     "missing": 0,
+     "near": 0,
+     "untestable": 0
+    },
+    "66": {
+     "different": 88,
+     "kept": 2517,
+     "missing": 361,
+     "near": 203,
+     "untestable": 123
+    }
+   },
+   "content words linked in the letters": 0.891,
+   "key": "VULG",
+   "letter verses covered": 0.732,
+   "letters": {
+    "different": 205,
+    "kept": 2796,
+    "missing": 434,
+    "near": 310,
+    "untestable": 243
+   },
+   "name": "Vulgate, Latin",
+   "names": {
+    "different": 51,
+    "kept": 3036,
+    "missing": 150,
+    "near": 78,
+    "untestable": 320
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.958,
+     89,
+     24
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.986,
+     450,
+     170
+    ],
+    "αποστελλω/πεμπω": [
+     0.623,
+     118,
+     65
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.991,
+     56,
+     18
+    ],
+    "δουλοσ/διακονοσ": [
+     1.0,
+     101,
+     18
+    ],
+    "εκκλησια/συναγωγη": [
+     0.987,
+     79,
+     53
+    ],
+    "ετεροσ/αλλοσ": [
+     0.644,
+     77,
+     141
+    ],
+    "ζωη/βιοσ": [
+     0.917,
+     79,
+     6
+    ],
+    "θαλασσα/λιμνη": [
+     0.993,
+     71,
+     5
+    ],
+    "θεοσ/κυριοσ": [
+     0.986,
+     833,
+     539
+    ],
+    "ιερον/ναοσ": [
+     0.631,
+     66,
+     42
+    ],
+    "καινοσ/νεοσ": [
+     0.696,
+     29,
+     13
+    ],
+    "καιροσ/χρονοσ": [
+     0.522,
+     60,
+     37
+    ],
+    "κοσμοσ/αιων": [
+     0.996,
+     120,
+     68
+    ],
+    "κρινω/κατακρινω": [
+     0.965,
+     85,
+     15
+    ],
+    "λαοσ/οχλοσ": [
+     0.948,
+     110,
+     164
+    ],
+    "λογοσ/ρημα": [
+     0.712,
+     225,
+     52
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.858,
+     30,
+     5
+    ],
+    "νομοσ/εντολη": [
+     0.996,
+     131,
+     36
+    ],
+    "παιδιον/τεκνον": [
+     0.981,
+     45,
+     65
+    ],
+    "ποιμαινω/βοσκω": [
+     0.786,
+     7,
+     8
+    ],
+    "σαρξ/σωμα": [
+     0.995,
+     77,
+     102
+    ],
+    "σημειον/δυναμισ": [
+     0.99,
+     68,
+     75
+    ],
+    "ψυχη/πνευμα": [
+     0.998,
+     71,
+     267
+    ]
+   },
+   "placebo": {
+    "different": 6521,
+    "kept": 146,
+    "missing": 463,
+    "near": 619,
+    "untestable": 567
+   },
+   "prefix": 0,
+   "year": 400
+  },
+  "YLT": {
+   "books": {
+    "40": {
+     "different": 602,
+     "kept": 7172,
+     "missing": 44,
+     "near": 947,
+     "untestable": 266
+    },
+    "41": {
+     "different": 364,
+     "kept": 4289,
+     "missing": 76,
+     "near": 620,
+     "untestable": 121
+    },
+    "42": {
+     "different": 679,
+     "kept": 6974,
+     "missing": 81,
+     "near": 1219,
+     "untestable": 452
+    },
+    "43": {
+     "different": 426,
+     "kept": 5955,
+     "missing": 75,
+     "near": 626,
+     "untestable": 141
+    },
+    "44": {
+     "different": 740,
+     "kept": 6328,
+     "missing": 79,
+     "near": 1552,
+     "untestable": 645
+    },
+    "45": {
+     "different": 253,
+     "kept": 2446,
+     "missing": 25,
+     "near": 424,
+     "untestable": 189
+    },
+    "46": {
+     "different": 301,
+     "kept": 2537,
+     "missing": 28,
+     "near": 377,
+     "untestable": 151
+    },
+    "47": {
+     "different": 135,
+     "kept": 1446,
+     "missing": 4,
+     "near": 247,
+     "untestable": 154
+    },
+    "48": {
+     "different": 82,
+     "kept": 834,
+     "missing": 8,
+     "near": 120,
+     "untestable": 56
+    },
+    "49": {
+     "different": 77,
+     "kept": 878,
+     "missing": 12,
+     "near": 127,
+     "untestable": 48
+    },
+    "50": {
+     "different": 66,
+     "kept": 575,
+     "missing": 5,
+     "near": 89,
+     "untestable": 49
+    },
+    "51": {
+     "different": 51,
+     "kept": 558,
+     "missing": 6,
+     "near": 70,
+     "untestable": 51
+    },
+    "52": {
+     "different": 52,
+     "kept": 502,
+     "missing": 6,
+     "near": 77,
+     "untestable": 28
+    },
+    "53": {
+     "different": 42,
+     "kept": 266,
+     "missing": 7,
+     "near": 41,
+     "untestable": 16
+    },
+    "54": {
+     "different": 72,
+     "kept": 624,
+     "missing": 3,
+     "near": 150,
+     "untestable": 89
+    },
+    "55": {
+     "different": 58,
+     "kept": 431,
+     "missing": 3,
+     "near": 90,
+     "untestable": 78
+    },
+    "56": {
+     "different": 29,
+     "kept": 268,
+     "missing": 0,
+     "near": 51,
+     "untestable": 45
+    },
+    "57": {
+     "different": 7,
+     "kept": 123,
+     "missing": 1,
+     "near": 14,
+     "untestable": 8
+    },
+    "58": {
+     "different": 247,
+     "kept": 1726,
+     "missing": 27,
+     "near": 361,
+     "untestable": 203
+    },
+    "59": {
+     "different": 76,
+     "kept": 623,
+     "missing": 7,
+     "near": 130,
+     "untestable": 88
+    },
+    "60": {
+     "different": 83,
+     "kept": 575,
+     "missing": 8,
+     "near": 152,
+     "untestable": 79
+    },
+    "61": {
+     "different": 55,
+     "kept": 392,
+     "missing": 6,
+     "near": 86,
+     "untestable": 70
+    },
+    "62": {
+     "different": 40,
+     "kept": 824,
+     "missing": 10,
+     "near": 53,
+     "untestable": 7
+    },
+    "63": {
+     "different": 4,
+     "kept": 88,
+     "missing": 0,
+     "near": 18,
+     "untestable": 3
+    },
+    "64": {
+     "different": 12,
+     "kept": 80,
+     "missing": 1,
+     "near": 6,
+     "untestable": 9
+    },
+    "65": {
+     "different": 26,
+     "kept": 171,
+     "missing": 9,
+     "near": 31,
+     "untestable": 25
+    },
+    "66": {
+     "different": 277,
+     "kept": 3897,
+     "missing": 75,
+     "near": 375,
+     "untestable": 169
+    }
+   },
+   "content words linked in the letters": 0.992,
+   "key": "YLT",
+   "letter verses covered": 0.999,
+   "letters": {
+    "different": 412,
+    "kept": 4158,
+    "missing": 45,
+    "near": 671,
+    "untestable": 293
+   },
+   "name": "Young, English",
+   "names": {
+    "different": 83,
+    "kept": 3873,
+    "missing": 55,
+    "near": 203,
+    "untestable": 410
+   },
+   "pairs": {
+    "αγαπαω/φιλεω": [
+     0.7,
+     142,
+     25
+    ],
+    "ανθρωποσ/ανηρ": [
+     0.666,
+     546,
+     215
+    ],
+    "αποστελλω/πεμπω": [
+     0.72,
+     130,
+     79
+    ],
+    "γεεννα/αδησ": [
+     1.0,
+     12,
+     10
+    ],
+    "δαιμονιον/διαβολοσ": [
+     0.976,
+     63,
+     37
+    ],
+    "δουλοσ/διακονοσ": [
+     0.996,
+     126,
+     29
+    ],
+    "εκκλησια/συναγωγη": [
+     1.0,
+     114,
+     56
+    ],
+    "ετεροσ/αλλοσ": [
+     0.552,
+     97,
+     153
+    ],
+    "ζωη/βιοσ": [
+     0.824,
+     134,
+     10
+    ],
+    "θαλασσα/λιμνη": [
+     0.989,
+     91,
+     10
+    ],
+    "θεοσ/κυριοσ": [
+     0.986,
+     1278,
+     707
+    ],
+    "ιερον/ναοσ": [
+     0.978,
+     29,
+     45
+    ],
+    "καινοσ/νεοσ": [
+     0.749,
+     42,
+     22
+    ],
+    "καιροσ/χρονοσ": [
+     0.629,
+     85,
+     52
+    ],
+    "κοσμοσ/αιων": [
+     0.975,
+     185,
+     120
+    ],
+    "κρινω/κατακρινω": [
+     0.934,
+     113,
+     16
+    ],
+    "κυριοσ/δεσποτησ": [
+     0.839,
+     707,
+     10
+    ],
+    "λαοσ/οχλοσ": [
+     0.986,
+     141,
+     173
+    ],
+    "λογοσ/ρημα": [
+     0.9,
+     328,
+     67
+    ],
+    "μετανοεω/μεταμελομαι": [
+     0.904,
+     34,
+     6
+    ],
+    "νομοσ/εντολη": [
+     0.987,
+     192,
+     66
+    ],
+    "οιδα/γινωσκω": [
+     0.763,
+     295,
+     220
+    ],
+    "παιδιον/τεκνον": [
+     0.741,
+     52,
+     99
+    ],
+    "ποιμαινω/βοσκω": [
+     0.707,
+     11,
+     9
+    ],
+    "πρεσβυτεροσ/επισκοποσ": [
+     0.932,
+     66,
+     5
+    ],
+    "σαρξ/σωμα": [
+     0.977,
+     146,
+     141
+    ],
+    "σημειον/δυναμισ": [
+     0.977,
+     77,
+     118
+    ],
+    "συ S/συ P": [
+     0.99,
+     1047,
+     1820
+    ],
+    "ψυχη/πνευμα": [
+     0.992,
+     102,
+     377
+    ]
+   },
+   "placebo": {
+    "different": 944,
+    "kept": 13,
+    "missing": 8,
+    "near": 85,
+    "untestable": 50
+   },
+   "prefix": 0,
+   "year": 1862
+  }
+ }
+}
