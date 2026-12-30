@@ -28,6 +28,10 @@ We’re tracing [how the Bible took shape](https://babel.ac/holy/bible), how it 
 
 Our translation research follows seven concepts across 20 passages. The manuscript viewer also examines three Greek variants and a psalm in two languages. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
 
+[How many hells are in your Bible?](https://babel.ac/holy/translations/hell/every-place) follows the 88 places that name Sheol, Hades, Gehenna or Tartarus through eleven Bibles.
+The King James has “hell” in 54 of them. The World English Bible has it in none.
+[Sources and counting rules](docs/SOURCES.md#every-sheol-hades-gehenna-and-tartarus)
+
 [![The ending of Mark in Codex Sinaiticus with a movable divider between the English reading and the Greek manuscript](public/assets/readme/manuscripts.png)](https://babel.ac/holy/manuscripts)
 
 [God](https://babel.ac/holy/translations/god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.ac/holy/translations/christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.

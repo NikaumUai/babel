@@ -5,7 +5,7 @@
 ## Explore
 
 - [Constitution](https://babel.ac/constitution) · [Compare](https://babel.ac/constitution/compare) · [Scenarios](https://babel.ac/constitution/scenarios) · [Quiz](https://babel.ac/constitution/quiz) · [Origins](https://babel.ac/constitution/origins) · [Correlation](https://babel.ac/constitution/correlation) · [Scoring method](https://babel.ac/constitution/method) · [Country coverage and limits](https://github.com/Tokens4Humanity/babel/blob/main/docs/CONSTITUTIONS.md)
-- [Holy](https://babel.ac/holy) · [Bible history](https://babel.ac/holy/bible)
+- [Holy](https://babel.ac/holy) · [Bible history](https://babel.ac/holy/bible) · [How many hells are in your Bible?](https://babel.ac/holy/translations/hell/every-place)
 - [Books and authors](https://babel.ac/holy/books) · [Disputed books and passages](https://babel.ac/holy/books/dispute) · [Contradictions by topic](https://babel.ac/holy/books/contradictions)
 - [Family tree of religions](https://babel.ac/holy/religions) · [Sources and dating](https://github.com/Tokens4Humanity/babel/blob/main/docs/RELIGIONS.md)
 - [Research pages](https://babel.ac/pages)

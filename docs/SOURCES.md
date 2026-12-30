@@ -63,6 +63,26 @@ The default locator is the displayed book, chapter and verse. See [extract.py](.
 - The comparison of *pistis* includes the English preposition to expose a grammatical decision. Galatians 2:16 contains two matching nouns. The corresponding Latin forms are fidem and fide. The verb of believing stays outside the alignment. Text with a vertical bar in the TSV lists alternative forms within a single verse.
 - Only a few passages have been checked. The USFM parser and the boundary rules target this sample. Review additional books before expanding the research.
 
+## Every Sheol, Hades, Gehenna and Tartarus
+
+[How many hells are in your Bible?](https://babel.ac/holy/translations/hell/every-place) follows 88 places in 86 verses through eleven archived Bibles.
+The [table](../data/underworld.tsv) has one row for each place and the word that each Bible prints there.
+The [script](../scripts/underworld.py) finds the places in the Hebrew and Greek files, checks every word of the table against the archived verse and writes the page data.
+The table was compiled with AI assistance and no specialist has reviewed it.
+
+- **Hebrew.** Sheol is found by the vowel points of the WLC. Ten verses have a form of the verb “to ask” with the same points. The script names them. Isaiah 7:11 is pointed as that verb and does not count, although the Latin tradition reads “hell” there.
+- **Greek.** Hades, Gehenna and Tartarus are found by the lemmas ᾅδης, γέεννα and ταρταρόω in MorphGNT. The SBL text has θάνατε in 1 Corinthians 15:55. Other Greek texts have ᾅδη there, which the King James translates as “grave” and the 1911 Almeida as “inferno”. That verse is not among the 88.
+- **Words.** The cell holds the word that stands for the source word. Spellings and inflections of one word count together, such as *helle* and *hellis* or *infernus* and *inferi*. The script lists them for each Bible. Notes in the margin do not count.
+- **Verse numbers.** Each place has its number in the English Bibles. The Latin tradition numbers most psalms one lower and moves a few other verses. The page data keeps the number of each file.
+- **Omission.** The NVA has no words for Sheol in Habakkuk 2:5. The cell holds a dash and the page says “left out”.
+- **Bibles left out.** Tyndale has text for 25 of the 88 places. The 1681 and 1819 Almeida and the 1828 Figueiredo have the three transcribed passages. Only Bibles archived in full are drawn.
+- **“Hell” elsewhere.** The counts cover the 88 places, not every “hell” in a Bible. The archived King James, Geneva and ASV have no other “hell”. The Wycliffe and Douay files have it in other verses, such as Psalm 93:17 and Proverbs 2:18 in their numbering. The Revised Version and the World English Bible also have it in the Apocrypha.
+- **One difference between copies.** The archived Douay reads “grave” in 1 Kings 2:9. The [copy at drbo.org](https://www.drbo.org/chapter/11002.htm) reads “hell”.
+- **Dates.** The page orders the Bibles by first publication and also names the date of the archived text.
+- **The older sense of “hell”.** [Webster’s dictionary of 1828](https://webstersdictionary1828.com/Dictionary/hell) lists the place of the dead as a sense of the word and cites Sheol and Hades. One word for four source words does not prove a mistake.
+
+The page data repeats the verses of each file with extra spaces removed. Each text keeps the terms listed above. The Wycliffe and NVA verses stay under CC BY-SA 4.0, and the Bíblia Livre verses under CC BY 3.0 Brasil.
+
 ## Model and visual material
 
 - Liang Wang et al., [Multilingual E5 Text Embeddings: A Technical Report](https://arxiv.org/abs/2402.05672), [model card](https://huggingface.co/intfloat/multilingual-e5-small), [quantized ONNX conversion by Xenova](https://huggingface.co/Xenova/multilingual-e5-small). The manifest pins the tokenizer and model. The [analysis](../scripts/measure.py) uses a Babel-specific token heuristic. The published E5 results do not validate that heuristic.
