@@ -4319,6 +4319,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [NRSVue](https://www.biblegateway.com/versions/New-Revised-Standard-Version-Updated-Edition-NRSVue-Bible/)
 - [How many hells are in your Bible?](https://babel.ac/holy/translations/hell/every-place)
 - [copy at drbo.org](https://www.drbo.org/chapter/11002.htm)
+- [Priberam’s Portuguese dictionary](https://dicionario.priberam.org/inferno)
 - [Multilingual E5 Text Embeddings: A Technical Report](https://arxiv.org/abs/2402.05672)
 - [model card](https://huggingface.co/intfloat/multilingual-e5-small)
 - [quantized ONNX conversion by Xenova](https://huggingface.co/Xenova/multilingual-e5-small)

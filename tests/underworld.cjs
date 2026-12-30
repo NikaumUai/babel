@@ -104,6 +104,15 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await p.locator("main").innerText(),
       /does not mean that one Bible copied another/,
     );
+    // An older sense of the word stands beside the counts, with its source. It is not left for the notes.
+    assert.match(
+      await p.locator(".lead").innerText(),
+      /“Hell” has also meant the place of all the dead/,
+    );
+    assert.equal(
+      await p.locator('.lead a[href*="webstersdictionary1828"]').count(),
+      1,
+    );
     await shot(p, "desktop");
 
     // Size: every Bible holds the same 88 threads. A word is as wide as its count and no taller.
