@@ -11,6 +11,7 @@ const Underworld = (() => {
   const WEBSTER = "https://webstersdictionary1828.com/Dictionary/hell";
   const PRIBERAM = "https://dicionario.priberam.org/inferno";
   const DOUAY = "https://www.drbo.org/chapter/11002.htm";
+  const SIRACH = "https://ebible.org/eng-kjv/SIR21.htm";
   const still = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
   const data = () => window.underworld;
   const places = () => data().places;
@@ -157,27 +158,27 @@ const Underworld = (() => {
   function notes() {
     const list = T(
       [
-        'Sheol is the realm of the dead in Hebrew. Greek calls it Hades. Gehenna takes its name from the Valley of Hinnom. Tartarus appears once, inside a verb in 2 Peter 2:4. <a href="/holy">Sources for these words</a>.',
+        'Sheol is the realm of the dead in Hebrew. Greek calls it Hades. Gehenna takes its name from the Valley of Hinnom. Hebrew verses that name the valley itself do not count. Tartarus appears once, inside a verb in 2 Peter 2:4. <a href="/holy">Sources for these words</a>.',
         "Every band has the same height. A word is as wide as the threads it holds, so its area follows its count.",
-        "Wycliffe and the Douay were translated from the Latin, so the Latin comes first. Babel’s copy is an edition of 1946. The other Bibles follow the year of their first publication.",
+        "Wycliffe and the Douay were translated from the Latin, so the Latin comes first. Babel’s copy is an edition of 1946, not the text those translators had. The other Bibles follow the year of their first publication.",
         `“Hell” has also named the place of all the dead. ${out(WEBSTER, "Webster’s dictionary of 1828")} lists that sense and cites Sheol and Hades. ${out(DOUAY, "A note printed with the Douay")} says that “hell” in 1 Kings 2:6 is “the place and state of the dead”, not of damnation. One word for four does not prove a mistake.`,
         "Spellings and inflections of a word count together, such as <i>helle</i> and <i>hellis</i>, or <i>infernus</i> and <i>inferi</i>. Notes in the margin do not count.",
         "The 88 places stand in 86 verses. Psalm 49:14 and Hosea 13:14 use the word twice, marked a and b.",
         "The Greek is the SBL edition. Other Greek texts, such as the one behind the King James, also have Hades in 1 Corinthians 15:55. That verse is not among the 88. The 1911 Almeida has “inferno” there.",
         "Only Bibles archived in full are drawn. Babel has 25 of the 88 places in Tyndale and three in the 1681 and 1819 Almeida and in the 1828 Figueiredo.",
-        "The King James, Geneva and ASV have no other “hell”. Wycliffe and the Douay have it in more verses, and so do the Apocrypha of the Revised Version and the World English Bible.",
+        `In the 66 books they share, the King James, Geneva, Revised Version, ASV and World English Bible have no “hell” outside the 88. Wycliffe and the Douay do. Books such as Sirach, which Protestant Bibles print apart as the Apocrypha or leave out, have more: see ${out(SIRACH, "Sirach 21:10 in the King James")}. Babel’s King James and Geneva files do not hold those books.`,
         `In 1 Kings 2:9 the archived Douay reads “grave”. ${out(DOUAY, "Another copy online")} reads “hell”.`,
       ],
       [
-        'Sheol é o mundo dos mortos em hebraico. O grego o chama de Hades. Geena vem do nome do vale de Hinom. Tártaro aparece uma vez, dentro de um verbo em 2 Pedro 2:4. <a href="/holy">Fontes sobre estas palavras</a>.',
+        'Sheol é o mundo dos mortos em hebraico. O grego o chama de Hades. Geena vem do nome do vale de Hinom. Os versículos hebraicos que citam o próprio vale não contam. Tártaro aparece uma vez, dentro de um verbo em 2 Pedro 2:4. <a href="/holy">Fontes sobre estas palavras</a>.',
         "Todas as faixas têm a mesma altura. A palavra tem a largura dos fios que reúne, então a área acompanha a contagem.",
-        "A de Wycliffe e a Douay foram traduzidas do latim, por isso o latim vem primeiro. A cópia do Babel é uma edição de 1946. As outras Bíblias seguem o ano da primeira publicação.",
+        "A de Wycliffe e a Douay foram traduzidas do latim, por isso o latim vem primeiro. A cópia do Babel é uma edição de 1946, não o texto que esses tradutores tinham. As outras Bíblias seguem o ano da primeira publicação.",
         `“Hell” também já deu nome ao lugar de todos os mortos. O ${out(WEBSTER, "dicionário Webster de 1828")} registra esse sentido e cita Sheol e Hades. ${out(DOUAY, "Uma nota impressa com a Douay")} diz que “hell” em 1 Reis 2:6 é o lugar e o estado dos mortos, não o da condenação. Usar uma palavra para quatro não prova um erro.`,
         "Grafias e flexões de uma palavra contam juntas, como <i>helle</i> e <i>hellis</i>, ou <i>infernus</i> e <i>inferi</i>. As notas de margem não contam.",
         "Os 88 trechos estão em 86 versículos. Salmo 49:14 e Oseias 13:14 usam a palavra duas vezes, marcadas com a e b.",
         "O grego é o da edição da SBL. Outros textos gregos, como o que serviu à King James, também trazem Hades em 1 Coríntios 15:55. Esse versículo não está entre os 88. A Almeida de 1911 traz “inferno” ali.",
         "Só entram no desenho as Bíblias arquivadas por inteiro. O Babel tem 25 dos 88 trechos em Tyndale e três na Almeida de 1681 e 1819 e na Figueiredo de 1828.",
-        "A King James, a de Genebra e a ASV não trazem outro “hell”. A de Wycliffe e a Douay trazem a palavra em mais versículos, assim como os apócrifos da Revised Version e da World English Bible.",
+        `Nos 66 livros que têm em comum, a King James, a de Genebra, a Revised Version, a ASV e a World English Bible não trazem “hell” fora dos 88 trechos. A de Wycliffe e a Douay trazem. Livros como Eclesiástico, que as Bíblias protestantes imprimem à parte como apócrifos ou omitem, têm mais: veja ${out(SIRACH, "Eclesiástico 21:10 na King James")}. Os arquivos da King James e da de Genebra no Babel não têm esses livros.`,
         `Em 1 Reis 2:9, a Douay arquivada traz “grave”. ${out(DOUAY, "Outra cópia on-line")} traz “hell”.`,
       ],
     );

@@ -4318,6 +4318,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [NIV](https://www.biblegateway.com/versions/New-International-Version-NIV-Bible/)
 - [NRSVue](https://www.biblegateway.com/versions/New-Revised-Standard-Version-Updated-Edition-NRSVue-Bible/)
 - [How many hells are in your Bible?](https://babel.ac/holy/translations/hell/every-place)
+- [Sirach 21:10](https://ebible.org/eng-kjv/SIR21.htm)
 - [copy at drbo.org](https://www.drbo.org/chapter/11002.htm)
 - [Priberam’s Portuguese dictionary](https://dicionario.priberam.org/inferno)
 - [Multilingual E5 Text Embeddings: A Technical Report](https://arxiv.org/abs/2402.05672)
