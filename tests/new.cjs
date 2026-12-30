@@ -128,8 +128,8 @@ const home =
       await p.waitForSelector(".study");
       assert.equal(await p.locator(".study table").count(), 2);
       assert.equal(await p.locator(".dispute").count(), 4);
-      assert.equal(await p.locator(".turns > li").count(), 27);
-      assert.equal(await p.locator(".turns .setting").count(), 21);
+      assert.equal(await p.locator(".turns > li").count(), 30);
+      assert.equal(await p.locator(".turns .setting").count(), 23);
       for (const a of await p.locator(".contents a").all())
         assert.equal(await p.locator(await a.getAttribute("href")).count(), 1);
       assert.equal(await p.locator(".contents a").count(), 8);
@@ -146,7 +146,7 @@ const home =
         const y = document.querySelector("#lost-word").getBoundingClientRect().top;
         return y >= 0 && y < 200;
       });
-      assert.equal(await p.locator(".turns > li").count(), 27);
+      assert.equal(await p.locator(".turns > li").count(), 30);
       await p.locator(".turns summary").first().click();
       assert(await p.locator(".turns .cite a").first().isVisible());
       assert.equal(

@@ -147,8 +147,8 @@
         "pt": "Quem está perdido na parábola dos dois filhos?"
       },
       "lead": {
-        "en": "This is a study guide to one of the best-known stories Jesus told. You do not need to know church history to follow it. It tells the story first, then takes up four questions Christians have argued over since at least the 3rd century. Each question begins with what is at stake and the words you will need.",
-        "pt": "Este é um guia de estudo de uma das histórias mais conhecidas que Jesus contou. Você não precisa conhecer a história da Igreja para acompanhar. Ele primeiro conta a história e depois trata de quatro perguntas que os cristãos discutem desde pelo menos o século III. Cada pergunta começa explicando o que está em jogo e as palavras de que você vai precisar."
+        "en": "This is a study guide to one of the best-known stories Jesus told. You do not need to know church history to follow it. It tells the story first, then takes up four questions readers have argued over since at least the 3rd century. Each question begins with what is at stake and the words you will need.",
+        "pt": "Este é um guia de estudo de uma das histórias mais conhecidas que Jesus contou. Você não precisa conhecer a história da Igreja para acompanhar. Ele primeiro conta a história e depois trata de quatro perguntas que os leitores discutem desde pelo menos o século III. Cada pergunta começa explicando o que está em jogo e as palavras de que você vai precisar."
       },
       "story": [
         {
@@ -204,6 +204,26 @@
               "title": {
                 "en": "Pharisees · Wikipedia",
                 "pt": "Fariseus · Wikipedia"
+              }
+            }
+          ]
+        },
+        {
+          "en": "A father who welcomes back a wayward child was no surprise to Jewish listeners, says the Jewish scholar Amy-Jill Levine. A rabbinic parable, written down centuries after Jesus, has a king’s son too ashamed to return. The king answers: is any son ashamed to return to his father?",
+          "pt": "Um pai que recebe de volta o filho que se perdeu não surpreendia ouvintes judeus, diz a estudiosa judia Amy-Jill Levine. Uma parábola rabínica, posta por escrito séculos depois de Jesus, fala do filho de um rei que tem vergonha de voltar. O rei responde: que filho tem vergonha de voltar para o pai?",
+          "sources": [
+            {
+              "url": "https://day1.org/articles/5d9b820ef71918cdf2003b27/david_crumm_interviews_amyjill_levine_rediscovering_jesus",
+              "title": {
+                "en": "Levine, interview",
+                "pt": "Levine, entrevista"
+              }
+            },
+            {
+              "url": "https://www.sefaria.org/Devarim_Rabbah.2.24",
+              "title": {
+                "en": "Deuteronomy Rabbah 2:24",
+                "pt": "Deuteronômio Rabá 2,24"
               }
             }
           ]
@@ -1391,8 +1411,8 @@
               "pt": "Quase todo mundo se lembra do filho que saiu. Mas Jesus conta a história a pessoas que estão reclamando, e o filho mais velho também reclama. Quem ele representa está ouvindo algo difícil."
             },
             {
-              "en": "For centuries many Christians said he was the Jewish people. Others said he was only the group in front of Jesus that day. More recent readers turn the question on themselves.",
-              "pt": "Por séculos, muitos cristãos disseram que ele era o povo judeu. Outros disseram que era só o grupo que estava diante de Jesus naquele dia. Leitores mais recentes voltam a pergunta para si mesmos."
+              "en": "For centuries many Christians said he was the Jewish people. Others said he was only the group in front of Jesus that day. Jewish scholars have answered, and some recent readers turn the question on themselves.",
+              "pt": "Durante séculos, muitos cristãos disseram que ele era o povo judeu. Outros disseram que era só o grupo diante de Jesus naquele dia. Estudiosos judeus responderam, e alguns leitores recentes voltam a pergunta para si mesmos."
             }
           ],
           "terms": [
@@ -1425,13 +1445,24 @@
                 "en": "God’s favor given freely, not as payment for good behavior.",
                 "pt": "O favor de Deus dado de presente, e não como pagamento por bom comportamento."
               }
+            },
+            {
+              "term": {
+                "en": "Talmud",
+                "pt": "Talmude"
+              },
+              "meaning": {
+                "en": "A large collection of debates among rabbis, the teachers of Judaism, compiled centuries after Jesus.",
+                "pt": "Grande coleção de debates entre rabinos, os mestres do judaísmo, reunida séculos depois de Jesus."
+              }
             }
           ],
           "read": [
             "luke.15.2",
             "luke.15.29",
             "luke.15.31",
-            "eph.2.17"
+            "eph.2.17",
+            "isa.57.19"
           ],
           "turns": [
             {
@@ -1578,6 +1609,43 @@
             },
             {
               "who": {
+                "en": "Two rabbis, on another text",
+                "pt": "Dois rabinos, sobre outro texto"
+              },
+              "when": {
+                "en": "As told in the Talmud",
+                "pt": "Segundo o Talmude"
+              },
+              "claim": {
+                "en": "Who stands higher, the one who returned or the one who never left?",
+                "pt": "Quem está mais alto, o que voltou ou o que nunca saiu?"
+              },
+              "path": [
+                {
+                  "en": "They are not discussing Luke. Their verse is Isaiah 57:19, “peace to him that is far off, and to him that is near”, the same image Augustine takes from Paul.",
+                  "pt": "Eles não estão falando de Lucas. O versículo deles é Isaías 57,19, sobre a paz para quem está longe e para quem está perto, a mesma imagem que Agostinho toma de Paulo."
+                },
+                {
+                  "en": "Rabbi Abbahu says the one who is far is the sinner who returns. He is greeted first, and even the fully righteous cannot stand where he stands.",
+                  "pt": "Para o rabino Abbahu, quem está longe é o pecador que volta. Ele é saudado primeiro, e nem os justos por completo conseguem ficar onde ele está."
+                },
+                {
+                  "en": "Rabbi Yohanan disagrees. The one who is far always kept far from sin, so he comes first.",
+                  "pt": "O rabino Yohanan discorda. Quem está longe é quem sempre se manteve longe do pecado, e por isso vem primeiro."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.sefaria.org/Berakhot.34b",
+                  "title": {
+                    "en": "Babylonian Talmud, Berakhot 34b",
+                    "pt": "Talmude Babilônico, Berakhot 34b"
+                  }
+                }
+              ]
+            },
+            {
+              "who": {
                 "en": "John Calvin",
                 "pt": "João Calvino"
               },
@@ -1628,6 +1696,56 @@
                     "title": {
                       "en": "On Luke 15:20",
                       "pt": "Sobre Lucas 15,20"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Claude Montefiore",
+                "pt": "Claude Montefiore"
+              },
+              "when": {
+                "en": "1909",
+                "pt": "1909"
+              },
+              "claim": {
+                "en": "The one who did not sin. He loses nothing.",
+                "pt": "Aquele que não pecou. Ele não perde nada."
+              },
+              "path": [
+                {
+                  "en": "That God gladly receives a sinner who repents is, he says, as Jewish as anything can be.",
+                  "pt": "Que Deus recebe com alegria o pecador arrependido é, diz ele, tão judaico quanto possível."
+                },
+                {
+                  "en": "He doubts that the elder son was meant as a direct answer to the Pharisees. Luke never says that the sinners eating with Jesus had repented.",
+                  "pt": "Ele duvida que o filho mais velho seja uma resposta direta aos fariseus. Lucas não diz que os pecadores à mesa com Jesus tinham se arrependido."
+                },
+                {
+                  "en": "The elder son raises a question: did the brother who sinned deserve better treatment? God’s goodness is not a fixed amount to be shared out, so the righteous receive no less.",
+                  "pt": "O filho mais velho levanta uma pergunta: o irmão que pecou merecia tratamento melhor? A bondade de Deus não é uma quantia fixa a dividir, então o justo não recebe menos."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://archive.org/details/bwb_C0-ABX-065_2",
+                  "title": {
+                    "en": "The Synoptic Gospels, vol. 2, pp. 985, 990",
+                    "pt": "The Synoptic Gospels, vol. 2, pp. 985 e 990"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Christian writers often belittled Judaism, and many Jews avoided the Gospels. Montefiore, an English Jew, wrote a commentary mainly for Jewish readers, hoping for a fairer look from both sides.",
+                "pt": "Escritores cristãos muitas vezes desprezavam o judaísmo, e muitos judeus evitavam os Evangelhos. Montefiore, judeu inglês, escreveu um comentário sobretudo para leitores judeus e esperava um olhar mais justo dos dois lados.",
+                "sources": [
+                  {
+                    "url": "https://archive.org/details/isbn_9781314624830",
+                    "title": {
+                      "en": "The Synoptic Gospels, vol. 1, introduction §1",
+                      "pt": "The Synoptic Gospels, vol. 1, introdução §1"
                     }
                   }
                 ]
@@ -1695,6 +1813,56 @@
             },
             {
               "who": {
+                "en": "Amy-Jill Levine",
+                "pt": "Amy-Jill Levine"
+              },
+              "when": {
+                "en": "2015",
+                "pt": "2015"
+              },
+              "claim": {
+                "en": "The son nobody remembered to invite.",
+                "pt": "O filho que ninguém se lembrou de convidar."
+              },
+              "path": [
+                {
+                  "en": "The story begins with a man who had two sons. The trouble, she says, is that he forgot to count.",
+                  "pt": "A história começa com um homem que tinha dois filhos. O problema, diz ela, é que ele se esqueceu de contar."
+                },
+                {
+                  "en": "There was time to arrange the music and the food, but nobody called the elder son in from the field. He learns of the feast from a servant.",
+                  "pt": "Houve tempo de arranjar a música e a comida, mas ninguém chamou o filho mais velho no campo. Ele fica sabendo da festa por um servo."
+                },
+                {
+                  "en": "So he does not stand for Jews who refuse to forgive. The story asks whom we have forgotten, and how we make peace with them.",
+                  "pt": "Ele, portanto, não representa judeus que se recusam a perdoar. A história pergunta quem nós esquecemos e como fazemos as pazes com essa pessoa."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.abc.net.au/listen/programs/earshot/6341564",
+                  "title": {
+                    "en": "Interview, ABC Radio National",
+                    "pt": "Entrevista à ABC Radio National"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Levine is a Jewish scholar who teaches the New Testament to future Christian ministers. She was answering sermons that set a loving Christian God against an angry Jewish one.",
+                "pt": "Levine é uma estudiosa judia que ensina o Novo Testamento a futuros ministros cristãos. Ela respondia a sermões que opõem um Deus cristão amoroso a um Deus judeu irado.",
+                "sources": [
+                  {
+                    "url": "https://www.abc.net.au/listen/programs/earshot/6341564",
+                    "title": {
+                      "en": "Interview, ABC Radio National",
+                      "pt": "Entrevista à ABC Radio National"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
                 "en": "John Paul II",
                 "pt": "João Paulo II"
               },
@@ -1745,8 +1913,8 @@
             }
           ],
           "rest": {
-            "en": "The elder son has been a people, a group of leaders and every one of us. The first three readings are Christian claims about Jews and do not describe how Jews understand themselves. A modern Jewish reading is still missing here.",
-            "pt": "O filho mais velho já foi um povo, um grupo de líderes e cada um de nós. As três primeiras leituras são afirmações cristãs sobre os judeus e não descrevem como os judeus entendem a si mesmos. Ainda falta aqui uma leitura judaica moderna."
+            "en": "The elder son has been a people, a group of leaders, a good man who loses nothing, a forgotten son and every one of us. The readings that make him the Jewish people are Christian claims and do not describe how Jews understand themselves. For Keller he shuts himself out. For Levine someone forgot to call him in.",
+            "pt": "O filho mais velho já foi um povo, um grupo de líderes, um homem bom que não perde nada, um filho esquecido e cada um de nós. As leituras que fazem dele o povo judeu são afirmações cristãs e não descrevem como os judeus entendem a si mesmos. Para Keller, ele mesmo se deixa de fora. Para Levine, alguém se esqueceu de chamá-lo."
           },
           "ask": [
             {
@@ -1756,6 +1924,10 @@
             {
               "en": "What changes if he stands for you instead of for someone else?",
               "pt": "O que muda se ele representar você, e não outra pessoa?"
+            },
+            {
+              "en": "Who was left out of a celebration in your own family or community?",
+              "pt": "Quem ficou de fora de uma festa na sua família ou comunidade?"
             }
           ]
         },
