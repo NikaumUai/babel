@@ -6,7 +6,7 @@
   python3 scripts/text_change.py translate  play the careful reader on every translation
   python3 scripts/text_change.py tables     write the word list with the printed texts and one grade per translation
   python3 scripts/text_change.py verify     second transcriptions, planted changes and the two-Bible test
-  python3 scripts/text_change.py sample     draw the rows for reading by eye
+  python3 scripts/text_change.py sample     draw the rows for rereading
   python3 scripts/text_change.py page       write the data of the public word pages
 
 Only report runs without raw/text-change. Only numpy is needed. The spelling and transcription code is shared with scripts/family_tree.py on
@@ -15,6 +15,7 @@ a sister branch. The rules follow research/how-texts-changed/PLAN.md.
 import collections
 import csv
 import gzip
+import hashlib
 import json
 import math
 import re
@@ -287,7 +288,7 @@ class Lexicon:
                 self.forms[level(plain(cells[1].split("(")[0]))].add((lemma, code))
                 self.kind.setdefault(lemma, first.get(code.split("-")[0], "noun"))
 
-        path = OUT / "forms.tsv"   # attested forms missing from the printed texts, analysed by hand
+        path = OUT / "forms.tsv"   # attested forms missing from the printed texts, looked up one by one
         for line in path.read_text(encoding="utf8").splitlines()[1:] if path.exists() else []:
             form, lemma, code = line.split("\t")[:3]
             self.forms[level(form)].add((lemma, code))
@@ -305,6 +306,9 @@ class Lexicon:
 RULES = ["same", "spelling", "order", "article", "connective", "shade", "meaning", "unknown"]
 KEPT, NEAR, OTHER, MISSING, UNKNOWN = range(5)
 GRADES = ["kept", "near", "different", "missing", "unknown"]
+
+
+PRONOUNS = {"ημετεροσ", "υμετεροσ"}   # "our" and "your" sounded alike and both make sense
 
 
 def lost_word(lemma, kind, content):
@@ -325,8 +329,11 @@ def judge(base, reading, lexicon):
     if not reading:
         return lost_word(base["lemma"], base["kind"], base["content"]), MISSING
     options = lexicon.forms.get(reading)
+    alike = loose(reading) == loose(base["level"])
     if not options:
-        return (1, KEPT) if loose(reading) == loose(base["level"]) else (7, UNKNOWN)
+        return (1, KEPT) if alike else (7, UNKNOWN)
+    if alike and base["kind"] != "pron" and base["lemma"] not in PRONOUNS | {l for l, _ in options}:
+        return 1, KEPT   # it sounded like the reference word and is another dictionary word: a misspelling
     best = None
     for lemma, code in [o for o in options if o[0] == base["lemma"]] or options:
         if lemma == base["lemma"]:
@@ -514,6 +521,7 @@ HAND = {"YLT": ("eng/alignments/YLT/SBLGNT-YLT-manual", "Young, English", 1862),
         "IRVBen": ("ben/alignments/IRVBen/SBLGNT-IRVBen-manual", "Revised, Bengali", 2019), "IRVAsm": ("asm/alignments/IRVAsm/SBLGNT-IRVAsm-manual", "Revised, Assamese", 2019),
         "OHCB": ("hau/alignments/OHCB/SBLGNT-OHCB-manual", "Contemporary, Hausa", 2020), "JFA11": ("por/alignments/JFA11/SBLGNT-JFA11-transfer", "Almeida, Portuguese", 1911)}
 ANCIENT = {"VULG": ("latin-nt", "Vulgate, Latin", 400), "GOTH": ("gothic-nt", "Gothic", 350), "ARM": ("armenian-nt", "Armenian", 420), "OCS": ("marianus", "Old Church Slavonic", 1000)}
+# First printed in 1611. The file holds the text as revised in 1769.
 KJV = {"KJV": ("kjv", "King James, English", 1611)}
 # Strong's list gives some inflected forms their own number. The King James file uses them.
 SAME_NUMBER = {n: k for k, ns in {
@@ -584,6 +592,51 @@ def king_james(words):
             target = ids[min(n * len(ids) // len(runs), len(ids) - 1)] if len(runs) > len(ids) else ids[n]
             out[target] = out.get(target, ()) + tuple(filter(None, map(tidy, piece.split())))
     return {k: v for k, v in out.items() if v}, verses_seen
+
+
+def shifted(rendered, words, machine=False):
+    """Places where the word match itself looks wrong: (whole verses, single words).
+
+    A word is out of place when its rendering is almost never used for it elsewhere but is often used for a neighbour in the verse,
+    or when a noun, verb, adjective or adverb carries nothing but little words. Two such words, or one phrase under four different
+    Greek words, condemn the verse. In a file linked by computer, so do renderings that are unusual for two words in five.
+    """
+    info = {w["id"]: w for w in words}
+    pairs, forms, tokens, content = (collections.Counter() for _ in range(4))
+    for k, r in rendered.items():
+        if k in info:
+            forms[info[k]["lemma"]] += 1
+            for t in set(r):
+                pairs[info[k]["lemma"], t] += 1
+                tokens[t] += 1
+                content[t] += info[k]["content"]
+
+    def usual(lemma, r, own):   # how often this dictionary form gets one of these words, leaving this place out
+        return max(((pairs[lemma, t] - own) / max(1, forms[lemma] - 1) for t in set(r)), default=0) if forms[lemma] >= 6 else None
+    verses, single = set(), set()
+    for verse, ws in verse_table(words).items():
+        if verse[:2] not in ("45", "48", "49"):
+            continue
+        wrong, odd, given = set(), 0, 0
+        phrases = collections.defaultdict(set)
+        for j, w in enumerate(ws):
+            r = rendered.get(w["id"])
+            if not r or w["kind"] == "det":
+                continue
+            given += 1
+            phrases[r].add(w["lemma"])
+            own = usual(w["lemma"], r, 1)
+            if own is not None and own < 0.03:
+                odd += 1
+                reach = [usual(w["lemma"], rendered.get(v["id"], ()), 0) or 0 for v in ws[max(0, j - 5):j + 6] if v["lemma"] != w["lemma"]]
+                if max(reach, default=0) >= 0.2:
+                    wrong.add(w["id"])
+            if w["content"] and all(content[t] / tokens[t] < 0.4 for t in r) and (own or 0) < 0.2:
+                wrong.add(w["id"])
+        if len(wrong) >= 2 or max(map(len, phrases.values()), default=0) >= 4 or (machine and odd >= 0.4 * given and odd >= 2):
+            verses.add(verse)
+        single |= wrong
+    return verses, single
 
 
 SMOOTH = 10   # chosen on chapters of the Gospels and Acts, with three other settings and two other readers within 2 points
@@ -864,7 +917,8 @@ def tables():
     with open(OUT / "words.tsv.gz", "wb") as handle:
         with gzip.GzipFile("", "wb", 9, handle, 0) as packed:
             packed.write(("\n".join(lines) + "\n").encode())
-    summary = {"printed texts, whole New Testament": whole, "translations": {k: v[0] for k, v in scored.items()}}
+    slipped = {k: " ".join(sorted(shifted(king_james(words)[0] if k == "KJV" else by_hand(k), words, k == "JFA11")[0])) for k in [*KJV, *HAND]}
+    summary = {"printed texts, whole New Testament": whole, "translations": {k: v[0] for k, v in scored.items()}, "verses where the word match looks wrong": slipped}
     (OUT / "translations.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf8")
     print({n: {k: v for k, v in c.items()} for n, c in whole.items()})
 
@@ -907,7 +961,7 @@ def load_copies(letter, order):
 
 def centuries():
     with open(OUT / "witnesses.tsv", encoding="utf8") as handle:
-        return {k: float(v) if v else None for k, v in (line.rstrip("\n").split("\t")[:2] for line in list(handle)[1:])}
+        return {k: None if v == "-" else float(v) for k, v in (line.rstrip("\n").split("\t")[:2] for line in list(handle)[1:])}
 
 # ---------------------------------------------------------------- a second set of transcriptions, and the Bible test
 
@@ -1165,9 +1219,17 @@ def early_witnesses(c):
     return {n: ("010+012" if n in ("010", "012") else n) for n, date in zip(c.names, c.century) if date <= 9}
 
 
-def lists(c):
+def sound_alikes():
+    """{(place, levelled reading)}: words that sounded alike and cannot change the sense in their sentence. Read one by one."""
+    path = OUT / "sound-alikes.tsv"
+    rows = [line.split("\t") for line in path.read_text(encoding="utf8").splitlines()[1:]] if path.exists() else []
+    return {(r[0], level(plain(r[2]))) for r in rows if r[5] == "same sense"}
+
+
+def lists(c, votes=None):
     """Secure, open or disputed for every word, with the readings that decide it."""
-    early = early_witnesses(c)
+    early = votes or early_witnesses(c)
+    harmless = sound_alikes()
     have = np.zeros(len(c.order), int)
     for vote in set(early.values()):
         have += (c.rules[[c.row[n] for n in early if early[n] == vote]] >= 0).any(0)
@@ -1177,6 +1239,8 @@ def lists(c):
         place = spot if where is None else spot[:8] + "%03d" % max(1, where)
         if place not in c.index:
             continue
+        if where is None and (place, level(form)) in harmless:
+            rule = "spelling"
         key = ("+" if where is not None else "", level(form), rule if grade == "added" else "")
         entry = readings[place][key]
         entry[0][form, rule] += len(who)
@@ -1192,6 +1256,22 @@ def lists(c):
             out[place] = "disputed" if {"meaning", "unknown"} & set(rules) else "open" if rules else "secure"
             if need == 2:
                 status[place, "shade"] = "shade" in rules
+    # A phrase that the same early copies leave out is one dispute, so its little words share the label of the word beside them.
+    gone, heavy = {}, set()
+    for place in status:
+        entry = readings[place].get(("", "", "")) if isinstance(place, str) else None
+        if entry:
+            gone[place] = {early[w] for w in entry[2] if w in early}
+            if entry[0].most_common(1)[0][0][1] == "meaning":
+                heavy.add(place)
+    for need, out in ((2, status), (1, strict)):
+        drop = {k for k in heavy if len(gone[k]) >= need}
+        for order in (c.order, c.order[::-1]):
+            for one, two in zip(order, order[1:]):
+                if one[:8] == two[:8] and one in drop and two in gone and len(gone[one] & gone[two]) >= need:
+                    drop.add(two)
+        for place in drop:
+            out[place] = "disputed"
     return status, strict, readings, have
 
 
@@ -1226,9 +1306,9 @@ def chart(out):
         y += 26
         row(f"{t['name'].split(',')[0]}, {t['name'].split(', ')[-1]} {t['year']}" if ", " in t["name"] else f"{t['name']} {t['year']}", 100 - t["kept"], 0, 0, rust)
     y += 44
-    text(24, y, "After 100 losses were reread by eye", 15, rust, weight="bold")
+    text(24, y, "After 100 losses were reread one by one", 15, rust, weight="bold")
     y += 26
-    row("Typical translation", *out["after reading by eye"]["translation"], rust)
+    row("Typical translation", *out["after rereading"]["translation"], rust)
     y += 34
     lines = [f'<line x1="{x(v)}" x2="{x(v)}" y1="110" y2="{y - 14}" stroke="#dfe3e9" stroke-width="1"/>' for v in range(0, 51, 10)]
     for v in range(0, 51, 10):
@@ -1330,10 +1410,11 @@ def report():
                                       "placebo kept": share([t["placebo"]["kept"] / tested(t["placebo"])], 1)[0], "linked": share([t["content words linked in the letters"]], 1)[0],
                                       "covered": share([t["letter verses covered"]], 1)[0], "in main figure": k in good}
 
-    # Reading by eye: which translation losses are our own mistakes?
-    with open(OUT / "hand-check-translations.tsv", encoding="utf8") as handle:
-        verdicts = collections.Counter(r["verdict"] for r in csv.DictReader(handle, delimiter="\t"))
-    with open(OUT / "hand-check-copies.tsv", encoding="utf8") as handle:
+    # Rereading one by one: which translation losses are our own mistakes?
+    with open(OUT / "reread-translations.tsv", encoding="utf8") as handle:
+        loss_rows = list(csv.DictReader(handle, delimiter="\t"))
+    verdicts = collections.Counter(r["verdict"] for r in loss_rows)
+    with open(OUT / "reread-copies.tsv", encoding="utf8") as handle:
         copy_rows = [r for r in csv.DictReader(handle, delimiter="\t")]
     copy_verdicts = collections.Counter(r["verdict"] for r in copy_rows)
     graded = [r["verdict"] for r in copy_rows if r["grade"] != "unknown"]
@@ -1342,14 +1423,34 @@ def report():
     luck = rng.binomial(read, true, len(found)) / read
     copy_true = sum(v in ("word missing", "another word") for v in graded) / len(graded)
     fair = found[:, 1] * luck
-    out["after reading by eye"] = {
+    out["after rereading"] = {
         "translation losses read": read, "verdicts": dict(verdicts), "copy differences read": sum(copy_verdicts.values()), "copy verdicts": dict(copy_verdicts),
         "translation": share([translation * true, *np.percentile(fair, (2.5, 97.5))], 1), "translation, only clear blurs": share([translation * verdicts["blurred"] / read], 1)[0],
         "copy": share([copy * copy_true])[0],
         "times, copies left as they are": [round(float(v), 1) for v in (translation * true / copy, *np.percentile(fair / found[:, 0], (2.5, 97.5)))]}
 
+    # The four Bibles differ in how often the program was right, so this range draws whole Bibles too. A separate generator keeps the other ranges as they were.
+    own = np.random.default_rng(SEED)
+    is_true = {k: np.array([r["verdict"] in ("blurred", "fine shade") for r in loss_rows if r["Bible"] == k]) for k in sorted({r["Bible"] for r in loss_rows})}
+    wide = []
+    for auto in found[:, 1]:
+        picked = [is_true[k] for k in own.choice(list(is_true), len(is_true))]
+        wide.append(auto * np.concatenate([own.choice(v, len(v)) for v in picked]).mean())
+    wide = np.array(wide)
+    out["after rereading"]["true losses among those read, by Bible"] = {k: [int(v.sum()), len(v)] for k, v in is_true.items()}
+    out["after rereading"]["translation, Bibles allowed to differ"] = share(np.percentile(wide, (2.5, 97.5)), 1)
+    out["after rereading"]["times, Bibles allowed to differ"] = [round(float(v), 1) for v in np.percentile(wide / found[:, 0], (2.5, 97.5))]
+
     # 3. Attempts to break it
     tests = {}
+    slipped = {k: set(v.split()) for k, v in data["verses where the word match looks wrong"].items()}
+    clean = {k: np.array([place[:8] not in slipped[k] for place in c.order]) for k in good}
+    sound = [r["verdict"] in ("blurred", "fine shade") for r in loss_rows if r["place"][:8] not in slipped[r["Bible"]]]
+    straight = float(np.median([loss(k, clean[k]) for k in good]))
+    tests["without verses where the word match looks wrong"] = [None, share([straight], 1)[0]]
+    tests["the same, after rereading"] = [None, share([straight * sum(sound) / len(sound)], 1)[0]]
+    tests["the same, losses read"] = [None, len(sound)]
+    tests["the same, verses left out"] = {k: len(slipped[k]) for k in good}
     agreed = np.array([all(w[t] == "0" for t in ("TR", "RP", "WH")) for w in words])
     tests["only words on which four printed editions agree"] = [share([np.median(rate(lost, seen, late, agreed))])[0], share([np.median([loss(k, agreed) for k in good])], 1)[0]]
     for ruler, name in (("=RP", "ruler: Byzantine text"), ("P46", "ruler: oldest manuscript, P46")):
@@ -1368,7 +1469,7 @@ def report():
     plain_copies = [i for i in late if c.names[i] not in COMMENTED and not c.names[i].startswith("L")]
     tests["without commentaries and lectionaries"] = [share([np.median(rate(lost, seen, plain_copies))])[0], None]
     tests["without commentaries and lectionaries, number"] = [len(plain_copies), None]
-    tests["all twelve modern translations, no quality gate"] = [None, share([np.median([loss(k) for k in keys])], 1)[0]]
+    tests["all thirteen modern translations, no quality gate"] = [None, share([np.median([loss(k) for k in keys])], 1)[0]]
     for n, letter in enumerate(LETTERS):
         cols = np.array([whole[k] == n for k in c.order])
         rows = [i for i in late if letters_of[i][n]]
@@ -1416,10 +1517,16 @@ def report():
     out["secure, open, disputed"] = summary
     ranked = []
     early = early_witnesses(c)
+    kin = {n: "010+012" if n == "06" else v for n, v in early.items()}   # Claromontanus shares much with 010 and 012
+    joined = lists(c, kin)[0]
+    joined = [v for k, v in joined.items() if isinstance(k, str)]
+    out["disputed share if 06, 010 and 012 count as one copy"] = share([joined.count("disputed") / len(joined)], 1)[0]
     for k in c.order:
         if status.get(k) != "disputed":
             continue
         rivals = [(e, key) for key, e in readings[k].items() if len(e[1]) >= 2 and e[0].most_common(1)[0][0][1] in ("meaning", "unknown")]
+        if not rivals:   # a little word inside a phrase that was left out: the phrase is listed under its main word
+            continue
         e, key = max(rivals, key=lambda r: len(r[0][1]))
         later = np.mean([n in e[2] for i, n in enumerate(c.names) if c.century[i] >= 10 and c.rules[i, c.index[k]] >= 0])
         ranked.append((k, c.words[c.index[k]]["word"], key[0] + e[0].most_common(1)[0][0][0], len(e[1]), int(have[c.index[k]]), round(float(later), 2)))
@@ -1439,7 +1546,7 @@ def report():
 
 
 def sample():
-    """Draw 100 copying differences and 100 translation losses at random and write them out for reading by eye."""
+    """Draw 100 copying differences and 100 translation losses at random and write them out for rereading."""
     rng = np.random.default_rng(SEED + 1)   # the first sample, with SEED, found a mistake in our code: see the page
     c = Copies()
     pool = [(spot, form, rule, grade, w) for spot, form, rule, grade, who in c.readings if grade in ("near", "different", "missing", "unknown")
@@ -1500,6 +1607,32 @@ def spelled(key):
     return {k: v.strip() for k, v in out.items()}
 
 
+def written_labels():
+    """{(place or "*", levelled form): (Portuguese, English or "")}, written for this study. No other label is shown in Portuguese."""
+    rows = [line.split("\t") for line in (OUT / "labels.tsv").read_text(encoding="utf8").splitlines()[1:]]
+    return {(r[0], " ".join(level(plain(x)) for x in r[1].split())): (r[2], r[3].strip("-")) for r in rows}
+
+
+# The Greek reflexive also serves the second person when the speaker quotes a command.
+ENGLISH = {("45013009", "εαυτον"): "yourself, or himself", ("48005014", "εαυτον"): "yourself, or himself"}
+
+
+ARTICLES = set("ο η το οι αι τα του τησ τω τη των τοισ ταισ τον την τουσ τασ".split())
+
+
+def hidden_matches(rendered, words):
+    """{Bible: places} whose word match is not shown: found by the program or by reading the verses in alignment-check.tsv."""
+    base = verse_table(words)
+    out = {}
+    for k in SHOWN:
+        verses, single = shifted(rendered[k], words, k == "JFA11")
+        out[k] = single | {w["id"] for v in verses for w in base[v]}
+    for line in (OUT / "alignment-check.tsv").read_text(encoding="utf8").splitlines()[1:]:
+        verse, k, _, which = line.split("\t")
+        out[k] |= {w["id"] for w in base[verse]} if which == "all" else {base[verse][int(n) - 1]["id"] for n in which.split() if n != "-"}
+    return out
+
+
 def page():
     """One data file per letter for the site, and a small file with the totals and the most divided words."""
     words = reference()
@@ -1510,6 +1643,9 @@ def page():
     results = json.loads((OUT / "results.json").read_text(encoding="utf8"))
     lexicon = Lexicon(words)
     rendered = {k: king_james(words)[0] if k == "KJV" else by_hand(k) for k in SHOWN}
+    unseen = hidden_matches(rendered, words)
+    dark = [sum(verse[:2] in ("45", "48", "49") and all(w["id"] in unseen[k] for w in ws) for verse, ws in base.items()) for k in SHOWN]
+    by_hand_label = written_labels()
     # Which other Greek words stand behind the same English or Portuguese word?
     common = {k: collections.Counter(t for r in rendered[k].values() for t in set(r)) for k in SHOWN}
     paired = {k: collections.Counter((t, info[i]["lemma"]) for i, r in rendered[k].items() if i in info for t in set(r)) for k in SHOWN}
@@ -1517,7 +1653,6 @@ def page():
     main = lambda k, r, l: max(r, key=lambda t: (paired[k][t, l] / common[k][t] ** 0.5, t))
     behind = {k: collections.defaultdict(collections.Counter) for k in SHOWN}
     of_word = {k: collections.Counter(info[i]["lemma"] for i in rendered[k] if i in info) for k in SHOWN}
-    label = {k: collections.defaultdict(collections.Counter) for k in SHOWN}
     heads = {}
     for w in words:
         heads.setdefault(w["lemma"], w["head"])
@@ -1525,9 +1660,6 @@ def page():
             for k in SHOWN:
                 if w["id"] in rendered[k]:
                     behind[k][main(k, rendered[k][w["id"]], w["lemma"])][w["lemma"]] += 1
-        for k in ("KJV", "JFA11"):
-            if w["id"] in rendered[k]:
-                label[k][w["lemma"]][" ".join(rendered[k][w["id"]])] += 1
 
     glossed = collections.defaultdict(collections.Counter)
     for w in words:
@@ -1538,16 +1670,20 @@ def page():
         usual[w["lemma"]][re.sub(r"[\[\]]", "", w["gloss"])] += 1
     lemmas_of = lambda form: {l for l, _ in lexicon.forms.get(level(form), ())} & set(heads)
 
-    def meaning(form, instead=None):
+    def meaning(form, place, instead=None):
         """Short English and Portuguese labels. Another form of the word it stands in for gets "~" where no form-specific gloss exists."""
         if not form:
             return ["", ""]
         exact, lemmas = glossed.get(level(form)), sorted(lemmas_of(form), key=lambda l: (-sum(usual[l].values()), l))
-        if instead and instead in lemmas:
-            return [exact.most_common(1)[0][0].strip("- ") if exact else "~", "~"]
-        english = (exact or (usual[lemmas[0]] if lemmas else collections.Counter({"": 1}))).most_common(1)[0][0].strip("- ")
-        portuguese = label["JFA11"][lemmas[0]].most_common(1)[0][0] if lemmas and label["JFA11"][lemmas[0]] else ""
-        return [english, " ".join(t.capitalize() if t in ("deus", "christo", "jesus", "senhor") else t for t in portuguese.split())]
+        same = bool(instead) and instead in lemmas
+        local, english = by_hand_label.get((place, level(form))) or by_hand_label.get(("*", level(form))) or ("~" if same else "", "")
+        if english:
+            return [english, local]
+        if (place[:8], plain(form)) in ENGLISH:
+            return [ENGLISH[place[:8], plain(form)], local]
+        if same:
+            return [exact.most_common(1)[0][0].strip("- ") if exact else "~", local]
+        return [(exact or (usual[lemmas[0]] if lemmas else collections.Counter({"": 1}))).most_common(1)[0][0].strip("- "), local]
     ending = lambda text: re.sub("σ(?= |$)", "ς", text)   # sigma as printed at the end of a word
     early = early_witnesses(c)
     texts = {k: spelled(k) for k in SHOWN}
@@ -1575,33 +1711,45 @@ def page():
                     count = sum(later[c.row[x]] for x in who)
                     if olds or count * 20 >= (later & seen).sum():
                         entries.append({"sign": sign, "form": form, "rule": rule, "old": olds, "votes": votes, "who": who, "later": int(count), "ed": sum(v for e, v in editions.items() if e in who)})
-                added = [e for e in entries if e["sign"]]
-                groups = []
-                for e in sorted(added, key=lambda e: -len(e["who"])):   # words added together become one phrase
-                    home = next((g for g in groups if len(g[0]["who"] & e["who"]) >= 0.8 * len(g[0]["who"] | e["who"])), None)
-                    home.append(e) if home else groups.append([e])
-                out = [[0 if e["form"] else 1, ending(e["form"]), *meaning(e["form"], w["lemma"]), RULES.index(e["rule"]), e["old"], e["later"], e["ed"]]
+                # Added words: each copy is listed once, under the exact words it adds, so no copy is credited with words it lacks.
+                bag = collections.defaultdict(dict)
+                for (sign, lev, rule), (forms, votes, who) in readings[w["id"]].items():
+                    if sign:
+                        for x in who:
+                            bag[x][lev] = max(bag[x].get(lev, 0), RULES.index(rule))
+                groups = collections.defaultdict(list)
+                spoken = {}
+                for x in sorted(bag, key=lambda x: (x.startswith("="), x)):
+                    want = bag[x]
+                    if x in transcripts:
+                        text = [t[0] for t in transcripts[x].get((int(verse[2:5]), int(verse[5:])), []) if t]
+                        near = [level(t) for t in text]
+                        spans = [(j - i, i, j) for i in range(len(text)) for j in range(i + len(want), min(len(text), i + 2 * len(want) + 4) + 1) if set(want) <= set(near[i:j])]
+                        _, i, j = min(spans) if spans else (0, 0, 0)
+                        phrase = [t for t in text[i:j] if level(t) in want] or sorted(want)
+                    else:   # a printed edition: borrow the word order of a copy that adds the same words
+                        phrase = next((spoken[y] for y in spoken if set(bag[y]) == set(want)), sorted(want))
+                    spoken[x] = phrase
+                    groups[" ".join(map(level, phrase))].append(x)
+                out = [[0 if e["form"] else 1, ending(e["form"]), *meaning(e["form"], w["id"], w["lemma"]), RULES.index(e["rule"]), e["old"], e["later"], e["ed"], int(bool(e["form"]) and loose(level(e["form"])) == loose(w["level"]))]
                        for e in sorted((e for e in entries if not e["sign"]), key=lambda e: (-len(e["votes"]), -e["later"]))]
-                for g in groups:
-                    witness = next((x for x in sorted(set.intersection(*(e["who"] for e in g)) or g[0]["who"]) if x in transcripts), None)
-                    text = [t[0] for t in transcripts[witness].get((int(verse[2:5]), int(verse[5:])), []) if t] if witness else []
-                    want = [level(e["form"]) for e in g]
-                    spans = [(j - i, i, j) for i in range(len(text)) for j in range(i + len(g), min(len(text), i + len(g) + 4) + 1) if set(want) <= set(map(level, text[i:j]))]
-                    if spans:   # keep the order of the copy, and a word that the phrase has twice
-                        _, i, j = min(spans)
-                        order = [level(t) for t in text[i:j]]
-                        phrase = " ".join(t for t in text[i:j] if level(t) in want)
-                        g.sort(key=lambda e: order.index(level(e["form"])))
-                    else:
-                        phrase = " ".join(e["form"] for e in g)
-                    glosses = [meaning(e["form"]) for e in g]
-                    out.append([2, ending(phrase), " ".join(x[0] for x in glosses if x[0]), " ".join(x[1] for x in glosses if x[1]), max(RULES.index(e["rule"]) for e in g),
-                                g[0]["old"], g[0]["later"], g[0]["ed"]])
+                extra = []
+                for who in groups.values():
+                    olds = "".join(sorted(mark[x] for x in who if x in mark))
+                    count = int(sum(later[c.row[x]] for x in who))
+                    if olds or count * 20 >= (later & seen).sum():
+                        phrase = collections.Counter(" ".join(spoken[x]) for x in who).most_common(1)[0][0]
+                        glosses = [meaning(t, w["id"]) for t in phrase.split()]
+                        known = [x[1] for t, x in zip(phrase.split(), glosses) if t not in ARTICLES]
+                        local, english = by_hand_label.get((w["id"], " ".join(map(level, phrase.split())))) or (" ".join(known) if all(known) and "~" not in known else "", "")
+                        extra.append([2, ending(phrase), english or " ".join(x[0] for x in glosses if x[0]), local, max(max(bag[x].values()) for x in who),
+                                      olds, count, sum(v for e, v in editions.items() if e in who), 0])
+                out += sorted(extra, key=lambda e: (-len(e[5]), -e[6], e[1]))
                 shown = []
                 for k in SHOWN:
                     r = rendered[k].get(w["id"])
-                    if not r:
-                        shown.append(0)
+                    if not r or w["kind"] == "det" or w["id"] in unseen[k]:   # 0 none found, 1 looks wrong and is hidden, 2 articles are not matched
+                        shown.append(2 if w["kind"] == "det" else 1 if w["id"] in unseen[k] else 0)
                         continue
                     capital = {tidy(t): t for t in reversed(re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", texts[k].get(verse, "")))}
                     phrase = " ".join(capital.get(t, t) for t in r)
@@ -1623,8 +1771,9 @@ def page():
         tops[name] = {"lengths": [max(v) for v in chapters.values()], "shares": results["secure, open, disputed"][letter]["standard"], "strict": results["secure, open, disputed"][letter]["strict"],
                       "calm": results["secure, open, disputed"][letter]["verses with no disputed word"], "words": len([k for k in c.order if k.startswith(str(number))]),
                       "copies": sum(bool(c.whole[i, c.index[str(number) + "001001001"]]) and not n.startswith("=") for i, n in enumerate(c.names)),
-                      "divided": [[int(r[0][2:5]), int(r[0][5:8]), int(r[0][8:]) - 1, r[1], ending(r[2]), *meaning(r[2].lstrip("+"), None if r[2].startswith("+") else info[r[0]]["lemma"]), re.sub(r"[\[\]]", "", info[r[0]]["gloss"]).strip("- "), meaning(plain(r[1]))[1], r[3], r[4]] for r in ranked[:12]]}
-    facts = {"copy": results["main"]["copy"], "translation": results["after reading by eye"]["translation"], "raw": results["main"]["translation"], "times": results["after reading by eye"]["times, copies left as they are"],
+                      "divided": [[int(r[0][2:5]), int(r[0][5:8]), int(r[0][8:]) - 1, r[1], ending(r[2]), *meaning(r[2].lstrip("+"), r[0], None if r[2].startswith("+") else info[r[0]]["lemma"]), by_hand_label.get((r[0], level(plain(r[1]))), ("", ""))[1] or re.sub(r"[\[\]]", "", info[r[0]]["gloss"]).strip("- "), by_hand_label.get((r[0], level(plain(r[1]))), ("", ""))[0], r[3], r[4]] for r in ranked[:12]]}
+    facts = {"copy": results["main"]["copy"], "translation": results["after rereading"]["translation"], "raw": results["main"]["translation"], "wide": results["after rereading"]["translation, Bibles allowed to differ"],
+             "hidden": dark, "oldest": round(results["after rereading"]["translation"][0] / results["tests"]["ruler: oldest manuscript, P46"][0], 1), "times": results["after rereading"]["times, copies left as they are"],
              "bibles": results["two bibles"]["King James"]["share"], "all": results["secure, open, disputed"]["all"]["standard"], "letters": tops}
     (ROOT / "public/words-index.js").write_text("window.wordsIndex=" + json.dumps(facts, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf8")
     for path in sorted((ROOT / "public").glob("words-*.js")):
@@ -1634,6 +1783,8 @@ def page():
 IGNTP = "https://edata.bham.ac.uk/"
 FILES = {"Romans.zip": IGNTP + "1111/5/Romans-transcriptions.zip", "Galatians.zip": IGNTP + "1107/7/Galatians-transcriptions.zip",
          "Ephesians.zip": IGNTP + "1109/7/Ephesians-transcriptions.zip", "kjv.zip": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip"}
+# eBible rebuilds this file under one address, so the copy used here, built on 25 December 2026, is named by its checksum.
+KJV_SHA256 = "66d1480f2ce891547d0006cde812eafca759876d74d928b161770475a1e2e56e"
 # Folder: repository, commit, the paths needed, and the subfolder that holds them.
 REPOSITORIES = {
     "alignments": ("Clear-Bible/Alignments", "c99bd0ae6946775f932517656308ca19fc706921", None, ""),
@@ -1656,6 +1807,8 @@ def fetch():
             with urllib.request.urlopen(request) as source, open(part, "wb") as target:
                 shutil.copyfileobj(source, target)
             part.rename(RAW / name)
+    if hashlib.sha256((RAW / "kjv.zip").read_bytes()).hexdigest() != KJV_SHA256:
+        print("Warning: the King James file has changed since this study, so its figures may move slightly.")
     for name, (repository, commit, paths, inside) in REPOSITORIES.items():
         if (RAW / name).exists():
             continue

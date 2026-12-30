@@ -38,6 +38,12 @@ assert status[peace] == "disputed" and {"01", "03", "02", "04"} <= carries(peace
 fruit = place(49, 5, 9, "φωτὸς")
 assert "P46" in carries(fruit, "πνευματοσ") and "03" not in carries(fruit, "πνευματοσ")
 assert status[place(45, 5, 1, "πίστεως")] == "secure"
+# "Males" in Romans 1:27 has two spellings and no dispute. A phrase left out as a whole is one dispute.
+assert all(status[k] != "disputed" for k in copies.order if k.startswith("45001027"))
+assert all(status[k] == "disputed" for k in copies.order if k.startswith("45016024"))
+assert status[place(49, 1, 1, "Ἐφέσῳ")] == "disputed" and status[next(k for k in copies.order if k.startswith("49001001") and k > place(49, 1, 1, "οὖσιν"))] == "disputed"
+verdicts = [line.split("\t") for line in (t.OUT / "sound-alikes.tsv").read_text(encoding="utf8").splitlines()[1:]]
+assert len(verdicts) == 63 and {v[5] for v in verdicts} == {"real", "same sense"} and [v[5] for v in verdicts if v[0] == peace] == ["real"]
 
 # The data on the site is the same list.
 total = {"secure": 0, "open": 0, "disputed": 0}
@@ -50,6 +56,30 @@ for letter in t.LETTERS:
                 total[("secure", "open", "disputed")[word[2]]] += 1
                 assert all(len(set(r[5])) == len(r[5]) and set(r[5]) <= {chr(65 + i) if i < 26 else chr(71 + i) for i in range(len(page["copies"]))} for r in word[5])
 assert total == {s: sum(v == s for v in status.values()) for s in total}
+
+def verse(letter, chapter, number):
+    text = (t.ROOT / f"public/words-{letter}.js").read_text(encoding="utf8")
+    page = json.loads(text[text.index("=") + 1:text.rindex(";")])
+    names = lambda marks: {page["copies"][ord(m) - 65 if m < "a" else ord(m) - 71][0] for m in marks}
+    return page["chapters"][str(chapter)][str(number)][1], names
+# Romans 8:1: Alexandrinus stops after "walk not according to the flesh". Only later copies go on to "but after the Spirit".
+words, names = verse("romans", 8, 1)
+added = {r[1]: names(r[5]) for r in words[-1][5] if r[0] == 2}
+assert "02" in added["μη κατα σαρκα περιπατουσιν"] and not any("02" in who for text, who in added.items() if "πνευμα" in text)
+words, names = verse("romans", 8, 24)
+added = {r[1]: names(r[5]) for w in words for r in w[5] if r[0] == 2}
+assert {"06", "010", "012"} <= added["τι"] and not {"06", "010", "012"} & added["τι και"]
+# Translations whose word match slipped are not shown: 1 means hidden, 2 an article.
+words, _ = verse("romans", 1, 27)
+assert all(w[6][k] in (1, 2) for w in words for k in (0, 2, 3)) and any(isinstance(w[6][1], (str, list)) for w in words)
+words, _ = verse("galatians", 2, 20)
+assert all(w[6][2] in (1, 2) for w in words) and "faith" in str(next(w[6][0] for w in words if w[0] == "πίστει"))
+assert not any("might live" in str(w[6]) for w in words)
+# Portuguese labels are written one by one, so every word on the most divided lists has one.
+index = (t.ROOT / "public/words-index.js").read_text(encoding="utf8")
+index = json.loads(index[index.index("=") + 1:index.rindex(";")])
+assert all(row[8] and (row[6] or not row[4]) for letter in index["letters"].values() for row in letter["divided"])
+assert not any(line != line.rstrip() for line in (t.OUT / "witnesses.tsv").read_text(encoding="utf8").splitlines())
 
 # The checks that would expose a broken measuring tool.
 planted = saved["planted changes found"]

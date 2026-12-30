@@ -8,7 +8,7 @@ const Words = (() => {
     ephesians: ["Ephesians", "Efésios"],
   };
   const bibles = [
-    ["King James, 1611", "King James, 1611"],
+    ["King James, 1769 text", "King James, texto de 1769"],
     ["Young, 1862", "Young, 1862"],
     ["Berean, 2022", "Berean, 2022"],
     ["Almeida, 1911", "Almeida, 1911"],
@@ -32,6 +32,7 @@ const Words = (() => {
     T("Too few copies", "Poucas cópias"),
   ];
   const keys = ["secure", "open", "disputed", "few"];
+  const hidden = (i) => number(facts().hidden[i]);
   const esc = (s) =>
     String(s)
       .replaceAll("&", "&amp;")
@@ -122,8 +123,8 @@ const Words = (() => {
       )}</p>
       <h2>${T("Did copying or translation change the text more?", "O que mudou mais o texto, a cópia ou a tradução?")}</h2>
       <p>${T(
-        `Translation, by about ten times. A typical Greek copy from the 12th century or later differs from the modern edition in ${range(f.copy)} of its nouns, verbs, adjectives and adverbs. In a typical translation, a careful reader could not tell which Greek word stood there for about ${range(f.translation)}.`,
-        `A tradução, cerca de dez vezes mais. Uma cópia grega típica do século XII ou posterior difere da edição moderna em ${range(f.copy)} dos substantivos, verbos, adjetivos e advérbios. Em uma tradução típica, um leitor atento não saberia dizer que palavra grega estava ali em cerca de ${range(f.translation)} dos casos.`,
+        `Translation, by about ten times. Measured against the oldest manuscript instead of the modern edition, by between four and five times. A typical Greek copy from the 12th century or later differs from the modern edition in ${range(f.copy)} of its nouns, verbs, adjectives and adverbs. In a typical translation, a careful reader could not tell which Greek word stood there for about ${range(f.translation)}. If the error of our program differs from one Bible to another, the range widens to ${number(f.wide[0], 0)}% to ${number(f.wide[1], 0)}%.`,
+        `A tradução, cerca de dez vezes mais. Se a régua for o manuscrito mais antigo, e não a edição moderna, de quatro a cinco vezes mais. Uma cópia grega típica do século XII ou posterior difere da edição moderna em ${range(f.copy)} dos substantivos, verbos, adjetivos e advérbios. Em uma tradução típica, um leitor atento não saberia dizer que palavra grega estava ali em cerca de ${range(f.translation)} dos casos. Se o erro do nosso programa varia de uma Bíblia para outra, a faixa vai de ${number(f.wide[0], 0)}% a ${number(f.wide[1], 0)}%.`,
       )}</p>
       <p>${T(
         `A blurred word is not a mistake. Greek has two words for “know” and English has one. When the Berean Bible uses a word that the King James lacks, the two Bibles rest on different Greek only ${number(f.bibles[0])}% of the time.`,
@@ -139,8 +140,16 @@ const Words = (() => {
         "“Segura” quer dizer que as cópias antigas concordam. Não quer dizer que a palavra seja verdadeira, nem que nada mudou antes da cópia mais antiga, de cerca de 200 DC. São três cartas do Novo Testamento cristão. O resultado não vale para a Bíblia hebraica, o Alcorão ou outra escritura.",
       )}</p>
       <p>${T(
-        "A program compared the copies and the translations, so some words are sorted wrongly. 200 of its decisions were reread one by one, and the verdicts are published. No person who reads Greek has checked them yet. English glosses are aids, not translations. Almeida’s words were matched to the Greek by computer, by way of Spanish, and about one content word in six has no match.",
-        "Um programa comparou as cópias e as traduções, e por isso algumas palavras estão mal classificadas. 200 decisões foram relidas, uma a uma, e os vereditos estão publicados. Nenhuma pessoa que lê grego os conferiu ainda. As palavras de Almeida foram ligadas ao grego por computador, por meio do espanhol, e cerca de uma em cada seis palavras de conteúdo ficou sem ligação.",
+        "A program compared the copies and the translations, so some words are sorted wrongly. 200 of its decisions were reread one by one, and 63 disputes between words that sounded alike. The verdicts are published. No person did this rereading, and no person who reads Greek has checked it yet. English and Portuguese labels are aids, not translations. Portuguese labels appear only where one was written for this site.",
+        "Um programa comparou as cópias e as traduções, e por isso algumas palavras estão mal classificadas. 200 decisões foram relidas, uma a uma, além de 63 disputas entre palavras que soavam iguais. Os vereditos estão publicados. Nenhuma pessoa fez essa releitura, e nenhuma pessoa que lê grego a conferiu ainda. As legendas em inglês e português ajudam, mas não são traduções. As legendas em português só aparecem onde foram escritas para este site.",
+      )}</p>
+      <p>${T(
+        `Each translation was matched to the Greek word by word in files made by others, and those matches sometimes slip to a neighbouring word. We hide the match where it looks wrong. That is whole verses in ${hidden(0)} of 734 for the King James, ${hidden(1)} for Young, ${hidden(2)} for the Berean and ${hidden(3)} for Almeida, which was matched by computer. We read 81 verses one by one in all four, among them the first of each chapter and many of the best known. Elsewhere, compare a surprising match with the verse itself.`,
+        `Cada tradução foi ligada ao grego, palavra por palavra, em arquivos feitos por outros, e a ligação às vezes escorrega para a palavra vizinha. Escondemos a ligação onde ela parece errada. Isso atinge versículos inteiros em ${hidden(0)} de 734 na King James, ${hidden(1)} em Young, ${hidden(2)} na Berean e ${hidden(3)} em Almeida, ligada por computador. Lemos 81 versículos, um a um, nas quatro, entre eles o primeiro de cada capítulo e muitos dos mais conhecidos. Nos demais, compare uma ligação estranha com o próprio versículo.`,
+      )}</p>
+      <p>${T(
+        "The pages compare words. They do not cover punctuation or accents, so they are silent on where the sentence ends in Romans 9:5 and on whether Junia in Romans 16:7 is a woman’s name. Copies made for reading in church often open a passage with a word such as “brothers”.",
+        "As páginas comparam palavras. Não cobrem pontuação nem acentos, e por isso nada dizem sobre onde a frase termina em Romanos 9:5 nem sobre se Júnia, em Romanos 16:7, é nome de mulher. Cópias feitas para leitura na igreja costumam abrir o trecho com uma palavra como “irmãos”.",
       )}</p>
       ${refs([
         {
@@ -208,7 +217,12 @@ const Words = (() => {
       T("Fewer than three early copies preserve this word.", "Menos de três cópias antigas preservam esta palavra."),
     ][state];
     const row = (what, r) => {
-      const label = gloss(T(r[2], r[3]));
+      const label =
+        r[0] === 0 && r[4] === 1
+          ? T("(another spelling)", "(outra grafia)")
+          : r[0] === 0 && r[4] === 2
+            ? T("(same word, in another place)", "(mesma palavra, em outra posição)")
+            : gloss(T(r[2], r[3]));
       const printed = editions.filter(([bit]) => r[7] & bit).map((e) => T(e[1], e[2]));
       return `<tr><td>${what}${label ? ` <span class="small">${label}</span>` : ""}${printed.length ? `<span class="small words-printed">${T("Also in: ", "Também em: ")}${printed.join("; ")}</span>` : ""}</td><td>${copies(r[5])}</td><td data-label="${T("Later copies: ", "Cópias posteriores: ")}">${share(r[6], later)}</td></tr>`;
     };
@@ -224,10 +238,14 @@ const Words = (() => {
           ),
         )
         .join("")}</tbody></table>`;
+    const alike = readings.some((r) => r[8] && r[4] === 6 && r[5].length > 1);
     const order = pt ? [3, 0, 1, 2] : [0, 1, 2, 3];
     const lines = order
       .map((i) => {
         const r = renderings[i];
+        if (r === 2) return "";
+        if (r === 1)
+          return `<li><strong>${T(...bibles[i])}</strong> ${T("not shown, because the word match looks wrong here", "não mostrada, porque a ligação entre as palavras parece errada aqui")}</li>`;
         if (!r)
           return `<li><strong>${T(...bibles[i])}</strong> ${T("no matching word found", "nenhuma palavra correspondente encontrada")}</li>`;
         if (typeof r === "string") return `<li><strong>${T(...bibles[i])}</strong> “${esc(r)}”</li>`;
@@ -237,8 +255,8 @@ const Words = (() => {
       })
       .join("");
     return `<h2><span lang="grc">${greek}</span> <small>${T("from", "de")} <span lang="grc">${head}</span></small> <b class="words-key ${keys[state]}">${[T("Secure", "Segura"), T("Open", "Aberta"), T("Disputed", "Disputada"), T("Too few copies", "Poucas cópias")][state]}</b></h2>
-      <p>${say}</p><div class="words-scroll">${table}</div>
-      <h3>${T("In translation", "Na tradução")}</h3><ul class="words-bibles">${lines}</ul>`;
+      <p>${say}${alike ? " " + T("The two forms sounded alike in later Greek, so some copies may only be misspelled.", "As duas formas soavam iguais no grego tardio, e por isso algumas cópias podem ter só um erro de grafia.") : ""}</p><div class="words-scroll">${table}</div>
+      <h3>${T("In translation", "Na tradução")}</h3>${lines ? `<ul class="words-bibles">${lines}</ul>` : `<p>${T("Greek articles are not matched to the translations.", "Os artigos gregos não são ligados às traduções.")}</p>`}`;
   }
 
   function show(chapter, verse) {
@@ -266,7 +284,7 @@ const Words = (() => {
       <div class="words-line" role="group" aria-label="${T("Greek words", "Palavras gregas")}">${words
         .map((w, i) => {
           const r = w[6][version];
-          return `<button data-word="${i}" class="${keys[w[2]]}" aria-pressed="${i === chosen}"><span lang="grc">${w[0]}</span><small>${r ? esc(typeof r === "string" ? r : r[0]) : "·"}</small><span class="words-say">${[T("Secure", "Segura"), T("Open", "Aberta"), T("Disputed", "Disputada"), T("Too few copies", "Poucas cópias")][w[2]]}</span></button>`;
+          return `<button data-word="${i}" class="${keys[w[2]]}" aria-pressed="${i === chosen}"><span lang="grc">${w[0]}</span><small>${typeof r === "number" ? "·" : esc(typeof r === "string" ? r : r[0])}</small><span class="words-say">${[T("Secure", "Segura"), T("Open", "Aberta"), T("Disputed", "Disputada"), T("Too few copies", "Poucas cópias")][w[2]]}</span></button>`;
         })
         .join("")}</div>
       <div id="words-panel" class="words-panel" aria-live="polite">${panel(words[chosen])}</div>`;

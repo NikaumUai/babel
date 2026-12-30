@@ -5,12 +5,12 @@
    "to": 5,
    "copies": 5,
    "content words not kept": [
-    1.24,
+    1.2,
     0.99,
     2.88
    ],
    "near": 0.27,
-   "different": 0.18,
+   "different": 0.16,
    "missing": 0.88,
    "unknown": 0.43,
    "per 100 words": {
@@ -19,7 +19,7 @@
     "article": 0.44,
     "connective": 0.41,
     "shade": 0.74,
-    "meaning": 0.97,
+    "meaning": 0.95,
     "unknown": 0.22
    }
   },
@@ -28,12 +28,12 @@
    "to": 8,
    "copies": 1,
    "content words not kept": [
-    2.02,
-    2.02,
-    2.02
+    2.0,
+    2.0,
+    2.0
    ],
    "near": 0.63,
-   "different": 0.51,
+   "different": 0.49,
    "missing": 0.87,
    "unknown": 0.61,
    "per 100 words": {
@@ -42,7 +42,7 @@
     "article": 0.9,
     "connective": 0.78,
     "shade": 1.71,
-    "meaning": 1.95,
+    "meaning": 1.94,
     "unknown": 0.35
    }
   },
@@ -51,19 +51,19 @@
    "to": 9,
    "copies": 15,
    "content words not kept": [
-    1.61,
+    1.53,
     1.19,
-    1.87
+    1.65
    ],
-   "near": 0.41,
-   "different": 0.33,
+   "near": 0.39,
+   "different": 0.29,
    "missing": 0.71,
    "unknown": 0.56,
    "per 100 words": {
     "spelling": 0.99,
     "order": 0.64,
     "article": 0.68,
-    "connective": 0.75,
+    "connective": 0.74,
     "shade": 1.48,
     "meaning": 1.7,
     "unknown": 0.41
@@ -74,21 +74,21 @@
    "to": 10,
    "copies": 21,
    "content words not kept": [
-    1.7,
-    1.27,
-    1.91
+    1.61,
+    1.13,
+    1.74
    ],
-   "near": 0.4,
-   "different": 0.3,
-   "missing": 0.94,
+   "near": 0.36,
+   "different": 0.26,
+   "missing": 0.89,
    "unknown": 0.34,
    "per 100 words": {
-    "spelling": 0.8,
+    "spelling": 0.86,
     "order": 0.58,
-    "article": 0.89,
+    "article": 0.88,
     "connective": 0.86,
-    "shade": 1.5,
-    "meaning": 1.86,
+    "shade": 1.44,
+    "meaning": 1.81,
     "unknown": 0.18
    }
   },
@@ -97,20 +97,20 @@
    "to": 11,
    "copies": 31,
    "content words not kept": [
-    1.46,
-    1.09,
-    1.65
+    1.3,
+    0.99,
+    1.64
    ],
-   "near": 0.46,
-   "different": 0.25,
+   "near": 0.4,
+   "different": 0.23,
    "missing": 0.54,
    "unknown": 0.23,
    "per 100 words": {
-    "spelling": 0.62,
+    "spelling": 0.65,
     "order": 0.56,
-    "article": 0.7,
+    "article": 0.68,
     "connective": 0.83,
-    "shade": 1.38,
+    "shade": 1.36,
     "meaning": 1.66,
     "unknown": 0.13
    }
@@ -120,21 +120,21 @@
    "to": 12,
    "copies": 42,
    "content words not kept": [
-    1.4,
-    1.26,
-    1.58
+    1.34,
+    1.21,
+    1.53
    ],
-   "near": 0.46,
-   "different": 0.28,
-   "missing": 0.56,
+   "near": 0.42,
+   "different": 0.27,
+   "missing": 0.55,
    "unknown": 0.27,
    "per 100 words": {
-    "spelling": 0.55,
+    "spelling": 0.57,
     "order": 0.62,
     "article": 0.73,
-    "connective": 0.84,
-    "shade": 1.35,
-    "meaning": 1.67,
+    "connective": 0.83,
+    "shade": 1.3,
+    "meaning": 1.65,
     "unknown": 0.13
    }
   },
@@ -143,20 +143,20 @@
    "to": 13,
    "copies": 43,
    "content words not kept": [
-    1.45,
-    1.27,
-    1.69
+    1.4,
+    1.23,
+    1.67
    ],
-   "near": 0.52,
-   "different": 0.35,
-   "missing": 0.68,
+   "near": 0.48,
+   "different": 0.34,
+   "missing": 0.67,
    "unknown": 0.26,
    "per 100 words": {
-    "spelling": 0.46,
+    "spelling": 0.49,
     "order": 0.66,
     "article": 0.72,
     "connective": 0.85,
-    "shade": 1.41,
+    "shade": 1.38,
     "meaning": 1.66,
     "unknown": 0.13
    }
@@ -166,21 +166,21 @@
    "to": 14,
    "copies": 49,
    "content words not kept": [
-    1.56,
-    1.37,
-    1.88
+    1.53,
+    1.33,
+    1.82
    ],
-   "near": 0.56,
-   "different": 0.32,
+   "near": 0.54,
+   "different": 0.29,
    "missing": 0.69,
    "unknown": 0.27,
    "per 100 words": {
-    "spelling": 0.49,
+    "spelling": 0.53,
     "order": 0.72,
     "article": 0.72,
     "connective": 0.94,
-    "shade": 1.42,
-    "meaning": 1.76,
+    "shade": 1.39,
+    "meaning": 1.75,
     "unknown": 0.15
    }
   },
@@ -189,21 +189,21 @@
    "to": 15,
    "copies": 28,
    "content words not kept": [
-    1.64,
-    1.25,
-    1.92
+    1.59,
+    1.19,
+    1.77
    ],
-   "near": 0.47,
-   "different": 0.3,
+   "near": 0.45,
+   "different": 0.27,
    "missing": 0.67,
    "unknown": 0.36,
    "per 100 words": {
-    "spelling": 0.6,
+    "spelling": 0.64,
     "order": 0.69,
     "article": 0.7,
     "connective": 0.95,
     "shade": 1.41,
-    "meaning": 1.79,
+    "meaning": 1.77,
     "unknown": 0.2
    }
   },
@@ -212,29 +212,29 @@
    "to": 17,
    "copies": 15,
    "content words not kept": [
-    1.89,
-    1.4,
-    2.76
+    1.76,
+    1.37,
+    2.67
    ],
-   "near": 0.49,
-   "different": 0.38,
-   "missing": 0.99,
+   "near": 0.45,
+   "different": 0.35,
+   "missing": 0.97,
    "unknown": 0.7,
    "per 100 words": {
-    "spelling": 0.57,
+    "spelling": 0.62,
     "order": 0.75,
     "article": 1.03,
     "connective": 1.12,
-    "shade": 1.81,
-    "meaning": 2.17,
+    "shade": 1.79,
+    "meaning": 2.14,
     "unknown": 0.33
    }
   }
  ],
  "change per century, 9th to 17th": [
   -0.036,
-  -0.174,
-  0.069
+  -0.175,
+  0.066
  ],
  "main": {
   "late copies": 177,
@@ -249,9 +249,9 @@
    "OHCB"
   ],
   "copy": [
-   1.55,
-   1.25,
-   1.82
+   1.46,
+   1.18,
+   1.74
   ],
   "translation": [
    29.8,
@@ -259,25 +259,25 @@
    38.1
   ],
   "times": [
-   19.3,
-   15.4,
-   27.1
+   20.4,
+   16.1,
+   28.6
   ],
   "most changed late copy": 7.27,
   "least changed translation": 21.3
  },
  "edges": {
-  "copy, unknown forms kept": 1.54,
-  "copy, unknown forms lost": 1.91,
+  "copy, unknown forms kept": 1.45,
+  "copy, unknown forms lost": 1.82,
   "translation, untestable words kept": 26.59,
   "translation, untestable words lost": 38.46,
   "translation, less the share of names our reader misses": 23.28
  },
  "parts of the loss": {
   "copy": {
-   "near": 0.51,
-   "different": 0.34,
-   "missing": 0.68
+   "near": 0.46,
+   "different": 0.29,
+   "missing": 0.65
   },
   "translation": {
    "near": 14.8,
@@ -511,7 +511,7 @@
    "in main figure": false
   }
  },
- "after reading by eye": {
+ "after rereading": {
   "translation losses read": 100,
   "verdicts": {
    "tool error": 35,
@@ -533,60 +533,108 @@
    24.7
   ],
   "translation, only clear blurs": 14.6,
-  "copy": 1.32,
+  "copy": 1.25,
   "times, copies left as they are": [
-   11.9,
-   9.0,
-   17.5
+   12.6,
+   9.4,
+   18.3
+  ],
+  "true losses among those read, by Bible": {
+   "BSB": [
+    18,
+    28
+   ],
+   "KJV": [
+    22,
+    27
+   ],
+   "RV09": [
+    15,
+    26
+   ],
+   "YLT": [
+    7,
+    19
+   ]
+  },
+  "translation, Bibles allowed to differ": [
+   12.4,
+   25.9
+  ],
+  "times, Bibles allowed to differ": [
+   8.3,
+   19.3
   ]
  },
  "tests": {
+  "without verses where the word match looks wrong": [
+   null,
+   27.9
+  ],
+  "the same, after rereading": [
+   null,
+   18.2
+  ],
+  "the same, losses read": [
+   null,
+   89
+  ],
+  "the same, verses left out": {
+   "KJV": 10,
+   "YLT": 27,
+   "BSB": 50,
+   "RV09": 41,
+   "AVD": 3,
+   "ONAV": 32,
+   "IRVHin": 55,
+   "OHCB": 0
+  },
   "only words on which four printed editions agree": [
-   0.93,
+   0.85,
    29.0
   ],
   "ruler: Byzantine text": [
-   1.42,
+   1.34,
    null
   ],
   "ruler: oldest manuscript, P46": [
-   4.25,
+   4.13,
    null
   ],
   "without the most changed tenth of copies": [
-   1.41,
+   1.36,
    null
   ],
   "one copy from each close group": [
-   1.66,
+   1.56,
    null
   ],
   "close groups": [
    45,
-   35
+   34
   ],
   "without commentaries and lectionaries": [
-   1.28,
+   1.24,
    null
   ],
   "without commentaries and lectionaries, number": [
    116,
    null
   ],
-  "all twelve modern translations, no quality gate": [
+  "all thirteen modern translations, no quality gate": [
    null,
    38.9
   ],
   "Romans alone": [
-   1.75,
+   1.71,
    29.9
   ],
   "Galatians alone": [
-   1.55,
+   1.49,
    32.3
   ],
   "Ephesians alone": [
-   1.23,
+   1.15,
    27.3
   ],
   "early fragments": [
@@ -603,10 +651,10 @@
    "words": 56158,
    "absent": 20265,
    "absent share": 36.1,
-   "absent words where the Greek differs": 905,
+   "absent words where the Greek differs": 901,
    "share": [
-    4.5,
-    4.1,
+    4.4,
+    4.0,
     4.9
    ],
    "share among words present": 2.3,
@@ -617,7 +665,7 @@
    "words": 56158,
    "absent": 21852,
    "absent share": 38.9,
-   "absent words where the Greek differs": 941,
+   "absent words where the Greek differs": 937,
    "share": [
     4.3,
     3.9,
@@ -716,7 +764,7 @@
    41598
   ],
   "05": [
-   93.0,
+   93.1,
    35188
   ],
   "P45": [
@@ -728,7 +776,7 @@
    11783
   ],
   "P47": [
-   93.2,
+   93.3,
    1364
   ],
   "P66": [
@@ -736,7 +784,7 @@
    5791
   ],
   "P72": [
-   96.0,
+   96.3,
    1764
   ],
   "P75": [
@@ -755,23 +803,23 @@
      90.3
     ],
     "open": [
-     7.5,
-     6.8,
-     8.4
+     7.2,
+     6.5,
+     8.0
     ],
     "disputed": [
-     3.2,
-     2.6,
-     3.7
+     3.5,
+     2.8,
+     4.3
     ]
    },
    "strict": {
     "secure": 64.5,
-    "open": 19.6,
-    "disputed": 15.9
+    "open": 16.7,
+    "disputed": 18.8
    },
-   "shade counted as disputed": 5.3,
-   "verses with no disputed word": 65.8
+   "shade counted as disputed": 5.4,
+   "verses with no disputed word": 69.3
   },
   "Galatians": {
    "words": 2226,
@@ -783,23 +831,23 @@
      86.8
     ],
     "open": [
-     10.6,
-     9.2,
+     10.7,
+     9.3,
      12.2
     ],
     "disputed": [
-     4.4,
-     3.4,
-     5.4
+     4.3,
+     3.3,
+     5.6
     ]
    },
    "strict": {
     "secure": 61.4,
-    "open": 21.0,
-    "disputed": 17.7
+    "open": 19.1,
+    "disputed": 19.5
    },
    "shade counted as disputed": 7.4,
-   "verses with no disputed word": 57.0
+   "verses with no disputed word": 59.1
   },
   "Ephesians": {
    "words": 2416,
@@ -811,23 +859,23 @@
      88.0
     ],
     "open": [
-     9.5,
-     8.3,
-     10.8
+     9.3,
+     8.0,
+     10.6
     ],
     "disputed": [
-     3.9,
-     3.2,
-     4.7
+     4.1,
+     3.3,
+     5.0
     ]
    },
    "strict": {
     "secure": 60.7,
-    "open": 21.7,
-    "disputed": 17.6
+    "open": 19.5,
+    "disputed": 19.8
    },
    "shade counted as disputed": 7.2,
-   "verses with no disputed word": 51.0
+   "verses with no disputed word": 53.5
   },
   "all": {
    "words": 11697,
@@ -839,25 +887,26 @@
      88.7
     ],
     "open": [
-     8.5,
-     7.9,
-     9.1
+     8.3,
+     7.7,
+     8.9
     ],
     "disputed": [
-     3.6,
-     3.2,
-     4.0
+     3.8,
+     3.3,
+     4.4
     ]
    },
    "strict": {
     "secure": 63.1,
-    "open": 20.3,
-    "disputed": 16.6
+    "open": 17.7,
+    "disputed": 19.1
    },
    "shade counted as disputed": 6.1,
-   "verses with no disputed word": 60.9
+   "verses with no disputed word": 63.9
   }
  },
+ "disputed share if 06, 010 and 012 count as one copy": 3.1,
  "most divided words": [
   [
    "45003022008",
@@ -922,14 +971,6 @@
    6,
    12,
    0.09
-  ],
-  [
-   "48004030016",
-   "κληρονομήσει",
-   "κληρονομηση",
-   9,
-   18,
-   0.63
   ],
   [
    "48005024004",
@@ -1204,14 +1245,6 @@
    0.81
   ],
   [
-   "45015024003",
-   "πορεύωμαι",
-   "πορευομαι",
-   5,
-   12,
-   0.42
-  ],
-  [
    "45016001007",
    "ἡμῶν",
    "υμων",
@@ -1380,14 +1413,6 @@
    0.82
   ],
   [
-   "45014008010",
-   "ἀποθνῄσκωμεν",
-   "αποθνησκομεν",
-   5,
-   13,
-   0.26
-  ],
-  [
    "45014010022",
    "θεοῦ",
    "χριστου",
@@ -1426,14 +1451,6 @@
    5,
    13,
    0.47
-  ],
-  [
-   "48001021005",
-   "κλίματα",
-   "κληματα",
-   6,
-   16,
-   0.28
   ],
   [
    "48006015005",
@@ -1548,14 +1565,6 @@
    0.07
   ],
   [
-   "45014008020",
-   "ἀποθνῄσκωμεν",
-   "αποθνησκομεν",
-   4,
-   11,
-   0.22
-  ],
-  [
    "45013014014",
    "ἐπιθυμίας",
    "επιθυμιαν",
@@ -1578,6 +1587,46 @@
    9,
    14,
    0.93
+  ],
+  [
+   "48002012014",
+   "ἦλθον",
+   "ηλθεν",
+   6,
+   17,
+   0.11
+  ],
+  [
+   "45005001006",
+   "ἔχομεν",
+   "εχωμεν",
+   8,
+   12,
+   0.37
+  ],
+  [
+   "45011020011",
+   "ὑψηλὰ",
+   "",
+   8,
+   12,
+   0.91
+  ],
+  [
+   "45015015004",
+   "ὑμῖν",
+   "+αδελφοι",
+   8,
+   12,
+   0.85
+  ],
+  [
+   "45015032004",
+   "ἐλθὼν",
+   "ελθω",
+   8,
+   12,
+   0.78
   ]
  ],
  "pairs": {

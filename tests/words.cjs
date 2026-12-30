@@ -37,9 +37,17 @@ const base = process.env.BABEL_URL || "https://babel.ac";
         await p.waitForFunction(() => location.search === "?chapter=5&verse=1");
         await p.selectOption("#words-chapter", "16");
         await p.waitForFunction(() => location.search === "?chapter=16&verse=1");
-        // The Greek edition has no 16:24. The page says so.
         await p.goBack();
         await p.waitForFunction(() => document.querySelector("#words-chapter").value === "5");
+        // Romans 1:27 has no disputed word, and its slipped King James matches are not shown.
+        await p.goto(new URL("/holy/manuscripts/romans?chapter=1&verse=27", base).href);
+        await chosen.waitFor();
+        assert.equal(await p.locator('.words-line [class*="disputed"]').count(), 0);
+        assert.match(await p.locator("#words-panel").textContent(), language === "pt" ? /King James, texto de 1769 não mostrada/ : /King James, 1769 text not shown/);
+        // Galatians opens on 2:20, where the Berean match slipped.
+        await p.goto(new URL("/holy/manuscripts/galatians", base).href);
+        await chosen.waitFor();
+        assert.match(await p.locator("#words-panel").textContent(), language === "pt" ? /Berean, 2022 não mostrada/ : /Berean, 2022 not shown/);
         await p.goto(new URL("/holy/manuscripts/ephesians", base).href);
         await p.locator(".words-divided a").first().click();
         await chosen.waitFor();
