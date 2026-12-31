@@ -70,6 +70,18 @@ const sections = {
     "Psalm 110 in Hebrew and Greek",
     "Compare the divine name and the two lords in Psalm 110 using images of the Aleppo Codex and Codex Sinaiticus.",
   ],
+  "/holy/manuscripts/romans": [
+    "How secure is each word of Romans?",
+    "Choose a verse of Romans to see which Greek words the earliest copies agree on, which they dispute, and which distinctions a translation blurs.",
+  ],
+  "/holy/manuscripts/galatians": [
+    "How secure is each word of Galatians?",
+    "Choose a verse of Galatians to see where the earliest Greek copies agree or differ, word by word, with the manuscripts behind each reading.",
+  ],
+  "/holy/manuscripts/ephesians": [
+    "How secure is each word of Ephesians?",
+    "Choose a verse of Ephesians to compare the earliest Greek copies word by word and find the other Greek words behind the same English word.",
+  ],
   "/holy/connections": [
     "Bible cross-references by chapter and verse",
     "Explore the connections between 1,189 chapters. Read paired passages and distinguish documented quotations from editorial associations.",

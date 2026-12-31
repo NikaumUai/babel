@@ -1145,11 +1145,12 @@ function bindViewer() {
 
 function manuscripts() {
   const paired = Site.path() === "/holy/manuscripts/psalm-110";
+  const letter = Words.known(Site.parts()[1]) && Site.parts()[1];
   const tabs =
     '<div class="tabs">' +
     db.witnesses
       .map((x, i) =>
-        tabLink(Site.witness(x.id), "w:" + i, tr(x.ref), !paired && i === wi),
+        tabLink(Site.witness(x.id), "w:" + i, tr(x.ref), !paired && !letter && i === wi),
       )
       .join("") +
     tabLink(
@@ -1158,8 +1159,10 @@ function manuscripts() {
       T("Psalm 110", "Salmo 110"),
       paired,
     ) +
+    Words.tabs(letter) +
     "</div>";
   if (paired) return tabs + psalmComparison();
+  if (letter) return tabs + Words.html();
   const w = db.witnesses[wi];
   const difference = (s, other) =>
     s
@@ -1418,7 +1421,7 @@ function applyRoute() {
       pair = defaultPair(next);
     }
   }
-  if (section === "manuscripts" && key !== "psalm-110") {
+  if (section === "manuscripts" && key !== "psalm-110" && !Words.known(key)) {
     const idx = db.witnesses.findIndex((x) => x.id === key);
     const next = idx < 0 ? 2 : idx;
     if (wi !== next) {
@@ -1453,6 +1456,7 @@ function render() {
   if (page() === "church") Church.bind();
   if (page() === "religions") Religions.bind();
   if (page() === "homily") Liturgy.bind();
+  if (page() === "manuscripts" && Words.known(Site.parts()[1])) Words.bind();
   if (page() === "authors") Authorship.bind(authorState);
   if (page() === "contradictions") Contradictions.bind(topicState);
   if (page() === "books") {

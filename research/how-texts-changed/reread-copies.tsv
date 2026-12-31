@@ -1,0 +1,101 @@
+place	copy	Greek word	reading	rule	grade	verdict
+45001026013	012	θήλειαι	θηλειδι	unknown	unknown	slip in the same word
+45002016016	01	Χριστοῦ	χυ	unknown	unknown	tool error
+45002017007	61	ἐπαναπαύῃ	επαναπανη	unknown	unknown	slip in the same word
+45003002001	0319	πολὺ	πολι	meaning	different	tool error
+45003026003	1798	ἀνοχῇ	-	meaning	missing	word missing
+45003028005	03	ἄνθρωπον	αρθρωπον	unknown	unknown	slip in the same word
+45003031003	1359	καταργοῦμεν	καταργωμεν	unknown	unknown	slip in the same word
+45004010009	69	ἀκροβυστίᾳ	-	meaning	missing	word missing
+45004017021	1935	ὄντα	-	meaning	missing	word missing
+45005005011	2853	ἐκκέχυται	εγκεχυται	unknown	unknown	slip in the same word
+45007014010	1	σάρκινός	σαρκικοσ	shade	near	another word
+45007017009	1297	οἰκοῦσα	ενοικουσα	shade	near	another word
+45007018005	2400	οἰκεῖ	ουκει	unknown	unknown	slip in the same word
+45007019010	2012	θέλω	μισω	meaning	different	another word
+45007025001	1838	χάρις	ευχαριστω	shade	near	another word
+45007025001	1877	χάρις	ευχαριστω	shade	near	another word
+45007025001	35	χάρις	ευχαριστω	shade	near	another word
+45008001003	06	νῦν	-	meaning	missing	word missing
+45008006012	2102	ζωὴ	-	meaning	missing	word missing
+45008011019	1505	Ἰησοῦν	-	meaning	missing	word missing
+45008013005	451	ζῆτε	ζητι	meaning	different	tool error
+45008020005	010	κτίσις	κατισεισ	unknown	unknown	slip in the same word
+45008026001	2344	Ὡσαύτως	αυτοσ	meaning	missing	word missing
+45008026015	1751	δεῖ	δη	meaning	missing	tool error
+45008026022	1852	ὑπερεντυγχάνει	υπερεντυχανει	unknown	unknown	slip in the same word
+45009011009	1969	φαῦλον	κακον	shade	near	another word
+45009019007	1751	μέμφεται	μεφεται	unknown	unknown	slip in the same word
+45009020014	L2010	πλάσμα	πλασματι	unknown	unknown	slip in the same word
+45009021008	1973	πηλοῦ	-	meaning	missing	word missing
+45009021008	608	πηλοῦ	-	meaning	missing	word missing
+45009027018	L1440	θαλάσσης	θασασσησ	unknown	unknown	slip in the same word
+45009029009	451	ἐγκατέλιπεν	κατελιπεν	shade	near	another word
+45009030010	2853	κατέλαβεν	-	meaning	missing	word missing
+45010001004	2685	εὐδοκία	επιθυμια	meaning	different	another word
+45010006006	L60	οὕτως	ουτοσ	meaning	missing	tool error
+45010020003	012	ἀποτολμᾷ	-	meaning	missing	word missing
+45011007008	1875	ἐπέτυχεν	-	meaning	missing	word missing
+45011020004	1838	ἐξεκλάσθησαν	εξεκασθησαν	unknown	unknown	slip in the same word
+45011020011	L1159	ὑψηλὰ	-	meaning	missing	tool error
+45011020012	1881	φρόνει	υψηλοφρονει	shade	near	another word
+45011020012	629	φρόνει	υψηλοφρονει	shade	near	another word
+45011031012	1999	νῦν	-	meaning	missing	word missing
+45012002005	38	αἰῶνι	αιωνιω	shade	near	another word
+45012007002	L1440	διακονίαν	διακονων	shade	near	another word
+45012016009	025	φρονοῦντες	-	meaning	missing	word missing
+45013002009	451	διαταγῇ	δυναμει	meaning	different	another word
+45013004027	06	ὀργὴν	-	meaning	missing	word missing
+45013011005	L23	καιρόν	αδελφοι	meaning	different	reading starts or ends here
+45014001010	1999	διαλογισμῶν	λογισμων	shade	near	another word
+45014006012	1886	εὐχαριστεῖ	φρονει	meaning	different	word missing
+45014022010	1909	θεοῦ	-	meaning	missing	word missing
+45015004008	330	ἐγράφη	προεγραφη	shade	near	another word
+45015011002	1963	πάλιν	-	meaning	missing	word missing
+45015013021	1886	ἐλπίδι	ελπι	unknown	unknown	slip in the same word
+45015022007	61	ἐλθεῖν	-	meaning	missing	tool error
+45015023018	2197	ἱκανῶν	πολλων	shade	near	another word
+45015026006	90	κοινωνίαν	κοινον	meaning	different	another word
+45016005010	010	ἀγαπητόν	αγαπον	unknown	unknown	slip in the same word
+45016016010	L2010	πᾶσαι	-	meaning	missing	word missing
+45016017008	451	διχοστασίας	διχοσταστασιασ	unknown	unknown	slip in the same word
+45016023005	2516	ξένος	-	meaning	missing	word missing
+45016023013	1969	Ἔραστος	εκαστοσ	meaning	different	another word
+48001002005	1505	πάντες	-	meaning	missing	word missing
+48001006004	337	ταχέως	-	meaning	missing	word missing
+48001009010	1751	εὐαγγελίζεται	ευηγγελιζεται	unknown	unknown	slip in the same word
+48001018009	1741	Κηφᾶν	πετρον	shade	near	another word
+48001018011	P46	ἐπέμεινα	εμεινα	shade	near	another word
+48001019013	421	κυρίου	-	meaning	missing	tool error
+48001021001	628	ἔπειτα	επειται	unknown	unknown	slip in the same word
+48001021005	327	κλίματα	κληματα	meaning	different	tool error
+48002004007	1961	παρεισῆλθον	επεισηλθον	unknown	unknown	slip in the same word
+48002011004	1741	Κηφᾶς	πετροσ	shade	near	another word
+48002011004	1837	Κηφᾶς	πετροσ	shade	near	another word
+48002011004	506	Κηφᾶς	πετροσ	shade	near	another word
+48002014014	206	Κηφᾷ	πετρω	shade	near	another word
+48002016020	1912	Ἰησοῦν	-	meaning	missing	word missing
+48002016020	2596	Ἰησοῦν	-	meaning	missing	word missing
+48002016030	630	ἔργων	-	meaning	missing	word missing
+48002018010	2138	συνιστάνω	συνιστημι	shade	near	tool error
+48003021008	459	θεοῦ	χριστου	meaning	different	another word
+48003028013	886	ἄρσεν	-	meaning	missing	word missing
+48004004014	891	γενόμενον	γεννωμενον	shade	near	another word
+48004009022	1993	δουλεύειν	-	meaning	missing	word missing
+48004011006	1918	κεκοπίακα	κοπιακα	unknown	unknown	slip in the same word
+48004019001	1573	τέκνα	τεκνια	shade	near	another word
+48005001011	L1298	ζυγῷ	-	meaning	missing	reading starts or ends here
+48005002012	1241	ὠφελήσει	-	meaning	missing	word missing
+48005005007	1995	δικαιοσύνης	-	meaning	missing	word missing
+48005008006	1241	καλοῦντος	λαλουντοσ	meaning	different	another word
+48005010010	1993	φρονήσετε	-	meaning	missing	word missing
+48006015005	398	ἐστιν	ισχυει	meaning	different	another word
+49002004014	296	ἠγάπησεν	αγαπησεν	unknown	unknown	slip in the same word
+49003006013	181	Ἰησοῦ	-	meaning	missing	word missing
+49003016011	2004	κραταιωθῆναι	κρατηωθηναι	unknown	unknown	slip in the same word
+49004014005	177	κλυδωνιζόμενοι	κλυδονιζομεμενοι	unknown	unknown	slip in the same word
+49004016005	010	σῶμα	σωμε	unknown	unknown	slip in the same word
+49004016008	1751	συμβιβαζόμενον	συμβηβαζον	unknown	unknown	slip in the same word
+49005009005	1490	φωτὸς	πνευματοσ	meaning	different	another word
+49005028020	075	ἀγαπᾷ	-	meaning	missing	word missing
+49006013015	1729	πονηρᾷ	φοβερα	meaning	different	another word

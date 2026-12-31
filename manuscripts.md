@@ -4192,6 +4192,23 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [research/review/key.json](research/review/key.json)
 - [research/review/packets.jsonl](research/review/packets.jsonl)
 
+- [research/how-texts-changed/PLAN.md](research/how-texts-changed/PLAN.md)
+- [research/how-texts-changed/alignment-check.tsv](research/how-texts-changed/alignment-check.tsv)
+- [research/how-texts-changed/checks.json](research/how-texts-changed/checks.json)
+- [research/how-texts-changed/copies-ephesians.tsv.gz](research/how-texts-changed/copies-ephesians.tsv.gz)
+- [research/how-texts-changed/copies-galatians.tsv.gz](research/how-texts-changed/copies-galatians.tsv.gz)
+- [research/how-texts-changed/copies-romans.tsv.gz](research/how-texts-changed/copies-romans.tsv.gz)
+- [research/how-texts-changed/forms.tsv](research/how-texts-changed/forms.tsv)
+- [research/how-texts-changed/label-check.tsv](research/how-texts-changed/label-check.tsv)
+- [research/how-texts-changed/labels.tsv](research/how-texts-changed/labels.tsv)
+- [research/how-texts-changed/reread-copies.tsv](research/how-texts-changed/reread-copies.tsv)
+- [research/how-texts-changed/reread-translations.tsv](research/how-texts-changed/reread-translations.tsv)
+- [research/how-texts-changed/results.json](research/how-texts-changed/results.json)
+- [research/how-texts-changed/sound-alikes.tsv](research/how-texts-changed/sound-alikes.tsv)
+- [research/how-texts-changed/translations.json](research/how-texts-changed/translations.json)
+- [research/how-texts-changed/witnesses.tsv](research/how-texts-changed/witnesses.tsv)
+- [research/how-texts-changed/words.tsv.gz](research/how-texts-changed/words.tsv.gz)
+
 - [scripts/almeida.py](scripts/almeida.py)
 - [scripts/appointments.py](scripts/appointments.py)
 - [scripts/atlas.py](scripts/atlas.py)
@@ -4251,6 +4268,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/refresh_parishes.py](scripts/refresh_parishes.py)
 - [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/roster.py](scripts/roster.py)
+- [scripts/text_change.py](scripts/text_change.py)
 - [scripts/voice.py](scripts/voice.py)
 
 - [tests/branches.cjs](tests/branches.cjs)
@@ -4275,15 +4293,18 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/player.cjs](tests/player.cjs)
 - [tests/religions.cjs](tests/religions.cjs)
 - [tests/speech.mjs](tests/speech.mjs)
+- [tests/text_change.py](tests/text_change.py)
 - [tests/theme.cjs](tests/theme.cjs)
 - [tests/timelines.cjs](tests/timelines.cjs)
 - [tests/video.mjs](tests/video.mjs)
 - [tests/voices.py](tests/voices.py)
+- [tests/words.cjs](tests/words.cjs)
 
 ## Additional references and reuse terms
 
 [docs/SOURCES.md](docs/SOURCES.md)
 
+- [International Greek New Testament Project](https://edata.bham.ac.uk/1111/)
 - [Institute for New Testament Textual Research, Münster](https://www.uni-muenster.de/INTF/Genealogical_method.html)
 - [CBGM introduction](https://www.uni-muenster.de/INTF/en/forschung/cbgm/index.html)
 - [CC BY 4.0](https://sblgnt.com/license/)

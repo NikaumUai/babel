@@ -17,12 +17,7 @@ const Compare = (() => {
     "st-kitts-nevis": "Saint Kitts and Nevis",
     "st-vincent-grenadines": "Saint Vincent and the Grenadines",
   };
-  const fold = (s) =>
-    s
-      .normalize("NFD")
-      .replace(/\p{M}/gu, "")
-      .toLowerCase()
-      .replace(/[^a-z0-9]/g, "");
+  const { fold } = BabelSelect;
   function names(k) {
     const c = window.Constitutions[k];
     return [c.en, c.pt, c.source, k, all[k]?.iso, all[k]?.flag, aliases[k]]
@@ -31,120 +26,15 @@ const Compare = (() => {
       .replaceAll("&", "&amp;");
   }
   function picker(id, label, k, T, choices = null) {
-    return `<div class="type-picker"><label for="${id}">${label}</label><div class="type-field">${choices ? "" : flag(k)}<input autocomplete="off" spellcheck="false" id="${id}" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="${id}-options" data-picked="${k}" value="${choices ? choices[k] : name(k, T)}"><i></i></div><div class="suggestions" id="${id}-options" role="listbox" hidden></div></div>`;
+    return BabelSelect.html(id, label, k, choices ? choices[k] : name(k, T), choices ? "" : flag(k));
   }
   function bindPicker(id, T, choose, choices = null, exclude = () => false) {
-    const input = document.getElementById(id),
-      list = document.getElementById(id + "-options");
-    const current = input.dataset.picked;
-    const keys = choices
-      ? Object.keys(choices)
-      : Object.keys(all).sort((a, b) =>
-          name(a, T).localeCompare(name(b, T), T("en", "pt")),
-        );
-    const options = keys.map((k) => ({
-      k,
-      text: choices ? choices[k] : name(k, T),
-      search: (choices ? choices[k] : names(k)).split("|").map(fold),
-    }));
-    const reset = () => {
-      input.value = choices ? choices[current] : name(current, T);
-      list.hidden = true;
-      input.setAttribute("aria-expanded", false);
-      input.removeAttribute("aria-activedescendant");
-    };
-    let active = 0,
-      shown = [];
-    function highlight(j) {
-      if (!shown.length) return;
-      list.children[active]?.setAttribute("aria-selected", "false");
-      active = (j + shown.length) % shown.length;
-      const node = list.children[active];
-      node.setAttribute("aria-selected", "true");
-      input.setAttribute("aria-activedescendant", node.id);
-      if (node.offsetTop < list.scrollTop) list.scrollTop = node.offsetTop;
-      if (
-        node.offsetTop + node.offsetHeight >
-        list.scrollTop + list.clientHeight
-      )
-        list.scrollTop = node.offsetTop + node.offsetHeight - list.clientHeight;
-    }
-    function show(query) {
-      const q = fold(query),
-        rank = (o) =>
-          o.search.includes(q)
-            ? 0
-            : o.search.some((s) => s.startsWith(q))
-              ? 1
-              : 2;
-      shown = options
-        .filter((o) => !exclude(o.k) && o.search.some((s) => s.includes(q)))
-        .sort((a, b) => rank(a) - rank(b));
-      list.innerHTML =
-        shown
-          .map(
-            ({ k, text }, i) =>
-              `<div role="option" id="${id}-${i}" data-index="${i}">${choices ? "" : flag(k, true)}${text}</div>`,
-          )
-          .join("") || `<div>${T("No results", "Sem resultados")}</div>`;
-      list.hidden = false;
-      input.setAttribute("aria-expanded", true);
-      input.removeAttribute("aria-activedescendant");
-      list.classList.toggle(
-        "upward",
-        input.getBoundingClientRect().bottom > innerHeight - 230 &&
-          input.getBoundingClientRect().top > 260,
-      );
-      list.scrollTop = 0;
-      highlight(
-        q
-          ? 0
-          : Math.max(
-              0,
-              shown.findIndex((o) => o.k === current),
-            ),
-      );
-    }
-    function commit(i) {
-      if (!shown[i]) return;
-      const k = shown[i].k;
-      reset();
-      input.blur();
-      choose(k);
-    }
-    input.onfocus = () => {
-      input.select();
-      show("");
-    };
-    input.onclick = () => {
-      if (list.hidden) {
-        input.select();
-        show("");
-      }
-    };
-    input.oninput = () => show(input.value);
-    input.onblur = reset;
-    input.onkeydown = (e) => {
-      if (e.key === "Escape") {
-        reset();
-        input.blur();
-        return;
-      }
-      if (e.key === "Enter" && !list.hidden) {
-        e.preventDefault();
-        commit(active);
-      }
-      if (["ArrowDown", "ArrowUp"].includes(e.key)) {
-        e.preventDefault();
-        if (list.hidden) show("");
-        else highlight(active + (e.key === "ArrowDown" ? 1 : -1));
-      }
-    };
-    list.onmousedown = (e) => e.preventDefault();
-    list.onclick = (e) => {
-      const el = e.target.closest("[data-index]");
-      if (el) commit(+el.dataset.index);
-    };
+    if (choices) return BabelSelect.bind(id, T, choose, choices, { exclude });
+    const countries = Object.keys(all).sort((a, b) =>
+      name(a, T).localeCompare(name(b, T), T("en", "pt")),
+    );
+    BabelSelect.bind(id, T, choose, Object.fromEntries(countries.map(k => [k, name(k, T)])),
+      { exclude, icon: k => flag(k, true), aliases: names });
   }
   const value = (n, T, digits = 0) =>
     n == null

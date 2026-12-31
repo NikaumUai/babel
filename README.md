@@ -58,6 +58,8 @@ The [Interpretations view](https://babel.ac/holy/interpret) in Cross-references 
 
 [![Psalm 110 in the Aleppo Codex and Codex Sinaiticus, with the corresponding Hebrew and Greek words highlighted](public/assets/readme/psalm-110.png)](https://babel.ac/holy/manuscripts/psalm-110)
 
+[Look up a word of Romans, Galatians or Ephesians](https://babel.ac/holy/manuscripts/romans). See whether the earliest Greek copies agree on it and which other Greek words your Bible translates the same way. [How we compare manuscript differences and translation predictions](docs/HOW-TEXTS-CHANGED.md).
+
 ## Future research
 
 - **[The Quran](https://corpus.quran.com/translation.jsp?chapter=4&verse=135)** · How have translators conveyed the demand for justice in 4:135 when telling the truth could harm someone in your own family?

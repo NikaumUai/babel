@@ -997,18 +997,6 @@ header .bar nav {
   text-decoration: none;
   color: white;
 }
-.type-picker {
-  position: relative;
-  min-width: 0;
-}
-.type-picker label {
-  font-size: 13px;
-  font-weight: 550;
-  display: block;
-  margin-bottom: 5px;
-  color: var(--secondary);
-}
-.type-field,
 #country-search,
 #find-change {
   border-radius: 9px;
@@ -1023,72 +1011,6 @@ header .bar nav {
   height: 44px;
   font: inherit;
   font-size: 16px;
-}
-.type-field:focus-within {
-  outline: 2px solid var(--blue);
-  outline-offset: 1px;
-}
-.type-field input {
-  padding: 0;
-  min-width: 0;
-  width: 100%;
-  background: none;
-  color: var(--ink);
-  outline: 0;
-  border: 0;
-  font: inherit;
-  font-size: 15px;
-  text-overflow: ellipsis;
-}
-.type-field i {
-  width: 7px;
-  height: 7px;
-  border: solid var(--muted);
-  border-width: 0 1.5px 1.5px 0;
-  transform: rotate(45deg);
-  margin-right: 3px;
-  margin-top: -3px;
-  flex: none;
-  pointer-events: none;
-}
-.suggestions {
-  position: absolute;
-  top: calc(100% + 6px);
-  left: 0;
-  right: 0;
-  z-index: 12;
-  overflow: auto;
-  max-height: 228px;
-  background: var(--paper);
-  box-shadow: 0 10px 24px #1c304727;
-  border: 1px solid var(--hair);
-  border-radius: 9px;
-  padding: 4px;
-  overscroll-behavior: contain;
-}
-.suggestions.upward {
-  bottom: 51px;
-  top: auto;
-}
-.suggestions > div {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  cursor: pointer;
-  padding: 9px 7px;
-  font-size: 14px;
-  line-height: 1.35;
-  border-radius: 6px;
-  overflow-wrap: anywhere;
-  color: var(--ink);
-}
-.suggestions [aria-selected="true"],
-.suggestions > div:hover {
-  background: var(--soft);
-  color: var(--blue);
-}
-.suggestions .flag {
-  width: 20px;
 }
 .country-list li a {
   padding: 14px 6px;

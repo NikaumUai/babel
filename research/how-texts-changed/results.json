@@ -1,0 +1,2338 @@
+{
+ "copies by century": [
+  {
+   "from": 2,
+   "to": 5,
+   "copies": 5,
+   "content words not kept": [
+    1.2,
+    0.99,
+    2.87
+   ],
+   "near": 0.27,
+   "different": 0.16,
+   "missing": 0.88,
+   "unknown": 0.41,
+   "per 100 words": {
+    "spelling": 0.26,
+    "order": 0.2,
+    "article": 0.44,
+    "connective": 0.41,
+    "shade": 0.73,
+    "meaning": 0.96,
+    "unknown": 0.22
+   }
+  },
+  {
+   "from": 6,
+   "to": 8,
+   "copies": 1,
+   "content words not kept": [
+    1.98,
+    1.98,
+    1.98
+   ],
+   "near": 0.63,
+   "different": 0.49,
+   "missing": 0.85,
+   "unknown": 0.6,
+   "per 100 words": {
+    "spelling": 0.35,
+    "order": 0.82,
+    "article": 0.9,
+    "connective": 0.78,
+    "shade": 1.69,
+    "meaning": 1.95,
+    "unknown": 0.34
+   }
+  },
+  {
+   "from": 9,
+   "to": 9,
+   "copies": 15,
+   "content words not kept": [
+    1.53,
+    1.19,
+    1.65
+   ],
+   "near": 0.37,
+   "different": 0.29,
+   "missing": 0.71,
+   "unknown": 0.54,
+   "per 100 words": {
+    "spelling": 1.01,
+    "order": 0.63,
+    "article": 0.63,
+    "connective": 0.73,
+    "shade": 1.42,
+    "meaning": 1.62,
+    "unknown": 0.3
+   }
+  },
+  {
+   "from": 10,
+   "to": 10,
+   "copies": 21,
+   "content words not kept": [
+    1.61,
+    1.11,
+    1.72
+   ],
+   "near": 0.36,
+   "different": 0.26,
+   "missing": 0.89,
+   "unknown": 0.34,
+   "per 100 words": {
+    "spelling": 0.85,
+    "order": 0.58,
+    "article": 0.85,
+    "connective": 0.86,
+    "shade": 1.41,
+    "meaning": 1.81,
+    "unknown": 0.18
+   }
+  },
+  {
+   "from": 11,
+   "to": 11,
+   "copies": 31,
+   "content words not kept": [
+    1.3,
+    0.99,
+    1.64
+   ],
+   "near": 0.4,
+   "different": 0.23,
+   "missing": 0.54,
+   "unknown": 0.23,
+   "per 100 words": {
+    "spelling": 0.65,
+    "order": 0.56,
+    "article": 0.67,
+    "connective": 0.83,
+    "shade": 1.3,
+    "meaning": 1.69,
+    "unknown": 0.13
+   }
+  },
+  {
+   "from": 12,
+   "to": 12,
+   "copies": 42,
+   "content words not kept": [
+    1.32,
+    1.21,
+    1.52
+   ],
+   "near": 0.42,
+   "different": 0.26,
+   "missing": 0.54,
+   "unknown": 0.27,
+   "per 100 words": {
+    "spelling": 0.57,
+    "order": 0.62,
+    "article": 0.73,
+    "connective": 0.82,
+    "shade": 1.26,
+    "meaning": 1.67,
+    "unknown": 0.13
+   }
+  },
+  {
+   "from": 13,
+   "to": 13,
+   "copies": 43,
+   "content words not kept": [
+    1.4,
+    1.21,
+    1.64
+   ],
+   "near": 0.47,
+   "different": 0.34,
+   "missing": 0.65,
+   "unknown": 0.26,
+   "per 100 words": {
+    "spelling": 0.49,
+    "order": 0.66,
+    "article": 0.72,
+    "connective": 0.85,
+    "shade": 1.33,
+    "meaning": 1.66,
+    "unknown": 0.13
+   }
+  },
+  {
+   "from": 14,
+   "to": 14,
+   "copies": 49,
+   "content words not kept": [
+    1.51,
+    1.31,
+    1.81
+   ],
+   "near": 0.54,
+   "different": 0.29,
+   "missing": 0.69,
+   "unknown": 0.27,
+   "per 100 words": {
+    "spelling": 0.53,
+    "order": 0.72,
+    "article": 0.72,
+    "connective": 0.94,
+    "shade": 1.32,
+    "meaning": 1.76,
+    "unknown": 0.15
+   }
+  },
+  {
+   "from": 15,
+   "to": 15,
+   "copies": 28,
+   "content words not kept": [
+    1.58,
+    1.19,
+    1.75
+   ],
+   "near": 0.45,
+   "different": 0.27,
+   "missing": 0.66,
+   "unknown": 0.36,
+   "per 100 words": {
+    "spelling": 0.64,
+    "order": 0.69,
+    "article": 0.68,
+    "connective": 0.95,
+    "shade": 1.33,
+    "meaning": 1.78,
+    "unknown": 0.2
+   }
+  },
+  {
+   "from": 16,
+   "to": 17,
+   "copies": 15,
+   "content words not kept": [
+    1.76,
+    1.37,
+    2.65
+   ],
+   "near": 0.45,
+   "different": 0.35,
+   "missing": 0.95,
+   "unknown": 0.7,
+   "per 100 words": {
+    "spelling": 0.62,
+    "order": 0.75,
+    "article": 1.03,
+    "connective": 1.12,
+    "shade": 1.7,
+    "meaning": 2.18,
+    "unknown": 0.33
+   }
+  }
+ ],
+ "change per century, 9th to 17th": [
+  -0.035,
+  -0.173,
+  0.067
+ ],
+ "main": {
+  "late copies": 177,
+  "translations": [
+   "KJV",
+   "YLT",
+   "BSB",
+   "RV09",
+   "AVD",
+   "ONAV",
+   "IRVHin",
+   "OHCB"
+  ],
+  "copy": [
+   1.445,
+   1.164,
+   1.724
+  ],
+  "translation": [
+   29.8,
+   25.6,
+   38.1
+  ],
+  "times": [
+   20.6,
+   16.2,
+   28.9
+  ],
+  "most changed late copy": 7.246,
+  "least changed translation": 21.3
+ },
+ "edges": {
+  "copy, unknown forms kept": 1.44,
+  "copy, unknown forms lost": 1.82,
+  "translation, untestable words kept": 26.59,
+  "translation, untestable words lost": 38.46,
+  "translation, less the share of names our reader misses": 23.28
+ },
+ "parts of the loss": {
+  "copy": {
+   "near": 0.46,
+   "different": 0.29,
+   "missing": 0.65
+  },
+  "translation": {
+   "near": 14.8,
+   "different": 12.6,
+   "missing": 2.7
+  }
+ },
+ "each translation": {
+  "KJV": {
+   "name": "King James, English",
+   "year": 1611,
+   "kept": 73.4,
+   "near": 15.2,
+   "different": 8.9,
+   "missing": 2.6,
+   "untestable": 6.8,
+   "names kept": 93.5,
+   "placebo kept": 1.9,
+   "linked": 97.6,
+   "covered": 100.0,
+   "in main figure": true
+  },
+  "YLT": {
+   "name": "Young, English",
+   "year": 1862,
+   "kept": 78.7,
+   "near": 12.7,
+   "different": 7.8,
+   "missing": 0.9,
+   "untestable": 5.3,
+   "names kept": 91.9,
+   "placebo kept": 1.2,
+   "linked": 99.2,
+   "covered": 99.9,
+   "in main figure": true
+  },
+  "BSB": {
+   "name": "Berean, English",
+   "year": 2022,
+   "kept": 68.0,
+   "near": 15.1,
+   "different": 15.6,
+   "missing": 1.4,
+   "untestable": 5.8,
+   "names kept": 90.7,
+   "placebo kept": 1.5,
+   "linked": 98.7,
+   "covered": 99.7,
+   "in main figure": true
+  },
+  "LSG": {
+   "name": "Segond, French",
+   "year": 1910,
+   "kept": 45.5,
+   "near": 11.5,
+   "different": 23.4,
+   "missing": 19.6,
+   "untestable": 9.5,
+   "names kept": 64.0,
+   "placebo kept": 0.7,
+   "linked": 82.2,
+   "covered": 100.0,
+   "in main figure": false
+  },
+  "RV09": {
+   "name": "Reina-Valera, Spanish",
+   "year": 1909,
+   "kept": 72.5,
+   "near": 12.2,
+   "different": 9.7,
+   "missing": 5.6,
+   "untestable": 10.8,
+   "names kept": 88.6,
+   "placebo kept": 1.3,
+   "linked": 95.0,
+   "covered": 100.0,
+   "in main figure": true
+  },
+  "RUSSYN": {
+   "name": "Synodal, Russian",
+   "year": 1876,
+   "kept": 17.0,
+   "near": 7.3,
+   "different": 35.6,
+   "missing": 40.2,
+   "untestable": 13.0,
+   "names kept": 25.5,
+   "placebo kept": 0.6,
+   "linked": 65.0,
+   "covered": 99.7,
+   "in main figure": false
+  },
+  "AVD": {
+   "name": "Van Dyck, Arabic",
+   "year": 1865,
+   "kept": 73.8,
+   "near": 11.2,
+   "different": 7.2,
+   "missing": 7.8,
+   "untestable": 20.1,
+   "names kept": 92.7,
+   "placebo kept": 0.3,
+   "linked": 93.7,
+   "covered": 100.0,
+   "in main figure": true
+  },
+  "ONAV": {
+   "name": "New Arabic",
+   "year": 2012,
+   "kept": 65.7,
+   "near": 14.6,
+   "different": 17.0,
+   "missing": 2.8,
+   "untestable": 17.3,
+   "names kept": 89.5,
+   "placebo kept": 1.0,
+   "linked": 97.7,
+   "covered": 100.0,
+   "in main figure": true
+  },
+  "IRVHin": {
+   "name": "Revised, Hindi",
+   "year": 2019,
+   "kept": 61.1,
+   "near": 17.6,
+   "different": 18.6,
+   "missing": 2.7,
+   "untestable": 4.7,
+   "names kept": 90.9,
+   "placebo kept": 0.5,
+   "linked": 97.5,
+   "covered": 99.5,
+   "in main figure": true
+  },
+  "IRVBen": {
+   "name": "Revised, Bengali",
+   "year": 2019,
+   "kept": 48.0,
+   "near": 16.5,
+   "different": 17.3,
+   "missing": 18.2,
+   "untestable": 4.6,
+   "names kept": 74.8,
+   "placebo kept": 0.7,
+   "linked": 82.7,
+   "covered": 99.7,
+   "in main figure": false
+  },
+  "IRVAsm": {
+   "name": "Revised, Assamese",
+   "year": 2019,
+   "kept": 52.8,
+   "near": 16.4,
+   "different": 19.2,
+   "missing": 11.6,
+   "untestable": 5.6,
+   "names kept": 83.1,
+   "placebo kept": 0.4,
+   "linked": 89.0,
+   "covered": 85.0,
+   "in main figure": false
+  },
+  "OHCB": {
+   "name": "Contemporary, Hausa",
+   "year": 2020,
+   "kept": 55.9,
+   "near": 19.5,
+   "different": 18.2,
+   "missing": 6.4,
+   "untestable": 7.0,
+   "names kept": 93.4,
+   "placebo kept": 1.6,
+   "linked": 94.1,
+   "covered": 99.9,
+   "in main figure": true
+  },
+  "JFA11": {
+   "name": "Almeida, Portuguese",
+   "year": 1911,
+   "kept": 57.8,
+   "near": 9.8,
+   "different": 13.1,
+   "missing": 19.3,
+   "untestable": 10.0,
+   "names kept": 87.4,
+   "placebo kept": 1.3,
+   "linked": 82.7,
+   "covered": 100.0,
+   "in main figure": false
+  },
+  "VULG": {
+   "name": "Vulgate, Latin",
+   "year": 400,
+   "kept": 74.7,
+   "near": 8.3,
+   "different": 5.5,
+   "missing": 11.6,
+   "untestable": 6.1,
+   "names kept": 91.6,
+   "placebo kept": 1.9,
+   "linked": 89.1,
+   "covered": 73.2,
+   "in main figure": false
+  },
+  "GOTH": {
+   "name": "Gothic",
+   "year": 350,
+   "kept": 76.7,
+   "near": 10.3,
+   "different": 6.6,
+   "missing": 6.4,
+   "untestable": 8.8,
+   "names kept": 94.3,
+   "placebo kept": 1.6,
+   "linked": 94.2,
+   "covered": 60.4,
+   "in main figure": false
+  },
+  "GREEK": {
+   "name": "Greek itself",
+   "year": 0,
+   "kept": 99.2,
+   "near": 0.5,
+   "different": 0.3,
+   "missing": 0.0,
+   "untestable": 17.2,
+   "names kept": 99.9,
+   "placebo kept": 1.3,
+   "linked": 100.0,
+   "covered": 100.0,
+   "in main figure": false
+  }
+ },
+ "after rereading": {
+  "translation losses read": 100,
+  "verdicts": {
+   "tool error": 35,
+   "blurred": 49,
+   "other Greek text": 3,
+   "fine shade": 13
+  },
+  "copy differences read": 100,
+  "copy verdicts": {
+   "slip in the same word": 24,
+   "tool error": 10,
+   "word missing": 32,
+   "another word": 32,
+   "reading starts or ends here": 2
+  },
+  "translation": [
+   18.5,
+   14.6,
+   24.7
+  ],
+  "translation, only clear blurs": 14.6,
+  "copy": 1.23,
+  "times, copies left as they are": [
+   12.8,
+   9.5,
+   18.5
+  ],
+  "true losses among those read, by Bible": {
+   "BSB": [
+    18,
+    28
+   ],
+   "KJV": [
+    22,
+    27
+   ],
+   "RV09": [
+    15,
+    26
+   ],
+   "YLT": [
+    7,
+    19
+   ]
+  },
+  "translation, Bibles allowed to differ": [
+   12.4,
+   25.9
+  ],
+  "times, Bibles allowed to differ": [
+   8.3,
+   19.5
+  ]
+ },
+ "tests": {
+  "without verses where the word match looks wrong": [
+   null,
+   27.9
+  ],
+  "the same, after rereading": [
+   null,
+   18.2
+  ],
+  "the same, losses read": [
+   null,
+   89
+  ],
+  "the same, verses left out": {
+   "KJV": 10,
+   "YLT": 27,
+   "BSB": 50,
+   "RV09": 41,
+   "AVD": 3,
+   "ONAV": 32,
+   "IRVHin": 55,
+   "OHCB": 0
+  },
+  "only words on which four printed editions agree": [
+   0.84,
+   29.1
+  ],
+  "ruler: Byzantine text": [
+   1.32,
+   null
+  ],
+  "ruler: oldest manuscript, P46": [
+   4.09,
+   null
+  ],
+  "without the most changed tenth of copies": [
+   1.36,
+   null
+  ],
+  "one copy from each close group": [
+   1.55,
+   null
+  ],
+  "close groups": [
+   45,
+   34
+  ],
+  "without commentaries and lectionaries": [
+   1.23,
+   null
+  ],
+  "without commentaries and lectionaries, number": [
+   116,
+   null
+  ],
+  "all thirteen modern translations, no quality gate": [
+   null,
+   38.9
+  ],
+  "Romans alone": [
+   1.68,
+   29.9
+  ],
+  "Galatians alone": [
+   1.49,
+   32.3
+  ],
+  "Ephesians alone": [
+   1.15,
+   27.3
+  ],
+  "early fragments": [
+   0.98,
+   null
+  ],
+  "early fragments, number": [
+   12,
+   null
+  ]
+ },
+ "two bibles": {
+  "King James": {
+   "words": 56158,
+   "absent": 20265,
+   "absent share": 36.1,
+   "absent words where the Greek differs": 896,
+   "share": [
+    4.4,
+    4.0,
+    4.9
+   ],
+   "share among words present": 2.3,
+   "share if every added Greek word counted": 9.6,
+   "added Greek words": 1167
+  },
+  "Young": {
+   "words": 56158,
+   "absent": 21852,
+   "absent share": 38.9,
+   "absent words where the Greek differs": 931,
+   "share": [
+    4.3,
+    3.9,
+    4.7
+   ],
+   "share among words present": 2.3
+  }
+ },
+ "planted changes found": {
+  "added": [
+   924,
+   924
+  ],
+  "dropped": [
+   913,
+   914
+  ],
+  "moved": [
+   912,
+   913
+  ],
+  "swapped": [
+   907,
+   907
+  ],
+  "three changes at once": [
+   919,
+   920
+  ],
+  "two words trade places": [
+   887,
+   913
+  ]
+ },
+ "same copy transcribed twice": {
+  "01": [
+   33,
+   11643
+  ],
+  "0176": [
+   0,
+   109
+  ],
+  "02": [
+   11,
+   11544
+  ],
+  "0220": [
+   0,
+   111
+  ],
+  "03": [
+   13,
+   11686
+  ],
+  "04": [
+   17,
+   7415
+  ],
+  "P40": [
+   2,
+   208
+  ],
+  "P46": [
+   18,
+   6768
+  ],
+  "P49": [
+   0,
+   241
+  ]
+ },
+ "whole New Testament, early copies": {
+  "01": [
+   97.6,
+   67028
+  ],
+  "02": [
+   98.2,
+   57400
+  ],
+  "029": [
+   95.6,
+   1891
+  ],
+  "03": [
+   99.1,
+   58957
+  ],
+  "032": [
+   96.7,
+   30436
+  ],
+  "04": [
+   97.7,
+   41598
+  ],
+  "05": [
+   93.1,
+   35188
+  ],
+  "P45": [
+   83.5,
+   4018
+  ],
+  "P46": [
+   95.3,
+   11782
+  ],
+  "P47": [
+   93.3,
+   1364
+  ],
+  "P66": [
+   96.9,
+   5791
+  ],
+  "P72": [
+   96.3,
+   1764
+  ],
+  "P75": [
+   97.3,
+   9819
+  ]
+ },
+ "secure, open, disputed": {
+  "Romans": {
+   "words": 7055,
+   "with three early witnesses": 7055,
+   "standard": {
+    "secure": [
+     89.5,
+     88.4,
+     90.5
+    ],
+    "open": [
+     7.1,
+     6.4,
+     7.9
+    ],
+    "disputed": [
+     3.4,
+     2.7,
+     4.2
+    ]
+   },
+   "strict": {
+    "secure": 65.4,
+    "open": 16.6,
+    "disputed": 17.9
+   },
+   "shade counted as disputed": 5.1,
+   "verses with no disputed word": 71.2
+  },
+  "Galatians": {
+   "words": 2226,
+   "with three early witnesses": 2226,
+   "standard": {
+    "secure": [
+     85.0,
+     83.1,
+     86.8
+    ],
+    "open": [
+     10.8,
+     9.4,
+     12.3
+    ],
+    "disputed": [
+     4.2,
+     3.2,
+     5.5
+    ]
+   },
+   "strict": {
+    "secure": 62.0,
+    "open": 19.2,
+    "disputed": 18.8
+   },
+   "shade counted as disputed": 7.3,
+   "verses with no disputed word": 59.7
+  },
+  "Ephesians": {
+   "words": 2416,
+   "with three early witnesses": 2416,
+   "standard": {
+    "secure": [
+     86.8,
+     85.3,
+     88.3
+    ],
+    "open": [
+     9.3,
+     8.0,
+     10.6
+    ],
+    "disputed": [
+     3.9,
+     3.1,
+     4.8
+    ]
+   },
+   "strict": {
+    "secure": 62.4,
+    "open": 19.0,
+    "disputed": 18.7
+   },
+   "shade counted as disputed": 6.9,
+   "verses with no disputed word": 56.8
+  },
+  "all": {
+   "words": 11697,
+   "with three early witnesses": 11697,
+   "standard": {
+    "secure": [
+     88.1,
+     87.3,
+     88.8
+    ],
+    "open": [
+     8.3,
+     7.7,
+     8.8
+    ],
+    "disputed": [
+     3.7,
+     3.2,
+     4.2
+    ]
+   },
+   "strict": {
+    "secure": 64.1,
+    "open": 17.6,
+    "disputed": 18.3
+   },
+   "shade counted as disputed": 5.9,
+   "verses with no disputed word": 65.8
+  }
+ },
+ "disputed share if 06, 010 and 012 count as one copy": 3.0,
+ "most divided words": [
+  [
+   "45003022008",
+   "εἰς",
+   "+παντασ",
+   6,
+   12,
+   0.78
+  ],
+  [
+   "45005006007",
+   "ἔτι",
+   "",
+   5,
+   10,
+   0.87
+  ],
+  [
+   "45009033012",
+   "καὶ",
+   "+πασ",
+   5,
+   10,
+   0.93
+  ],
+  [
+   "45010017011",
+   "Χριστοῦ",
+   "θεου",
+   6,
+   12,
+   0.82
+  ],
+  [
+   "45015019008",
+   "πνεύματος",
+   "+θεου",
+   6,
+   12,
+   0.78
+  ],
+  [
+   "45016024002",
+   "χάρις",
+   "",
+   6,
+   12,
+   0.06
+  ],
+  [
+   "45016024004",
+   "κυρίου",
+   "",
+   6,
+   12,
+   0.06
+  ],
+  [
+   "45016024009",
+   "πάντων",
+   "",
+   6,
+   12,
+   0.09
+  ],
+  [
+   "48005024004",
+   "Χριστοῦ",
+   "+ιησου",
+   8,
+   16,
+   0.12
+  ],
+  [
+   "49004009010",
+   "κατέβη",
+   "+πρωτον",
+   7,
+   14,
+   0.91
+  ],
+  [
+   "49005024012",
+   "τοῖς",
+   "+ιδιοισ",
+   8,
+   16,
+   0.93
+  ],
+  [
+   "48003017008",
+   "θεοῦ",
+   "+χριστον",
+   8,
+   17,
+   0.88
+  ],
+  [
+   "48004026009",
+   "μήτηρ",
+   "+παντων",
+   8,
+   17,
+   0.9
+  ],
+  [
+   "48005014016",
+   "σεαυτόν",
+   "εαυτον",
+   8,
+   17,
+   0.63
+  ],
+  [
+   "49003014009",
+   "πατέρα",
+   "+ιησου",
+   8,
+   17,
+   0.88
+  ],
+  [
+   "49005023014",
+   "αὐτὸς",
+   "+εστι",
+   8,
+   17,
+   0.93
+  ],
+  [
+   "49004028010",
+   "ἰδίαις",
+   "",
+   8,
+   15,
+   0.42
+  ],
+  [
+   "49005030005",
+   "σώματος",
+   "+οστεων",
+   7,
+   15,
+   0.9
+  ],
+  [
+   "49006012022",
+   "σκότους",
+   "+αιωνοσ",
+   7,
+   15,
+   0.91
+  ],
+  [
+   "45006011017",
+   "Ἰησοῦ",
+   "+κυριω",
+   7,
+   13,
+   0.86
+  ],
+  [
+   "45008034004",
+   "Χριστὸς",
+   "+ιησουσ",
+   7,
+   13,
+   0.24
+  ],
+  [
+   "49001015015",
+   "ἀγάπην",
+   "",
+   6,
+   13,
+   0.02
+  ],
+  [
+   "45004019009",
+   "σῶμα",
+   "+ηδη",
+   6,
+   11,
+   0.91
+  ],
+  [
+   "45010014003",
+   "ἐπικαλέσωνται",
+   "επικαλεσονται",
+   6,
+   11,
+   0.95
+  ],
+  [
+   "45013009028",
+   "σεαυτόν",
+   "εαυτον",
+   6,
+   11,
+   0.56
+  ],
+  [
+   "45001031003",
+   "ἀστόργους",
+   "+ασπονδουσ",
+   5,
+   11,
+   0.76
+  ],
+  [
+   "45006008009",
+   "συζήσομεν",
+   "συνζησωμεν",
+   5,
+   11,
+   0.33
+  ],
+  [
+   "45008026008",
+   "ἀσθενείᾳ",
+   "ασθενειαισ",
+   5,
+   11,
+   0.76
+  ],
+  [
+   "45008026013",
+   "προσευξώμεθα",
+   "προσευξομεθα",
+   5,
+   11,
+   0.86
+  ],
+  [
+   "45010014010",
+   "πιστεύσωσιν",
+   "πιστευσουσιν",
+   5,
+   11,
+   0.8
+  ],
+  [
+   "45011031012",
+   "νῦν",
+   "",
+   5,
+   9,
+   0.83
+  ],
+  [
+   "48001008009",
+   "εὐαγγελίζηται",
+   "ευαγγελιζεται",
+   7,
+   16,
+   0.4
+  ],
+  [
+   "48004006016",
+   "ἡμῶν",
+   "υμων",
+   7,
+   16,
+   0.73
+  ],
+  [
+   "48004007012",
+   "διὰ",
+   "+χριστου",
+   7,
+   16,
+   0.53
+  ],
+  [
+   "48006017011",
+   "τοῦ",
+   "+κυριου",
+   7,
+   16,
+   0.89
+  ],
+  [
+   "49005022005",
+   "ἀνδράσιν",
+   "+υποτασσεσθωσαν",
+   7,
+   16,
+   0.4
+  ],
+  [
+   "49002019009",
+   "ἐστὲ",
+   "",
+   6,
+   14,
+   0.83
+  ],
+  [
+   "45006001004",
+   "ἐπιμένωμεν",
+   "επιμενομεν",
+   5,
+   12,
+   0.23
+  ],
+  [
+   "45006011006",
+   "εἶναι",
+   "",
+   5,
+   12,
+   0.02
+  ],
+  [
+   "45014008013",
+   "ἀποθνῄσκομεν",
+   "αποθνησκωμεν",
+   5,
+   12,
+   0.3
+  ],
+  [
+   "45015007009",
+   "ὑμᾶς",
+   "ημασ",
+   5,
+   12,
+   0.38
+  ],
+  [
+   "45015011010",
+   "ἐπαινεσάτωσαν",
+   "επαινεσατε",
+   5,
+   12,
+   0.81
+  ],
+  [
+   "45016001007",
+   "ἡμῶν",
+   "υμων",
+   5,
+   12,
+   0.09
+  ],
+  [
+   "45006002009",
+   "ζήσομεν",
+   "ζησωμεν",
+   7,
+   12,
+   0.3
+  ],
+  [
+   "45011021010",
+   "ἐφείσατο",
+   "+μη",
+   7,
+   12,
+   0.81
+  ],
+  [
+   "45016024006",
+   "Ἰησοῦ",
+   "",
+   7,
+   12,
+   0.06
+  ],
+  [
+   "45016024007",
+   "Χριστοῦ",
+   "",
+   7,
+   12,
+   0.07
+  ],
+  [
+   "48004028008",
+   "ἐστέ",
+   "εσμεν",
+   10,
+   17,
+   0.93
+  ],
+  [
+   "45002014012",
+   "ποιῶσιν",
+   "ποιει",
+   4,
+   10,
+   0.18
+  ],
+  [
+   "45008001008",
+   "Ἰησοῦ",
+   "+μη",
+   6,
+   10,
+   0.89
+  ],
+  [
+   "45009032010",
+   "ἔργων",
+   "+νομου",
+   6,
+   10,
+   0.92
+  ],
+  [
+   "45010014016",
+   "ἀκούσωσιν",
+   "ακουσονται",
+   4,
+   10,
+   0.38
+  ],
+  [
+   "45011002025",
+   "Ἰσραήλ",
+   "+λεγων",
+   4,
+   10,
+   0.71
+  ],
+  [
+   "45011022016",
+   "θεοῦ",
+   "",
+   4,
+   10,
+   0.81
+  ],
+  [
+   "45012017009",
+   "πάντων",
+   "των",
+   4,
+   10,
+   0.01
+  ],
+  [
+   "45013001016",
+   "οὖσαι",
+   "+εξουσιαι",
+   4,
+   10,
+   0.75
+  ],
+  [
+   "48003001006",
+   "ἐβάσκανεν",
+   "+μη",
+   9,
+   15,
+   0.94
+  ],
+  [
+   "48005019009",
+   "ἐστιν",
+   "+μοιχεια",
+   6,
+   15,
+   0.6
+  ],
+  [
+   "49003006013",
+   "Ἰησοῦ",
+   "",
+   6,
+   15,
+   0.76
+  ],
+  [
+   "49004017013",
+   "τὰ",
+   "+λοιπα",
+   6,
+   15,
+   0.76
+  ],
+  [
+   "49004032015",
+   "ὑμῖν",
+   "ημιν",
+   9,
+   15,
+   0.57
+  ],
+  [
+   "49005005003",
+   "ἴστε",
+   "εστε",
+   6,
+   15,
+   0.55
+  ],
+  [
+   "48004028001",
+   "ὑμεῖς",
+   "ημεισ",
+   11,
+   18,
+   0.82
+  ],
+  [
+   "45014010022",
+   "θεοῦ",
+   "χριστου",
+   5,
+   13,
+   0.91
+  ],
+  [
+   "45014021019",
+   "ἀσθενεῖ",
+   "",
+   5,
+   13,
+   0.07
+  ],
+  [
+   "45016016010",
+   "πᾶσαι",
+   "",
+   5,
+   13,
+   0.58
+  ],
+  [
+   "45016020021",
+   "Χριστοῦ",
+   "",
+   5,
+   13,
+   0.02
+  ],
+  [
+   "49001013004",
+   "ὑμεῖς",
+   "ημεισ",
+   5,
+   13,
+   0.47
+  ],
+  [
+   "48006015005",
+   "ἐστιν",
+   "ισχυει",
+   6,
+   16,
+   0.91
+  ],
+  [
+   "49005004009",
+   "ἀνῆκεν",
+   "ανηκοντα",
+   6,
+   16,
+   0.71
+  ],
+  [
+   "49005009005",
+   "φωτὸς",
+   "πνευματοσ",
+   6,
+   16,
+   0.81
+  ],
+  [
+   "49006010002",
+   "λοιποῦ",
+   "+αδελφοι",
+   6,
+   16,
+   0.8
+  ],
+  [
+   "45001016005",
+   "εὐαγγέλιον",
+   "+χριστου",
+   4,
+   11,
+   0.76
+  ],
+  [
+   "45004019005",
+   "πίστει",
+   "+ου",
+   7,
+   11,
+   0.79
+  ],
+  [
+   "45007018025",
+   "οὔ",
+   "+ευρισκω",
+   7,
+   11,
+   0.84
+  ],
+  [
+   "45008011019",
+   "Ἰησοῦν",
+   "",
+   7,
+   11,
+   0.76
+  ],
+  [
+   "45009031007",
+   "νόμον",
+   "+δικαιοσυνησ",
+   4,
+   11,
+   0.9
+  ],
+  [
+   "45010003009",
+   "ἰδίαν",
+   "+δικαιοσυνην",
+   7,
+   11,
+   0.81
+  ],
+  [
+   "45010005016",
+   "αὐτῇ",
+   "αυτοισ",
+   7,
+   11,
+   0.92
+  ],
+  [
+   "45011006011",
+   "γίνεται",
+   "+εργων",
+   4,
+   11,
+   0.75
+  ],
+  [
+   "45011006012",
+   "χάρις",
+   "+εργον",
+   4,
+   11,
+   0.82
+  ],
+  [
+   "45011022018",
+   "ἐπιμένῃς",
+   "επιμεινησ",
+   7,
+   11,
+   0.83
+  ],
+  [
+   "45013009014",
+   "ἑτέρα",
+   "+εστιν",
+   4,
+   11,
+   0.07
+  ],
+  [
+   "45013014014",
+   "ἐπιθυμίας",
+   "επιθυμιαν",
+   5,
+   14,
+   0.13
+  ],
+  [
+   "49001020011",
+   "καθίσας",
+   "εκαθισεν",
+   5,
+   14,
+   0.56
+  ],
+  [
+   "48005020005",
+   "ζῆλος",
+   "ζηλοι",
+   9,
+   14,
+   0.93
+  ],
+  [
+   "48002012014",
+   "ἦλθον",
+   "ηλθεν",
+   6,
+   17,
+   0.11
+  ],
+  [
+   "45005001006",
+   "ἔχομεν",
+   "εχωμεν",
+   8,
+   12,
+   0.37
+  ],
+  [
+   "45011020011",
+   "ὑψηλὰ",
+   "",
+   8,
+   12,
+   0.91
+  ],
+  [
+   "45015015004",
+   "ὑμῖν",
+   "+αδελφοι",
+   8,
+   12,
+   0.85
+  ]
+ ],
+ "pairs": {
+  "γεεννα/αδησ": {
+   "translations": {
+    "KJV": 0.5,
+    "YLT": 1.0,
+    "BSB": 1.0,
+    "LSG": 0.95,
+    "RV09": 0.528,
+    "AVD": 0.979,
+    "ONAV": 0.929,
+    "IRVHin": 0.958,
+    "IRVBen": 0.783,
+    "IRVAsm": 0.854,
+    "OHCB": 0.868,
+    "JFA11": 0.607
+   },
+   "early copies, swapped": [
+    0,
+    61,
+    47
+   ]
+  },
+  "αγαπαω/φιλεω": {
+   "translations": {
+    "KJV": 0.626,
+    "YLT": 0.7,
+    "BSB": 0.602,
+    "LSG": 0.655,
+    "RV09": 0.711,
+    "RUSSYN": 0.588,
+    "AVD": 0.536,
+    "ONAV": 0.567,
+    "IRVHin": 0.686,
+    "IRVBen": 0.586,
+    "IRVAsm": 0.608,
+    "OHCB": 0.648,
+    "JFA11": 0.664,
+    "VULG": 0.958,
+    "GOTH": 0.596,
+    "OCS": 0.751
+   },
+   "early copies, swapped": [
+    4,
+    678,
+    141
+   ]
+  },
+  "ψυχη/πνευμα": {
+   "translations": {
+    "KJV": 0.993,
+    "YLT": 0.992,
+    "BSB": 0.977,
+    "LSG": 0.887,
+    "RV09": 0.992,
+    "RUSSYN": 0.744,
+    "AVD": 0.97,
+    "ONAV": 0.951,
+    "IRVHin": 0.91,
+    "IRVBen": 0.909,
+    "IRVAsm": 0.925,
+    "OHCB": 0.976,
+    "JFA11": 0.981,
+    "VULG": 0.998,
+    "GOTH": 1.0,
+    "ARM": 0.9,
+    "OCS": 0.995
+   },
+   "early copies, swapped": [
+    0,
+    523,
+    1844
+   ]
+  },
+  "σαρξ/σωμα": {
+   "translations": {
+    "KJV": 0.991,
+    "YLT": 0.977,
+    "BSB": 0.872,
+    "LSG": 0.891,
+    "RV09": 0.984,
+    "RUSSYN": 0.684,
+    "AVD": 0.643,
+    "ONAV": 0.678,
+    "IRVHin": 0.885,
+    "IRVBen": 0.687,
+    "IRVAsm": 0.824,
+    "OHCB": 0.787,
+    "JFA11": 0.954,
+    "VULG": 0.995,
+    "GOTH": 0.574,
+    "OCS": 1.0
+   },
+   "early copies, swapped": [
+    0,
+    693,
+    667
+   ]
+  },
+  "ανθρωποσ/ανηρ": {
+   "translations": {
+    "KJV": 0.643,
+    "YLT": 0.666,
+    "BSB": 0.684,
+    "LSG": 0.631,
+    "RV09": 0.839,
+    "RUSSYN": 0.643,
+    "AVD": 0.936,
+    "ONAV": 0.862,
+    "IRVHin": 0.784,
+    "IRVBen": 0.797,
+    "IRVAsm": 0.76,
+    "OHCB": 0.765,
+    "JFA11": 0.849,
+    "VULG": 0.986,
+    "GOTH": 0.913,
+    "ARM": 0.818,
+    "OCS": 0.984
+   },
+   "early copies, swapped": [
+    8,
+    2862,
+    1071
+   ]
+  },
+  "δουλοσ/διακονοσ": {
+   "translations": {
+    "KJV": 0.861,
+    "YLT": 0.996,
+    "BSB": 0.607,
+    "LSG": 0.787,
+    "RV09": 0.947,
+    "RUSSYN": 0.643,
+    "AVD": 0.919,
+    "ONAV": 0.919,
+    "IRVHin": 0.985,
+    "IRVBen": 0.637,
+    "IRVAsm": 0.831,
+    "OHCB": 0.78,
+    "JFA11": 0.858,
+    "VULG": 1.0,
+    "GOTH": 0.982,
+    "OCS": 1.0
+   },
+   "early copies, swapped": [
+    0,
+    633,
+    128
+   ]
+  },
+  "οιδα/γινωσκω": {
+   "translations": {
+    "KJV": 0.632,
+    "YLT": 0.763,
+    "BSB": 0.668,
+    "LSG": 0.691,
+    "RV09": 0.766,
+    "RUSSYN": 0.564,
+    "AVD": 0.577,
+    "ONAV": 0.682,
+    "IRVHin": 0.742,
+    "IRVBen": 0.7,
+    "IRVAsm": 0.657,
+    "OHCB": 0.584,
+    "JFA11": 0.73
+   },
+   "early copies, swapped": [
+    7,
+    1545,
+    1126
+   ]
+  },
+  "ετεροσ/αλλοσ": {
+   "translations": {
+    "KJV": 0.553,
+    "YLT": 0.552,
+    "BSB": 0.539,
+    "LSG": 0.586,
+    "RV09": 0.581,
+    "RUSSYN": 0.537,
+    "AVD": 0.518,
+    "ONAV": 0.536,
+    "IRVHin": 0.535,
+    "IRVBen": 0.605,
+    "IRVAsm": 0.612,
+    "OHCB": 0.569,
+    "JFA11": 0.559,
+    "VULG": 0.644,
+    "GOTH": 0.701,
+    "ARM": 0.676,
+    "OCS": 0.662
+   },
+   "early copies, swapped": [
+    33,
+    492,
+    813
+   ]
+  },
+  "καινοσ/νεοσ": {
+   "translations": {
+    "KJV": 0.707,
+    "YLT": 0.749,
+    "BSB": 0.743,
+    "LSG": 0.556,
+    "RV09": 0.703,
+    "RUSSYN": 0.653,
+    "AVD": 0.652,
+    "ONAV": 0.838,
+    "IRVHin": 0.815,
+    "IRVBen": 0.757,
+    "IRVAsm": 0.701,
+    "OHCB": 0.773,
+    "JFA11": 0.619,
+    "VULG": 0.696,
+    "GOTH": 0.837,
+    "ARM": 0.529,
+    "OCS": 0.764
+   },
+   "early copies, swapped": [
+    0,
+    197,
+    125
+   ]
+  },
+  "νομοσ/εντολη": {
+   "translations": {
+    "KJV": 0.997,
+    "YLT": 0.987,
+    "BSB": 0.962,
+    "LSG": 0.888,
+    "RV09": 0.995,
+    "RUSSYN": 0.735,
+    "AVD": 0.977,
+    "ONAV": 0.937,
+    "IRVHin": 0.985,
+    "IRVBen": 0.949,
+    "IRVAsm": 0.94,
+    "OHCB": 0.912,
+    "JFA11": 0.952,
+    "VULG": 0.996,
+    "GOTH": 1.0,
+    "OCS": 0.992
+   },
+   "early copies, swapped": [
+    0,
+    862,
+    311
+   ]
+  },
+  "ιερον/ναοσ": {
+   "translations": {
+    "KJV": 0.5,
+    "YLT": 0.978,
+    "BSB": 0.621,
+    "LSG": 0.5,
+    "RV09": 0.509,
+    "RUSSYN": 0.661,
+    "AVD": 0.71,
+    "ONAV": 0.693,
+    "IRVHin": 0.528,
+    "IRVBen": 0.654,
+    "IRVAsm": 0.727,
+    "OHCB": 0.766,
+    "JFA11": 0.503,
+    "VULG": 0.631,
+    "GOTH": 0.56,
+    "OCS": 0.681
+   },
+   "early copies, swapped": [
+    1,
+    158,
+    207
+   ]
+  },
+  "ζωη/βιοσ": {
+   "translations": {
+    "KJV": 0.756,
+    "YLT": 0.824,
+    "BSB": 0.967,
+    "LSG": 0.739,
+    "RV09": 0.846,
+    "RUSSYN": 0.622,
+    "AVD": 0.761,
+    "ONAV": 0.724,
+    "IRVHin": 0.757,
+    "IRVBen": 0.668,
+    "IRVAsm": 0.707,
+    "OHCB": 0.865,
+    "JFA11": 0.685,
+    "VULG": 0.917,
+    "GOTH": 0.917,
+    "OCS": 0.97
+   },
+   "early copies, swapped": [
+    0,
+    663,
+    48
+   ]
+  },
+  "λογοσ/ρημα": {
+   "translations": {
+    "KJV": 0.5,
+    "YLT": 0.9,
+    "BSB": 0.636,
+    "LSG": 0.626,
+    "RV09": 0.647,
+    "RUSSYN": 0.605,
+    "AVD": 0.559,
+    "ONAV": 0.573,
+    "IRVHin": 0.623,
+    "IRVBen": 0.656,
+    "IRVAsm": 0.679,
+    "OHCB": 0.556,
+    "JFA11": 0.62,
+    "VULG": 0.712,
+    "GOTH": 0.661,
+    "ARM": 0.5,
+    "OCS": 0.982
+   },
+   "early copies, swapped": [
+    4,
+    1617,
+    360
+   ]
+  },
+  "πρεσβυτεροσ/επισκοποσ": {
+   "translations": {
+    "KJV": 0.951,
+    "YLT": 0.932,
+    "BSB": 0.909,
+    "RV09": 0.932,
+    "AVD": 0.799,
+    "ONAV": 0.845,
+    "IRVHin": 0.859,
+    "OHCB": 0.924
+   },
+   "early copies, swapped": [
+    0,
+    302,
+    20
+   ]
+  },
+  "εκκλησια/συναγωγη": {
+   "translations": {
+    "KJV": 0.982,
+    "YLT": 1.0,
+    "BSB": 0.982,
+    "LSG": 0.916,
+    "RV09": 0.969,
+    "RUSSYN": 0.701,
+    "AVD": 0.965,
+    "ONAV": 0.949,
+    "IRVHin": 0.964,
+    "IRVBen": 0.942,
+    "IRVAsm": 0.927,
+    "OHCB": 0.987,
+    "JFA11": 0.973,
+    "VULG": 0.987,
+    "GOTH": 1.0
+   },
+   "early copies, swapped": [
+    0,
+    457,
+    288
+   ]
+  },
+  "κυριοσ/δεσποτησ": {
+   "translations": {
+    "KJV": 0.706,
+    "YLT": 0.839,
+    "BSB": 0.81,
+    "LSG": 0.766,
+    "RV09": 0.763,
+    "RUSSYN": 0.621,
+    "AVD": 0.702,
+    "ONAV": 0.795,
+    "IRVHin": 0.701,
+    "IRVBen": 0.753,
+    "IRVAsm": 0.626,
+    "OHCB": 0.929,
+    "JFA11": 0.823
+   },
+   "early copies, swapped": [
+    0,
+    3428,
+    39
+   ]
+  },
+  "θεοσ/κυριοσ": {
+   "translations": {
+    "KJV": 0.997,
+    "YLT": 0.986,
+    "BSB": 0.99,
+    "LSG": 0.921,
+    "RV09": 0.994,
+    "RUSSYN": 0.712,
+    "AVD": 0.987,
+    "ONAV": 0.987,
+    "IRVHin": 0.99,
+    "IRVBen": 0.99,
+    "IRVAsm": 0.985,
+    "OHCB": 0.996,
+    "JFA11": 0.996,
+    "VULG": 0.986,
+    "GOTH": 0.987,
+    "ARM": 0.994,
+    "OCS": 0.993
+   },
+   "early copies, swapped": [
+    135,
+    6026,
+    3428
+   ]
+  },
+  "σημειον/δυναμισ": {
+   "translations": {
+    "KJV": 0.929,
+    "YLT": 0.977,
+    "BSB": 0.948,
+    "LSG": 0.727,
+    "RV09": 0.952,
+    "RUSSYN": 0.62,
+    "AVD": 0.937,
+    "ONAV": 0.856,
+    "IRVHin": 0.961,
+    "IRVBen": 0.858,
+    "IRVAsm": 0.959,
+    "OHCB": 0.892,
+    "JFA11": 0.86,
+    "VULG": 0.99,
+    "GOTH": 1.0,
+    "ARM": 1.0,
+    "OCS": 0.99
+   },
+   "early copies, swapped": [
+    0,
+    414,
+    567
+   ]
+  },
+  "ποιμαινω/βοσκω": {
+   "translations": {
+    "KJV": 0.601,
+    "YLT": 0.707,
+    "BSB": 0.977,
+    "LSG": 0.775,
+    "RV09": 0.545,
+    "RUSSYN": 0.75,
+    "AVD": 0.652,
+    "ONAV": 0.52,
+    "IRVHin": 0.833,
+    "IRVBen": 0.913,
+    "IRVAsm": 0.833,
+    "OHCB": 0.5,
+    "JFA11": 0.812,
+    "VULG": 0.786
+   },
+   "early copies, swapped": [
+    0,
+    49,
+    52
+   ]
+  },
+  "κοσμοσ/αιων": {
+   "translations": {
+    "KJV": 0.825,
+    "YLT": 0.975,
+    "BSB": 0.947,
+    "LSG": 0.884,
+    "RV09": 0.974,
+    "RUSSYN": 0.72,
+    "AVD": 0.96,
+    "ONAV": 0.925,
+    "IRVHin": 0.829,
+    "IRVBen": 0.949,
+    "IRVAsm": 0.922,
+    "OHCB": 0.951,
+    "JFA11": 0.888,
+    "VULG": 0.996,
+    "GOTH": 1.0,
+    "ARM": 0.917,
+    "OCS": 1.0
+   },
+   "early copies, swapped": [
+    1,
+    967,
+    555
+   ]
+  },
+  "καιροσ/χρονοσ": {
+   "translations": {
+    "KJV": 0.59,
+    "YLT": 0.629,
+    "BSB": 0.633,
+    "LSG": 0.599,
+    "RV09": 0.5,
+    "RUSSYN": 0.594,
+    "AVD": 0.758,
+    "ONAV": 0.682,
+    "IRVHin": 0.661,
+    "IRVBen": 0.754,
+    "IRVAsm": 0.656,
+    "OHCB": 0.711,
+    "JFA11": 0.527,
+    "VULG": 0.522,
+    "GOTH": 0.717,
+    "ARM": 0.711,
+    "OCS": 0.751
+   },
+   "early copies, swapped": [
+    2,
+    391,
+    265
+   ]
+  },
+  "παιδιον/τεκνον": {
+   "translations": {
+    "KJV": 0.819,
+    "YLT": 0.741,
+    "BSB": 0.776,
+    "LSG": 0.655,
+    "RV09": 0.949,
+    "RUSSYN": 0.5,
+    "AVD": 0.763,
+    "ONAV": 0.752,
+    "IRVHin": 0.863,
+    "IRVBen": 0.817,
+    "IRVAsm": 0.848,
+    "OHCB": 0.709,
+    "JFA11": 0.914,
+    "VULG": 0.981,
+    "GOTH": 0.74,
+    "ARM": 1.0,
+    "OCS": 0.973
+   },
+   "early copies, swapped": [
+    3,
+    286,
+    466
+   ]
+  },
+  "λαοσ/οχλοσ": {
+   "translations": {
+    "KJV": 0.762,
+    "YLT": 0.986,
+    "BSB": 0.921,
+    "LSG": 0.916,
+    "RV09": 0.929,
+    "RUSSYN": 0.57,
+    "AVD": 0.96,
+    "ONAV": 0.925,
+    "IRVHin": 0.805,
+    "IRVBen": 0.71,
+    "IRVAsm": 0.644,
+    "OHCB": 0.878,
+    "JFA11": 0.922,
+    "VULG": 0.948,
+    "GOTH": 0.579,
+    "ARM": 0.764,
+    "OCS": 0.997
+   },
+   "early copies, swapped": [
+    9,
+    709,
+    998
+   ]
+  },
+  "μετανοεω/μεταμελομαι": {
+   "translations": {
+    "KJV": 0.632,
+    "YLT": 0.904,
+    "BSB": 0.803,
+    "LSG": 0.737,
+    "RV09": 0.742,
+    "AVD": 0.691,
+    "ONAV": 0.618,
+    "IRVHin": 0.88,
+    "IRVBen": 0.75,
+    "OHCB": 0.985,
+    "JFA11": 0.792,
+    "VULG": 0.858
+   },
+   "early copies, swapped": [
+    0,
+    151,
+    26
+   ]
+  },
+  "αποστελλω/πεμπω": {
+   "translations": {
+    "KJV": 0.66,
+    "YLT": 0.72,
+    "BSB": 0.631,
+    "LSG": 0.683,
+    "RV09": 0.628,
+    "RUSSYN": 0.6,
+    "AVD": 0.623,
+    "ONAV": 0.613,
+    "IRVHin": 0.553,
+    "IRVBen": 0.647,
+    "IRVAsm": 0.652,
+    "OHCB": 0.557,
+    "JFA11": 0.614,
+    "VULG": 0.623,
+    "GOTH": 0.764,
+    "ARM": 0.819,
+    "OCS": 0.812
+   },
+   "early copies, swapped": [
+    4,
+    740,
+    433
+   ]
+  },
+  "θαλασσα/λιμνη": {
+   "translations": {
+    "KJV": 0.978,
+    "YLT": 0.989,
+    "BSB": 0.961,
+    "LSG": 0.917,
+    "RV09": 1.0,
+    "RUSSYN": 0.567,
+    "AVD": 0.989,
+    "ONAV": 0.761,
+    "IRVHin": 0.799,
+    "IRVBen": 0.898,
+    "IRVAsm": 0.844,
+    "OHCB": 0.85,
+    "JFA11": 0.927,
+    "VULG": 0.993,
+    "GOTH": 1.0,
+    "OCS": 0.978
+   },
+   "early copies, swapped": [
+    2,
+    420,
+    45
+   ]
+  },
+  "κρινω/κατακρινω": {
+   "translations": {
+    "KJV": 0.888,
+    "YLT": 0.934,
+    "BSB": 0.738,
+    "LSG": 0.737,
+    "RV09": 0.783,
+    "RUSSYN": 0.586,
+    "AVD": 0.56,
+    "ONAV": 0.52,
+    "IRVHin": 0.736,
+    "IRVBen": 0.787,
+    "IRVAsm": 0.729,
+    "OHCB": 0.734,
+    "JFA11": 0.731,
+    "VULG": 0.965,
+    "GOTH": 0.931,
+    "OCS": 0.903
+   },
+   "early copies, swapped": [
+    1,
+    530,
+    79
+   ]
+  },
+  "δαιμονιον/διαβολοσ": {
+   "translations": {
+    "KJV": 0.835,
+    "YLT": 0.976,
+    "BSB": 0.968,
+    "LSG": 0.971,
+    "RV09": 0.992,
+    "RUSSYN": 0.611,
+    "AVD": 0.949,
+    "ONAV": 0.944,
+    "IRVHin": 0.988,
+    "IRVBen": 0.894,
+    "IRVAsm": 0.941,
+    "OHCB": 0.984,
+    "JFA11": 0.971,
+    "VULG": 0.991,
+    "GOTH": 0.955,
+    "ARM": 1.0,
+    "OCS": 1.0
+   },
+   "early copies, swapped": [
+    0,
+    369,
+    163
+   ]
+  },
+  "συ S/συ P": {
+   "translations": {
+    "KJV": 0.993,
+    "YLT": 0.99,
+    "BSB": 0.58,
+    "LSG": 0.885,
+    "RV09": 0.877,
+    "RUSSYN": 0.741,
+    "ONAV": 0.885,
+    "IRVHin": 0.963,
+    "IRVBen": 0.975,
+    "IRVAsm": 0.957,
+    "JFA11": 0.849
+   },
+   "early copies, swapped": null
+  }
+ }
+}

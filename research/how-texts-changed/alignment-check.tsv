@@ -1,0 +1,341 @@
+verse	translation	verdict	words hidden
+45001001	KJV	right	-
+45001001	YLT	right	-
+45001001	BSB	right	-
+45001001	JFA11	right	-
+45001016	KJV	right	-
+45001016	YLT	right	-
+45001016	BSB	right	-
+45001016	JFA11	right	-
+45001017	KJV	right	-
+45001017	YLT	right	-
+45001017	BSB	right	-
+45001017	JFA11	some words wrong	5 6 7
+45001020	KJV	right	-
+45001020	YLT	right	-
+45001020	BSB	right	-
+45001020	JFA11	shifted, found by the program	all
+45001027	KJV	shifted, found by the program	all
+45001027	YLT	right	-
+45001027	BSB	hidden by the program	all
+45001027	JFA11	shifted, found by the program	all
+45002001	KJV	some words wrong	6
+45002001	YLT	right	-
+45002001	BSB	right	-
+45002001	JFA11	shifted, missed by the program	all
+45003001	KJV	right	-
+45003001	YLT	right	-
+45003001	BSB	right	-
+45003001	JFA11	right	-
+45003023	KJV	right	-
+45003023	YLT	right	-
+45003023	BSB	right	-
+45003023	JFA11	right	-
+45003025	KJV	right	-
+45003025	YLT	hidden by the program	all
+45003025	BSB	shifted, missed by the program	all
+45003025	JFA11	shifted, found by the program	all
+45003028	KJV	right	-
+45003028	YLT	right	-
+45003028	BSB	right	-
+45003028	JFA11	right	-
+45004001	KJV	right	-
+45004001	YLT	right	-
+45004001	BSB	right	-
+45004001	JFA11	some words wrong	3
+45004003	KJV	right	-
+45004003	YLT	right	-
+45004003	BSB	right	-
+45004003	JFA11	shifted, missed by the program	all
+45005001	KJV	right	-
+45005001	YLT	right	-
+45005001	BSB	right	-
+45005001	JFA11	right	-
+45005005	KJV	right	-
+45005005	YLT	right	-
+45005005	BSB	right	-
+45005005	JFA11	right	-
+45005008	KJV	right	-
+45005008	YLT	right	-
+45005008	BSB	right	-
+45005008	JFA11	some words wrong	17
+45005012	KJV	right	-
+45005012	YLT	right	-
+45005012	BSB	right	-
+45005012	JFA11	right	-
+45006001	KJV	right	-
+45006001	YLT	right	-
+45006001	BSB	right	-
+45006001	JFA11	hidden by the program	all
+45006023	KJV	right	-
+45006023	YLT	right	-
+45006023	BSB	right	-
+45006023	JFA11	some words wrong	12
+45007001	KJV	some words wrong	2
+45007001	YLT	right	-
+45007001	BSB	right	-
+45007001	JFA11	right	-
+45007019	KJV	right	-
+45007019	YLT	right	-
+45007019	BSB	right	-
+45007019	JFA11	right	-
+45008001	KJV	right	-
+45008001	YLT	right	-
+45008001	BSB	right	-
+45008001	JFA11	right	-
+45008028	KJV	right	-
+45008028	YLT	right	-
+45008028	BSB	right	-
+45008028	JFA11	right	-
+45008031	KJV	right	-
+45008031	YLT	right	-
+45008031	BSB	right	-
+45008031	JFA11	shifted, found by the program	all
+45008038	KJV	right	-
+45008038	YLT	right	-
+45008038	BSB	right	-
+45008038	JFA11	some words wrong	9
+45008039	KJV	right	-
+45008039	YLT	right	-
+45008039	BSB	right	-
+45008039	JFA11	hidden by the program	all
+45009001	KJV	some words wrong	8 11
+45009001	YLT	right	-
+45009001	BSB	right	-
+45009001	JFA11	some words wrong	11
+45009005	KJV	right	-
+45009005	YLT	right	-
+45009005	BSB	hidden by the program	all
+45009005	JFA11	shifted, found by the program	all
+45010001	KJV	right	-
+45010001	YLT	right	-
+45010001	BSB	right	-
+45010001	JFA11	some words wrong	3 6
+45010009	KJV	right	-
+45010009	YLT	right	-
+45010009	BSB	right	-
+45010009	JFA11	some words wrong	6
+45010013	KJV	hidden by the program	all
+45010013	YLT	right	-
+45010013	BSB	right	-
+45010013	JFA11	right	-
+45010017	KJV	right	-
+45010017	YLT	right	-
+45010017	BSB	right	-
+45010017	JFA11	right	-
+45011001	KJV	right	-
+45011001	YLT	right	-
+45011001	BSB	some words wrong	3
+45011001	JFA11	shifted, found by the program	all
+45011033	KJV	right	-
+45011033	YLT	right	-
+45011033	BSB	right	-
+45011033	JFA11	some words wrong	13 18
+45012001	KJV	right	-
+45012001	YLT	right	-
+45012001	BSB	right	-
+45012001	JFA11	some words wrong	3 13 23
+45012002	KJV	right	-
+45012002	YLT	right	-
+45012002	BSB	right	-
+45012002	JFA11	right	-
+45012021	KJV	right	-
+45012021	YLT	right	-
+45012021	BSB	right	-
+45012021	JFA11	some words wrong	2
+45013001	KJV	right	-
+45013001	YLT	right	-
+45013001	BSB	right	-
+45013001	JFA11	hidden by the program	all
+45013009	KJV	right	-
+45013009	YLT	right	-
+45013009	BSB	right	-
+45013009	JFA11	some words wrong	20
+45014001	KJV	right	-
+45014001	YLT	right	-
+45014001	BSB	right	-
+45014001	JFA11	hidden by the program	all
+45014012	KJV	right	-
+45014012	YLT	shifted, found by the program	all
+45014012	BSB	right	-
+45014012	JFA11	right	-
+45015001	KJV	right	-
+45015001	YLT	right	-
+45015001	BSB	right	-
+45015001	JFA11	shifted, found by the program	all
+45015013	KJV	right	-
+45015013	YLT	right	-
+45015013	BSB	right	-
+45015013	JFA11	right	-
+45016001	KJV	right	-
+45016001	YLT	right	-
+45016001	BSB	right	-
+45016001	JFA11	hidden by the program	all
+45016007	KJV	right	-
+45016007	YLT	right	-
+45016007	BSB	right	-
+45016007	JFA11	some words wrong	12
+48001001	KJV	right	-
+48001001	YLT	right	-
+48001001	BSB	hidden by the program	all
+48001001	JFA11	shifted, found by the program	all
+48001008	KJV	right	-
+48001008	YLT	right	-
+48001008	BSB	right	-
+48001008	JFA11	right	-
+48002001	KJV	right	-
+48002001	YLT	right	-
+48002001	BSB	right	-
+48002001	JFA11	some words wrong	7
+48002016	KJV	right	-
+48002016	YLT	right	-
+48002016	BSB	right	-
+48002016	JFA11	some words wrong	17
+48002020	KJV	some words wrong	1 5 9
+48002020	YLT	right	-
+48002020	BSB	hidden by the program	all
+48002020	JFA11	some words wrong	28
+48003001	KJV	right	-
+48003001	YLT	right	-
+48003001	BSB	right	-
+48003001	JFA11	some words wrong	7 9 12
+48003013	KJV	right	-
+48003013	YLT	right	-
+48003013	BSB	right	-
+48003013	JFA11	right	-
+48003028	KJV	right	-
+48003028	YLT	right	-
+48003028	BSB	right	-
+48003028	JFA11	right	-
+48004001	KJV	right	-
+48004001	YLT	right	-
+48004001	BSB	right	-
+48004001	JFA11	some words wrong	4 12
+48004004	KJV	right	-
+48004004	YLT	right	-
+48004004	BSB	right	-
+48004004	JFA11	some words wrong	13
+48005001	KJV	right	-
+48005001	YLT	right	-
+48005001	BSB	right	-
+48005001	JFA11	shifted, found by the program	all
+48005014	KJV	right	-
+48005014	YLT	right	-
+48005014	BSB	right	-
+48005014	JFA11	some words wrong	14
+48005022	KJV	right	-
+48005022	YLT	right	-
+48005022	BSB	right	-
+48005022	JFA11	right	-
+48005023	KJV	right	-
+48005023	YLT	right	-
+48005023	BSB	right	-
+48005023	JFA11	right	-
+48006001	KJV	right	-
+48006001	YLT	right	-
+48006001	BSB	right	-
+48006001	JFA11	shifted, found by the program	all
+48006002	KJV	some words wrong	4
+48006002	YLT	right	-
+48006002	BSB	right	-
+48006002	JFA11	right	-
+48006007	KJV	right	-
+48006007	YLT	right	-
+48006007	BSB	right	-
+48006007	JFA11	some words wrong	6
+49001001	KJV	right	-
+49001001	YLT	right	-
+49001001	BSB	right	-
+49001001	JFA11	right	-
+49001007	KJV	right	-
+49001007	YLT	right	-
+49001007	BSB	right	-
+49001007	JFA11	right	-
+49002001	KJV	right	-
+49002001	YLT	right	-
+49002001	BSB	right	-
+49002001	JFA11	shifted, found by the program	all
+49002008	KJV	right	-
+49002008	YLT	right	-
+49002008	BSB	right	-
+49002008	JFA11	some words wrong	12
+49002009	KJV	right	-
+49002009	YLT	right	-
+49002009	BSB	right	-
+49002009	JFA11	hidden by the program	all
+49002010	KJV	right	-
+49002010	YLT	right	-
+49002010	BSB	right	-
+49002010	JFA11	right	-
+49003001	KJV	right	-
+49003001	YLT	right	-
+49003001	BSB	right	-
+49003001	JFA11	right	-
+49003020	KJV	hidden by the program	all
+49003020	YLT	right	-
+49003020	BSB	right	-
+49003020	JFA11	hidden by the program	all
+49004001	KJV	right	-
+49004001	YLT	right	-
+49004001	BSB	right	-
+49004001	JFA11	right	-
+49004005	KJV	right	-
+49004005	YLT	right	-
+49004005	BSB	right	-
+49004005	JFA11	right	-
+49004026	KJV	right	-
+49004026	YLT	some words wrong	11
+49004026	BSB	right	-
+49004026	JFA11	right	-
+49004032	KJV	right	-
+49004032	YLT	hidden by the program	all
+49004032	BSB	right	-
+49004032	JFA11	right	-
+49005001	KJV	right	-
+49005001	YLT	right	-
+49005001	BSB	right	-
+49005001	JFA11	right	-
+49005009	KJV	right	-
+49005009	YLT	right	-
+49005009	BSB	right	-
+49005009	JFA11	some words wrong	6
+49005018	KJV	right	-
+49005018	YLT	right	-
+49005018	BSB	right	-
+49005018	JFA11	right	-
+49005022	KJV	right	-
+49005022	YLT	right	-
+49005022	BSB	right	-
+49005022	JFA11	some words wrong	5
+49005025	KJV	right	-
+49005025	YLT	right	-
+49005025	BSB	right	-
+49005025	JFA11	some words wrong	2
+49006001	KJV	right	-
+49006001	YLT	right	-
+49006001	BSB	right	-
+49006001	JFA11	some words wrong	3 6
+49006011	KJV	right	-
+49006011	YLT	right	-
+49006011	BSB	right	-
+49006011	JFA11	right	-
+49006012	KJV	right	-
+49006012	YLT	right	-
+49006012	BSB	right	-
+49006012	JFA11	hidden by the program	all
+45014009	KJV	some words wrong	7
+45007015	KJV	some words wrong	11 16
+49005023	KJV	some words wrong	10
+49005030	KJV	some words wrong	6
+49005006	KJV	some words wrong	6 8
+45015023	KJV	some words wrong	17
+49003002	KJV	some words wrong	3
+45016020	YLT	some words wrong	21 22
+49006016	YLT	some words wrong	17
+45008014	YLT	some words wrong	8 9
+45004011	YLT	some words wrong	27 29
+45003020	BSB	some words wrong	11
+45005006	BSB	some words wrong	5 7
+49006004	BSB	some words wrong	7
+45011006	KJV	some words wrong	4 6
+45009028	KJV	some words wrong	1
