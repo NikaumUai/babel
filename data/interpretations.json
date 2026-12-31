@@ -2918,6 +2918,117 @@
           "turns": [
             {
               "who": {
+                "en": "Jerome",
+                "pt": "Jerônimo"
+              },
+              "when": {
+                "en": "4th–5th centuries",
+                "pt": "Séculos IV–V"
+              },
+              "claim": {
+                "en": "It is spiritual food. Without God’s word no one truly lives.",
+                "pt": "É alimento espiritual. Sem a palavra de Deus, ninguém vive de verdade."
+              },
+              "path": [
+                {
+                  "en": "Jesus chose to win by humility, not by a display of power.",
+                  "pt": "Jesus escolheu vencer pela humildade, não com uma demonstração de poder."
+                },
+                {
+                  "en": "So he answers with a line from Deuteronomy.",
+                  "pt": "Por isso responde com uma frase do Deuteronômio."
+                },
+                {
+                  "en": "Jerome concludes that anyone who does not feed on the word of God is not alive.",
+                  "pt": "Jerônimo conclui que quem não se alimenta da palavra de Deus não vive."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://archive.org/stream/bub_gb_bUBSAYfurMsC/bub_gb_bUBSAYfurMsC_djvu.txt",
+                  "title": {
+                    "en": "Commentary on Matthew, book 1, in Latin",
+                    "pt": "Comentário a Mateus, livro 1, em latim"
+                  }
+                },
+                {
+                  "url": "https://www.ccel.org/ccel/aquinas/catena1.ii.iv.html",
+                  "title": {
+                    "en": "Catena Aurea on Matthew 4",
+                    "pt": "Catena Aurea sobre Mateus 4"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Jerome translated the Bible into Latin and wrote commentaries on much of it. He gave his life to the written text.",
+                "pt": "Jerônimo traduziu a Bíblia para o latim e comentou boa parte dela. Dedicou a vida ao texto escrito.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Jerome",
+                    "title": {
+                      "en": "Jerome · Wikipedia",
+                      "pt": "Jerônimo · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "John Calvin",
+                "pt": "João Calvino"
+              },
+              "when": {
+                "en": "16th century",
+                "pt": "Século XVI"
+              },
+              "claim": {
+                "en": "It is God’s decision to keep us alive, with bread or without it.",
+                "pt": "É a decisão de Deus de nos manter vivos, com pão ou sem pão."
+              },
+              "path": [
+                {
+                  "en": "Some people take the line to mean that souls feed on teaching. The idea is true, but Moses meant something else.",
+                  "pt": "Alguns entendem que a alma se alimenta de ensino. A ideia é verdadeira, mas Moisés queria dizer outra coisa."
+                },
+                {
+                  "en": "Moses is recalling a time when there was no bread and God sent manna.",
+                  "pt": "Moisés lembra um tempo em que não havia pão e Deus enviou o maná."
+                },
+                {
+                  "en": "“Word” here is God’s will to sustain his creatures. Even bread feeds us only because he wants it to.",
+                  "pt": "“Palavra” aqui é a vontade de Deus de sustentar suas criaturas. Até o pão só alimenta porque ele quer."
+                },
+                {
+                  "en": "So Jesus waits for what God will provide and does not grab it for himself.",
+                  "pt": "Por isso Jesus espera o que Deus vai dar e não o toma por conta própria."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.ccel.org/ccel/calvin/calcom31.ix.xxxi.html",
+                  "title": {
+                    "en": "Harmony of the Gospels, on Matthew 4:1–4",
+                    "pt": "Harmonia dos Evangelhos, sobre Mateus 4,1–4"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Catholics and Protestants were fighting over who could read the Bible. Calvin complains that the Church of Rome kept it from the people and left them unarmed against the devil. Even so, he will not use this verse to prove his point.",
+                "pt": "Católicos e protestantes brigavam sobre quem podia ler a Bíblia. Calvino reclama que a Igreja de Roma a escondia do povo e o deixava sem armas contra o diabo. Mesmo assim, ele não usa este versículo para provar isso.",
+                "sources": [
+                  {
+                    "url": "https://www.ccel.org/ccel/calvin/calcom31.ix.xxxi.html",
+                    "title": {
+                      "en": "Harmony of the Gospels, on Matthew 4:1–4",
+                      "pt": "Harmonia dos Evangelhos, sobre Mateus 4,1–4"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
                 "en": "Albert Barnes",
                 "pt": "Albert Barnes"
               },
@@ -2957,8 +3068,8 @@
                 }
               ],
               "setting": {
-                "en": "Barnes was a Presbyterian pastor in the United States and wrote notes on the whole New Testament. He sets aside the common habit of reading this verse as praise for the Bible.",
-                "pt": "Barnes era pastor presbiteriano nos Estados Unidos e escreveu notas sobre todo o Novo Testamento. Ele deixa de lado o costume de ler este versículo como elogio à Bíblia.",
+                "en": "Barnes was a Presbyterian pastor in the United States and wrote notes on the whole New Testament. Like Calvin, he does not take this verse as praise for the Bible.",
+                "pt": "Barnes era pastor presbiteriano nos Estados Unidos e escreveu notas sobre todo o Novo Testamento. Como Calvino, ele não entende este versículo como um elogio à Bíblia.",
                 "sources": [
                   {
                     "url": "https://en.wikipedia.org/wiki/Albert_Barnes_(theologian)",
@@ -3122,8 +3233,8 @@
             }
           ],
           "rest": {
-            "en": "Barnes hears provision, Meyer a spoken command, and Montefiore a word that creates. Silva ties it to one sentence, the one spoken at the Jordan. All four agree that Jesus trusts God instead of forcing an answer.",
-            "pt": "Barnes ouve sustento, Meyer uma ordem falada e Montefiore uma palavra que cria. Silva a liga a uma frase, a que foi dita no Jordão. Os quatro concordam que Jesus confia em Deus em vez de forçar uma resposta."
+            "en": "Jerome reads the verse as food for the soul. Calvin and Barnes bring it back to hunger and manna. Meyer and Montefiore stress that God speaks and things happen. Silva ties it to one sentence, the one spoken at the Jordan.",
+            "pt": "Jerônimo lê o versículo como alimento da alma. Calvino e Barnes o trazem de volta à fome e ao maná. Meyer e Montefiore ressaltam que Deus fala e as coisas acontecem. Silva o liga a uma frase, a que foi dita no Jordão."
           },
           "ask": [
             {
@@ -3225,11 +3336,18 @@
                     "en": "Babylonian Talmud, Shevuot 15b",
                     "pt": "Talmude Babilônico, Shevuot 15b"
                   }
+                },
+                {
+                  "url": "https://ytscribe.com/v/xiAHPddo_T0",
+                  "title": {
+                    "en": "The temptation of Jesus in the desert, clip in Portuguese, automatic transcript",
+                    "pt": "A verdade sobre a tentação de Jesus no deserto, transcrição automática"
+                  }
                 }
               ],
               "note": {
-                "en": "The rabbis are not discussing Matthew. If the psalm was already used this way in Jesus’s day, the devil is quoting a prayer against demons.",
-                "pt": "Os rabinos não estão falando de Mateus. Se o salmo já era usado assim no tempo de Jesus, o diabo está citando uma oração contra demônios."
+                "en": "The rabbis are not discussing Matthew. If the psalm was already used this way in Jesus’s day, the devil is quoting a prayer against demons. Rodrigo Silva points out that a Dead Sea Scroll already groups it with psalms against demons.",
+                "pt": "Os rabinos não estão falando de Mateus. Se o salmo já era usado assim no tempo de Jesus, o diabo está citando uma oração contra demônios. Rodrigo Silva lembra que um dos Manuscritos do Mar Morto já o agrupa com salmos contra demônios."
               }
             },
             {
@@ -3287,17 +3405,21 @@
                 "pt": "Séculos IV–V"
               },
               "claim": {
-                "en": "The psalm is about a holy person, not about Christ.",
-                "pt": "O salmo fala de uma pessoa santa, não de Cristo."
+                "en": "The psalm is not about Christ, and the devil hid the next line.",
+                "pt": "O salmo não fala de Cristo, e o diabo escondeu a linha seguinte."
               },
               "path": [
                 {
-                  "en": "The promise is made to someone who trusts God.",
-                  "pt": "A promessa é feita a alguém que confia em Deus."
+                  "en": "The promise is made to a holy person who trusts God. The devil applies it to Christ, so he reads it badly.",
+                  "pt": "A promessa é feita a uma pessoa santa que confia em Deus. O diabo a aplica a Cristo, então lê mal."
                 },
                 {
-                  "en": "The devil applies it to the Son of God, so he interprets it badly.",
-                  "pt": "O diabo a aplica ao Filho de Deus, então a interpreta mal."
+                  "en": "If he really thought it was about the Savior, he should have quoted what follows: “You will tread on the lion and the snake” (Psalm 91:13).",
+                  "pt": "Se achava mesmo que o salmo falava do Salvador, devia ter citado o que vem depois: “Tu pisarás sobre o leão e a cobra” (Salmo 91,13)."
+                },
+                {
+                  "en": "He speaks of angels helping, as if to someone weak. He says nothing about being trampled himself.",
+                  "pt": "Ele fala da ajuda dos anjos, como quem fala a um fraco. Sobre ser ele mesmo pisado, não diz nada."
                 },
                 {
                   "en": "Jesus breaks the false arrows of Scripture with the true shield of Scripture.",
@@ -3306,26 +3428,20 @@
               ],
               "sources": [
                 {
+                  "url": "https://archive.org/stream/bub_gb_bUBSAYfurMsC/bub_gb_bUBSAYfurMsC_djvu.txt",
+                  "title": {
+                    "en": "Commentary on Matthew, book 1, in Latin",
+                    "pt": "Comentário a Mateus, livro 1, em latim"
+                  }
+                },
+                {
                   "url": "https://www.ccel.org/ccel/aquinas/catena1.ii.iv.html",
                   "title": {
                     "en": "Catena Aurea on Matthew 4",
                     "pt": "Catena Aurea sobre Mateus 4"
                   }
                 }
-              ],
-              "setting": {
-                "en": "Jerome translated the Bible into Latin and wrote commentaries on much of it. Saying whom a psalm speaks about was part of his daily work.",
-                "pt": "Jerônimo traduziu a Bíblia para o latim e comentou boa parte dela. Dizer de quem um salmo fala fazia parte do seu trabalho diário.",
-                "sources": [
-                  {
-                    "url": "https://en.wikipedia.org/wiki/Jerome",
-                    "title": {
-                      "en": "Jerome · Wikipedia",
-                      "pt": "Jerônimo · Wikipedia"
-                    }
-                  }
-                ]
-              }
+              ]
             },
             {
               "who": {
@@ -3333,29 +3449,33 @@
                 "pt": "Um autor anônimo, antes confundido com Crisóstomo"
               },
               "claim": {
-                "en": "The devil stopped one line too soon.",
-                "pt": "O diabo parou uma linha antes."
+                "en": "Angels do not carry the Son of God. He carries them.",
+                "pt": "Os anjos não carregam o Filho de Deus. É ele quem os carrega."
               },
               "path": [
                 {
-                  "en": "The devil has read that angels will carry the Son of God.",
-                  "pt": "O diabo leu que os anjos vão carregar o Filho de Deus."
+                  "en": "The psalm can be said of Christ, but also of every just person, whose place he took.",
+                  "pt": "O salmo pode ser dito de Cristo, mas também de toda pessoa justa, cujo lugar ele assumiu."
                 },
                 {
-                  "en": "Has he not read what comes next? “You will tread on the lion and the snake” (Psalm 91:13).",
-                  "pt": "Não leu o que vem depois? “Tu pisarás sobre o leão e a cobra” (Salmo 91,13)."
+                  "en": "The devil, though, makes Christ sound weak, as if he needed help not to stumble.",
+                  "pt": "O diabo, porém, faz Cristo parecer fraco, como se precisasse de ajuda para não tropeçar."
                 },
                 {
-                  "en": "He quotes the line that suits him and hides the one that speaks of his defeat.",
-                  "pt": "Ele cita a linha que lhe serve e esconde a que fala da sua derrota."
+                  "en": "A creature does not hold up its Creator. If angels carry him, it is to honor him.",
+                  "pt": "Uma criatura não sustenta o Criador. Se os anjos o carregam, é para honrá-lo."
+                },
+                {
+                  "en": "The devil says “throw yourself down” but does not push. He can urge someone to do evil. He cannot force them.",
+                  "pt": "O diabo diz “lança-te abaixo”, mas não empurra. Ele pode incitar alguém ao mal. Não pode obrigar."
                 }
               ],
               "sources": [
                 {
-                  "url": "https://www.ccel.org/ccel/aquinas/catena1.ii.iv.html",
+                  "url": "https://manipulus-project.wlu.ca/OpusImperfectum.pdf",
                   "title": {
-                    "en": "Catena Aurea on Matthew 4",
-                    "pt": "Catena Aurea sobre Mateus 4"
+                    "en": "Unfinished Commentary on Matthew, on 4:5–7, in Latin",
+                    "pt": "Comentário Inacabado a Mateus, sobre 4,5–7, em latim"
                   }
                 }
               ]
@@ -3413,6 +3533,47 @@
                   }
                 ]
               }
+            },
+            {
+              "who": {
+                "en": "John Calvin",
+                "pt": "João Calvino"
+              },
+              "when": {
+                "en": "16th century",
+                "pt": "Século XVI"
+              },
+              "claim": {
+                "en": "The devil misuses the Bible. That is no reason to put it away.",
+                "pt": "O diabo usa mal a Bíblia. Isso não é motivo para deixá-la de lado."
+              },
+              "path": [
+                {
+                  "en": "The promise belongs to all believers, and first of all to Christ, their head. On that point the devil is right.",
+                  "pt": "A promessa vale para todos os que creem e, antes de todos, para Cristo, a cabeça deles. Nesse ponto o diabo tem razão."
+                },
+                {
+                  "en": "But angels guard people who walk in the ways God gives them. The devil uses the promise to send Jesus off the path.",
+                  "pt": "Mas os anjos guardam quem anda nos caminhos que Deus dá. O diabo usa a promessa para tirar Jesus do caminho."
+                },
+                {
+                  "en": "Some people say the Bible can mean anything, so it is better left alone. That is like refusing food for fear of poison.",
+                  "pt": "Alguns dizem que a Bíblia aceita qualquer sentido, então é melhor não mexer com ela. Isso é como recusar comida por medo de veneno."
+                },
+                {
+                  "en": "Jesus does not let the devil take Scripture from him. He answers with more Scripture.",
+                  "pt": "Jesus não deixa o diabo lhe tomar a Escritura. Responde com mais Escritura."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.ccel.org/ccel/calvin/calcom31.ix.xxxii.html",
+                  "title": {
+                    "en": "Harmony of the Gospels, on Matthew 4:5–11",
+                    "pt": "Harmonia dos Evangelhos, sobre Mateus 4,5–11"
+                  }
+                }
+              ]
             },
             {
               "who": {
@@ -3527,8 +3688,8 @@
             }
           ],
           "rest": {
-            "en": "Poole and the unnamed author look at what the devil left out. Jerome and Bengel look at how he applied the rest. Vincent asks who gets to decide, and answers that it is the Church as a whole.",
-            "pt": "Poole e o autor anônimo olham para o que o diabo deixou de fora. Jerônimo e Bengel olham para como ele aplicou o resto. Vicente pergunta quem decide e responde que é a Igreja como um todo."
+            "en": "Jerome says the psalm is not about Christ. The unnamed author and Calvin say that it can be. Jerome, Calvin and Poole all look at what the devil left out, while Bengel cares more about how he used the rest. Vincent and Calvin draw different lessons: one turns to the teaching of the whole Church, the other to more Scripture.",
+            "pt": "Jerônimo diz que o salmo não fala de Cristo. O autor anônimo e Calvino dizem que pode falar. Jerônimo, Calvino e Poole olham para o que o diabo deixou de fora, e Bengel se importa mais com o uso que ele fez do resto. Vicente e Calvino tiram lições diferentes: um recorre ao ensino da Igreja inteira, o outro a mais Escritura."
           },
           "ask": [
             {
@@ -3579,6 +3740,16 @@
             },
             {
               "term": {
+                "en": "Shema",
+                "pt": "Shemá"
+              },
+              "meaning": {
+                "en": "The central Jewish prayer: “Hear, O Israel.” It asks people to love God with all their heart, soul and strength (Deuteronomy 6:4–5).",
+                "pt": "A oração central do judaísmo: “Ouve, Israel”. Ela pede que se ame a Deus com todo o coração, toda a alma e toda a força (Deuteronômio 6,4–5)."
+              }
+            },
+            {
+              "term": {
                 "en": "Inquisition",
                 "pt": "Inquisição"
               },
@@ -3592,6 +3763,8 @@
             "matt.4.8",
             "deut.34.1",
             "deut.34.4",
+            "ps.2.7",
+            "deut.6.5",
             "luke.4.6",
             "matt.28.18"
           ],
@@ -3728,6 +3901,54 @@
             },
             {
               "who": {
+                "en": "Jacques Dupont",
+                "pt": "Jacques Dupont"
+              },
+              "when": {
+                "en": "1957",
+                "pt": "1957"
+              },
+              "claim": {
+                "en": "Look for the mountain in Deuteronomy, not on the map.",
+                "pt": "Procure o monte no Deuteronômio, não no mapa."
+              },
+              "path": [
+                {
+                  "en": "What Jesus sees from the mountain is what Moses saw from Nebo, retold.",
+                  "pt": "O que Jesus vê do monte é o que Moisés viu do Nebo, recontado."
+                },
+                {
+                  "en": "God “shows” Moses the land. The devil “shows” Jesus the kingdoms.",
+                  "pt": "Deus “mostra” a terra a Moisés. O diabo “mostra” os reinos a Jesus."
+                },
+                {
+                  "en": "God says “I will give” the land to Israel. The devil says “I will give” all this to Jesus.",
+                  "pt": "Deus diz “darei” a terra a Israel. O diabo diz “darei” tudo isto a Jesus."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.goodnews.ie/testingarticle.shtml",
+                  "title": {
+                    "en": "The Testing of Jesus",
+                    "pt": "The Testing of Jesus"
+                  }
+                },
+                {
+                  "url": "https://cranfordville.com/Cranfordville/TEMPTJesus.pdf",
+                  "title": {
+                    "en": "Mark Taylor, seminar paper on Luke 4:1–13",
+                    "pt": "Mark Taylor, trabalho de seminário sobre Lucas 4,1–13"
+                  }
+                }
+              ],
+              "note": {
+                "en": "Dupont was a Belgian Benedictine monk. We know this argument through the two later works linked here. The two verbs are spelled out by Murphy-O’Connor, who builds on him.",
+                "pt": "Dupont era um monge beneditino belga. Conhecemos este argumento pelos dois trabalhos posteriores indicados aqui. Quem detalha os dois verbos é Murphy-O’Connor, que parte dele."
+              }
+            },
+            {
+              "who": {
                 "en": "Rodrigo Silva",
                 "pt": "Rodrigo Silva"
               },
@@ -3767,8 +3988,218 @@
                 }
               ],
               "note": {
-                "en": "Matthew does not name the mountain, so its position facing Nebo depends on where one places the scene. The wording is firmer ground. In Greek both passages use the verb “show” and the promise “I will give.” God is repeating his oath to Abraham, Isaac and Jacob. The devil says it to Jesus.",
-                "pt": "Mateus não diz o nome do monte, então a posição em frente ao Nebo depende de onde se situa a cena. As palavras são um apoio mais firme. Em grego, as duas passagens usam o verbo “mostrar” e a promessa “darei”. Deus repete ali o juramento feito a Abraão, Isaque e Jacó. O diabo fala a Jesus."
+                "en": "Dupont had compared the same two scenes in 1957. What Silva adds is the map and the devil’s message. The map is the weaker part, since Matthew does not name the mountain.",
+                "pt": "Dupont já tinha comparado as duas cenas em 1957. O que Silva acrescenta é o mapa e o recado do diabo. O mapa é a parte mais frágil, já que Mateus não diz o nome do monte."
+              }
+            },
+            {
+              "who": {
+                "en": "Terence Donaldson",
+                "pt": "Terence Donaldson"
+              },
+              "when": {
+                "en": "1985",
+                "pt": "1985"
+              },
+              "claim": {
+                "en": "Moses is in the background. The main text is Psalm 2.",
+                "pt": "Moisés está ao fundo. O texto principal é o Salmo 2."
+              },
+              "path": [
+                {
+                  "en": "In Psalm 2 God places his king on a holy mountain, Zion, and tells him, “You are my Son.”",
+                  "pt": "No Salmo 2, Deus põe seu rei em um monte santo, Sião, e lhe diz: “Tu és meu Filho.”"
+                },
+                {
+                  "en": "God then offers him the nations as an inheritance (2:8). The kingdoms were already promised to the Son.",
+                  "pt": "Depois, Deus lhe oferece as nações como herança (2,8). Os reinos já estavam prometidos ao Filho."
+                },
+                {
+                  "en": "The devil offers them without obedience to the Father.",
+                  "pt": "O diabo os oferece sem a obediência ao Pai."
+                },
+                {
+                  "en": "There are likenesses to Moses, but they come second. The scene is about what kind of Son Jesus will be.",
+                  "pt": "Há semelhanças com Moisés, mas elas vêm em segundo lugar. A cena trata de que tipo de Filho Jesus será."
+                },
+                {
+                  "en": "At the end of Matthew, on another mountain, he receives all that he turned down here (28:16–20).",
+                  "pt": "No fim de Mateus, em outro monte, ele recebe tudo o que recusou aqui (28,16–20)."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://hts.org.za/index.php/HTS/article/view/326/1155",
+                  "title": {
+                    "en": "Volschenk, The mountain motif in the plot of Matthew",
+                    "pt": "Volschenk, The mountain motif in the plot of Matthew"
+                  }
+                }
+              ],
+              "note": {
+                "en": "Donaldson’s book is known here through this review article.",
+                "pt": "Conhecemos o livro de Donaldson por este artigo de resenha."
+              }
+            },
+            {
+              "who": {
+                "en": "John Nolland and I. Howard Marshall, as others report them",
+                "pt": "John Nolland e I. Howard Marshall, segundo outros autores"
+              },
+              "when": {
+                "en": "Modern",
+                "pt": "Atuais"
+              },
+              "claim": {
+                "en": "The comparison with Moses can be pushed too far.",
+                "pt": "A comparação com Moisés pode ser forçada."
+              },
+              "path": [
+                {
+                  "en": "Nolland, commenting on Matthew, does not think a link with Moses seeing the land makes sense.",
+                  "pt": "Nolland, ao comentar Mateus, não acha que faça sentido ligar a cena a Moisés vendo a terra."
+                },
+                {
+                  "en": "Marshall, commenting on Luke, gives a similar warning about the forty days. When Moses fasts on the mountain, no one is tempting him.",
+                  "pt": "Marshall, ao comentar Lucas, faz um alerta parecido sobre os quarenta dias. Quando Moisés jejua no monte, ninguém o está tentando."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://en.wikipedia.org/wiki/Matthew_4:8",
+                  "title": {
+                    "en": "Matthew 4:8 · Wikipedia",
+                    "pt": "Mateus 4,8 · Wikipedia"
+                  }
+                },
+                {
+                  "url": "https://cranfordville.com/Cranfordville/TEMPTJesus.pdf",
+                  "title": {
+                    "en": "Mark Taylor, seminar paper on Luke 4:1–13",
+                    "pt": "Mark Taylor, trabalho de seminário sobre Lucas 4,1–13"
+                  }
+                }
+              ],
+              "note": {
+                "en": "We have not read either book. The mention of Nolland does not give his reasons, so his case may be stronger than it looks here.",
+                "pt": "Não lemos nenhum dos dois livros. A menção a Nolland não traz as razões dele, então o argumento pode ser mais forte do que parece aqui."
+              }
+            },
+            {
+              "who": {
+                "en": "Jerome Murphy-O’Connor",
+                "pt": "Jerome Murphy-O’Connor"
+              },
+              "when": {
+                "en": "Modern",
+                "pt": "Atuais"
+              },
+              "claim": {
+                "en": "Three tests, one prayer: love God with heart, soul and wealth.",
+                "pt": "Três provas, uma oração: amar a Deus com coração, alma e riqueza."
+              },
+              "path": [
+                {
+                  "en": "The Shema asks Israel to love God with all its heart, soul and strength.",
+                  "pt": "O Shemá pede que Israel ame a Deus com todo o coração, toda a alma e toda a força."
+                },
+                {
+                  "en": "The rabbis of the Mishnah explain each part. The heart is both of a person’s inclinations. The soul means even at the cost of one’s life. Strength means one’s money.",
+                  "pt": "Os rabinos da Mishná explicam cada parte. O coração são as duas inclinações da pessoa. A alma quer dizer até com o preço da vida. A força é o dinheiro."
+                },
+                {
+                  "en": "The bread tests whether the heart is undivided. The Temple puts his life at risk. The mountain offers wealth and power.",
+                  "pt": "O pão testa se o coração está inteiro. O Templo põe a vida em risco. O monte oferece riqueza e poder."
+                },
+                {
+                  "en": "Jesus passes all three, where Israel in the desert had failed.",
+                  "pt": "Jesus passa nas três, onde Israel tinha falhado no deserto."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.goodnews.ie/testingarticle.shtml",
+                  "title": {
+                    "en": "The Testing of Jesus",
+                    "pt": "The Testing of Jesus"
+                  }
+                },
+                {
+                  "url": "https://www.sefaria.org/Mishnah_Berakhot.9.5",
+                  "title": {
+                    "en": "Mishnah, Berakhot 9:5",
+                    "pt": "Mishná, Berakhot 9,5"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Murphy-O’Connor was an Irish Dominican who taught New Testament in Jerusalem from 1967. He asks why there are three tests, and why in this order, and looks for the answer in Jewish teaching.",
+                "pt": "Murphy-O’Connor era um dominicano irlandês que ensinou Novo Testamento em Jerusalém a partir de 1967. Ele pergunta por que são três provas, e nesta ordem, e procura a resposta no ensino judaico.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Jerome_Murphy-O%27Connor",
+                    "title": {
+                      "en": "Jerome Murphy-O’Connor · Wikipedia",
+                      "pt": "Jerome Murphy-O’Connor · Wikipedia"
+                    }
+                  },
+                  {
+                    "url": "https://www.goodnews.ie/testingarticle.shtml",
+                    "title": {
+                      "en": "The Testing of Jesus",
+                      "pt": "The Testing of Jesus"
+                    }
+                  }
+                ]
+              },
+              "note": {
+                "en": "The Mishnah was written down after the time of Jesus. It is not certain that this explanation was already known when Matthew wrote.",
+                "pt": "A Mishná foi escrita depois do tempo de Jesus. Não é certo que essa explicação já fosse conhecida quando Mateus escreveu."
+              }
+            },
+            {
+              "who": {
+                "en": "Andrei Orlov",
+                "pt": "Andrei Orlov"
+              },
+              "when": {
+                "en": "Modern",
+                "pt": "Atuais"
+              },
+              "claim": {
+                "en": "Satan would not bow to Adam. Now he wants the new Adam to bow to him.",
+                "pt": "Satanás não quis se curvar a Adão. Agora quer que o novo Adão se curve a ele."
+              },
+              "path": [
+                {
+                  "en": "In old stories about Adam, the angels are told to bow to him. Satan refuses and loses his place in heaven.",
+                  "pt": "Em histórias antigas sobre Adão, os anjos recebem a ordem de se curvar a ele. Satanás se recusa e perde seu lugar no céu."
+                },
+                {
+                  "en": "Early Christians saw Jesus as a new Adam.",
+                  "pt": "Os primeiros cristãos viam Jesus como um novo Adão."
+                },
+                {
+                  "en": "On the mountain Satan tries to turn the old story around.",
+                  "pt": "No monte, Satanás tenta inverter a velha história."
+                },
+                {
+                  "en": "Orlov also accepts the echo of Moses on Nebo. He thinks Matthew adds other traditions to it.",
+                  "pt": "Orlov também aceita o eco de Moisés no Nebo. Para ele, Mateus soma outras tradições a esse eco."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.marquette.edu/maqom/venera123.pdf",
+                  "title": {
+                    "en": "The Veneration Motif in the Temptation Narrative",
+                    "pt": "The Veneration Motif in the Temptation Narrative"
+                  }
+                }
+              ],
+              "note": {
+                "en": "Orlov says these stories survive only in later Christian copies. He argues that they keep older Jewish material.",
+                "pt": "Orlov diz que essas histórias só sobreviveram em cópias cristãs posteriores. Ele defende que elas guardam material judaico mais antigo."
               }
             },
             {
@@ -3881,13 +4312,13 @@
             }
           ],
           "rest": {
-            "en": "Irenaeus says the devil had nothing to give. Barnes and Meyer disagree over whether the view was an ordinary one. Silva hears the story of Moses in it. For Benedict, the danger is power itself, and the Inquisitor shows how reasonable that offer can sound.",
-            "pt": "Irineu diz que o diabo não tinha nada para dar. Barnes e Meyer discordam sobre se a vista era comum. Silva ouve ali a história de Moisés. Para Bento, o perigo é o próprio poder, e o Inquisidor mostra como essa oferta pode parecer razoável."
+            "en": "Irenaeus says the devil had nothing to give. Dupont and Silva hear Moses on Nebo. Donaldson puts Psalm 2 first and Moses second, and Nolland rejects the link with Moses. Murphy-O’Connor and Orlov look to other Jewish traditions. For Benedict, the danger is power itself, and the Inquisitor shows how reasonable that offer can sound.",
+            "pt": "Irineu diz que o diabo não tinha nada para dar. Dupont e Silva ouvem ali Moisés no Nebo. Donaldson põe o Salmo 2 em primeiro lugar e Moisés em segundo, e Nolland rejeita a ligação com Moisés. Murphy-O’Connor e Orlov olham para outras tradições judaicas. Para Bento, o perigo é o próprio poder, e o Inquisidor mostra como essa oferta pode parecer razoável."
           },
           "ask": [
             {
-              "en": "Read Deuteronomy 34:1–4 beside Matthew 4:8–9. Which similarities seem deliberate to you, and which could be chance?",
-              "pt": "Leia Deuteronômio 34,1–4 ao lado de Mateus 4,8–9. Quais semelhanças lhe parecem intencionais e quais podem ser acaso?"
+              "en": "Read Matthew 4:8–9 beside Deuteronomy 34:1–4, then beside Psalm 2:6–8. Which one seems closer to you?",
+              "pt": "Leia Mateus 4,8–9 ao lado de Deuteronômio 34,1–4 e depois ao lado do Salmo 2,6–8. Qual dos dois lhe parece mais próximo?"
             },
             {
               "en": "Matthew ends on another mountain, where Jesus says that all power has been given to him (28:16–18). What changed between the two mountains?",
