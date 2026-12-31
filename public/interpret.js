@@ -163,7 +163,7 @@ ${out(item.thread, T("Discussion", "Debate"))}</details>`
 <h4>${tr(t.claim)}</h4>
 ${t.setting ? `<p class="setting"><b>${T("The problem of the day:", "O problema da época:")}</b> ${tr(t.setting)} <small>${links(t.setting.sources)}</small></p>` : ""}
 <details><summary>${T("Follow the reasoning", "Siga o raciocínio")}</summary><ol>${t.path.map((s) => `<li>${tr(s)}</li>`).join("")}</ol>
-${t.word ? `<p class="cite"><a href="#lost-word">${T("See the Greek word for “lost”", "Veja a palavra grega para “perdido”")} ↑</a></p>` : ""}
+${t.word ? `<p class="cite"><a href="#${item.word.id}">${tr(item.word.link)} ↑</a></p>` : ""}
 <p class="cite">${links(t.sources)}</p>
 ${t.note ? `<p class="note"><b>${T("Our note:", "Nota do guia:")}</b> ${tr(t.note)}</p>` : ""}</details></li>`;
     const dispute = (d, i) =>
@@ -180,8 +180,8 @@ ${d.intro.map((s) => `<p>${tr(s)}</p>`).join("")}
     const parts = [
       ["story", T("The story", "A história")],
       ["world", T("The world of the story", "O mundo da história")],
-      ["compare", T("Four losses side by side", "Quatro perdas lado a lado")],
-      ["lost-word", T("The word “lost”", "A palavra “perdido”")],
+      ["compare", tr(item.compareTitle)],
+      [item.word.id, tr(item.word.title)],
     ];
     const heading = (n) => `<h2 id="${parts[n][0]}">${parts[n][1]}</h2>`;
     return `<section class="study"><h2>${tr(item.question)}</h2><p>${tr(item.lead)}</p>

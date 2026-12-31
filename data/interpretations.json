@@ -370,6 +370,15 @@
         }
       ],
       "word": {
+        "id": "lost-word",
+        "title": {
+          "en": "The word “lost”",
+          "pt": "A palavra “perdido”"
+        },
+        "link": {
+          "en": "See the Greek word for “lost”",
+          "pt": "Veja a palavra grega para “perdido”"
+        },
         "text": [
           {
             "en": "Luke uses one verb, ἀπόλλυμι (apóllymi), for the sheep, the coin and the younger son (15:4, 8, 24). It can mean to lose, to perish or to destroy. In 15:17 the son uses it of himself: he is perishing with hunger.",
@@ -2235,6 +2244,1678 @@
           "title": {
             "en": "Do the ninety-nine not need to repent, or do they only think so?",
             "pt": "Os noventa e nove não precisam se arrepender, ou só acham que não?"
+          }
+        }
+      ],
+      "summary": {
+        "en": "four disputes over forgiveness, the lost coin and the elder son, from Tertullian to today",
+        "pt": "quatro debates sobre o perdão, a moeda perdida e o filho mais velho, de Tertuliano até hoje"
+      },
+      "compareTitle": {
+        "en": "Four losses side by side",
+        "pt": "Quatro perdas lado a lado"
+      }
+    },
+    {
+      "refs": [
+        "matt.4.1",
+        "deut.34.1"
+      ],
+      "name": {
+        "en": "The temptation in the desert",
+        "pt": "A tentação no deserto"
+      },
+      "summary": {
+        "en": "four disputes over the title Son of God, the word that gives life, Psalm 91 and the mountain, from Irenaeus to today",
+        "pt": "quatro debates sobre o título Filho de Deus, a palavra que dá vida, o Salmo 91 e o monte, de Irineu até hoje"
+      },
+      "question": {
+        "en": "What was the devil really asking of Jesus?",
+        "pt": "O que o diabo queria de Jesus?"
+      },
+      "lead": {
+        "en": "This is a study guide to the temptation of Jesus in the desert, as Matthew tells it. You do not need any background to follow it. It tells the story first, then takes up four questions readers have argued over, with voices from the 2nd century to today. Each question begins with what is at stake and the words you will need.",
+        "pt": "Este é um guia de estudo da tentação de Jesus no deserto, como Mateus a conta. Você não precisa de nenhum conhecimento prévio para acompanhar. Ele primeiro conta a história e depois trata de quatro perguntas que os leitores discutem, com vozes do século II até hoje. Cada pergunta começa explicando o que está em jogo e as palavras de que você vai precisar."
+      },
+      "story": [
+        {
+          "en": "Jesus has just been baptized in the Jordan. A voice from heaven says, “This is my beloved Son” (3:17). The next thing Matthew tells is that the Spirit leads him into the desert to be tempted by the devil.",
+          "pt": "Jesus acaba de ser batizado no Jordão. Uma voz do céu diz: “Este é o meu Filho amado” (3,17). A próxima coisa que Mateus conta é que o Espírito o leva ao deserto para ser tentado pelo diabo."
+        },
+        {
+          "en": "He fasts for forty days and nights and is hungry. The tempter comes and says, “If you are the Son of God, tell these stones to become bread.” Jesus answers that no one lives by bread alone, but by every word that comes from the mouth of God (4:2–4).",
+          "pt": "Ele jejua quarenta dias e quarenta noites e sente fome. O tentador chega e diz: “Se tu és o Filho de Deus, dize que estas pedras se tornem pães.” Jesus responde que o ser humano não vive só de pão, mas de toda palavra que sai da boca de Deus (4,2–4)."
+        },
+        {
+          "en": "The devil takes him to the top of the Temple in Jerusalem and tells him to jump. This time he quotes the Bible too: a psalm promises that angels will catch him. Jesus answers, “You shall not tempt the Lord your God” (4:5–7).",
+          "pt": "O diabo o leva ao alto do Templo, em Jerusalém, e manda que ele pule. Desta vez também cita a Bíblia: um salmo promete que os anjos vão segurá-lo. Jesus responde: “Não tentarás o Senhor teu Deus” (4,5–7)."
+        },
+        {
+          "en": "Last, from a very high mountain, the devil shows him all the kingdoms of the world. “I will give you all this if you bow down and worship me.” Jesus sends him away, and angels come to serve him (4:8–11).",
+          "pt": "Por fim, de um monte muito alto, o diabo lhe mostra todos os reinos do mundo. “Tudo isto te darei se, prostrado, me adorares.” Jesus o manda embora, e anjos vêm servi-lo (4,8–11)."
+        },
+        {
+          "en": "Luke tells the same story with the last two scenes in the opposite order, ending at the Temple (Luke 4:1–13).",
+          "pt": "Lucas conta a mesma história com as duas últimas cenas na ordem inversa e termina no Templo (Lucas 4,1–13)."
+        }
+      ],
+      "world": [
+        {
+          "en": "Israel also spent time in the desert: forty years between leaving Egypt and reaching the promised land. They went hungry, complained and doubted God. All three of Jesus’s answers come from Deuteronomy, the book where Moses looks back on those years.",
+          "pt": "Israel também passou pelo deserto: quarenta anos entre a saída do Egito e a chegada à terra prometida. O povo teve fome, reclamou e duvidou de Deus. As três respostas de Jesus vêm do Deuteronômio, o livro em que Moisés relembra esses anos.",
+          "sources": [
+            {
+              "url": "https://www.workingpreacher.org/commentaries/revised-common-lectionary/first-sunday-in-lent/commentary-on-matthew-41-11-4",
+              "title": {
+                "en": "Judith Jones on Matthew 4:1–11",
+                "pt": "Judith Jones sobre Mateus 4,1–11"
+              }
+            }
+          ]
+        },
+        {
+          "en": "Deuteronomy already joins the desert to being a son. After recalling the hunger and the manna, Moses says that God disciplined Israel as a man disciplines his son (8:2–5). Israel is the son there.",
+          "pt": "O Deuteronômio já junta o deserto e a ideia de filho. Depois de lembrar a fome e o maná, Moisés diz que Deus corrigiu Israel como um homem corrige o filho (8,2–5). Ali, o filho é Israel.",
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Deuteronomy.8.2-5",
+              "title": {
+                "en": "Deuteronomy 8:2–5",
+                "pt": "Deuteronômio 8,2–5"
+              }
+            }
+          ]
+        },
+        {
+          "en": "Moses himself went forty days without bread on a mountain (Deuteronomy 9:9). At the end of his life he climbed Mount Nebo, opposite Jericho. God showed him the whole land and told him he would not enter it (34:1–5).",
+          "pt": "O próprio Moisés passou quarenta dias sem pão em um monte (Deuteronômio 9,9). No fim da vida, subiu ao monte Nebo, em frente a Jericó. Deus lhe mostrou a terra inteira e disse que ele não entraria nela (34,1–5).",
+          "sources": [
+            {
+              "url": "https://www.sefaria.org/Deuteronomy.34.1-5",
+              "title": {
+                "en": "Deuteronomy 34:1–5",
+                "pt": "Deuteronômio 34,1–5"
+              }
+            }
+          ]
+        },
+        {
+          "en": "Matthew does not name the mountain of the temptation. A later tradition places it at Jebel Quruntul, beside Jericho.",
+          "pt": "Mateus não diz o nome do monte da tentação. Uma tradição posterior o identifica com o Jebel Quruntul, ao lado de Jericó.",
+          "sources": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mount_of_Temptation",
+              "title": {
+                "en": "Mount of Temptation · Wikipedia",
+                "pt": "Monte da Tentação · Wikipedia"
+              }
+            }
+          ]
+        }
+      ],
+      "compareTitle": {
+        "en": "Three temptations and Mount Nebo",
+        "pt": "Três tentações e o monte Nebo"
+      },
+      "compare": {
+        "en": "Read down each column to see how a scene looks back to Israel’s story. The last column is not a temptation. It is the scene of Moses on Mount Nebo, placed here so you can judge the comparison in question 4.",
+        "pt": "Leia cada coluna de cima para baixo e veja como a cena remete à história de Israel. A última coluna não é uma tentação. É a cena de Moisés no monte Nebo, posta aqui para você avaliar a comparação da pergunta 4."
+      },
+      "rows": [
+        {
+          "en": "Where",
+          "pt": "Onde"
+        },
+        {
+          "en": "What is said",
+          "pt": "O que é dito"
+        },
+        {
+          "en": "What happens",
+          "pt": "O que acontece"
+        },
+        {
+          "en": "In Deuteronomy",
+          "pt": "No Deuteronômio"
+        }
+      ],
+      "groups": [
+        {
+          "title": {
+            "en": "Bread and proof",
+            "pt": "Pão e prova"
+          },
+          "columns": [
+            {
+              "name": {
+                "en": "The stones",
+                "pt": "As pedras"
+              },
+              "verses": "4:3–4",
+              "cells": [
+                {
+                  "en": "The desert",
+                  "pt": "O deserto"
+                },
+                {
+                  "en": "Turn these stones into bread",
+                  "pt": "Transforme estas pedras em pães"
+                },
+                {
+                  "en": "Jesus stays hungry and trusts what God says",
+                  "pt": "Jesus continua com fome e confia no que Deus diz"
+                },
+                {
+                  "en": "8:3. Israel is hungry and receives manna",
+                  "pt": "8,3. Israel tem fome e recebe o maná"
+                }
+              ]
+            },
+            {
+              "name": {
+                "en": "The Temple",
+                "pt": "O Templo"
+              },
+              "verses": "4:5–7",
+              "cells": [
+                {
+                  "en": "The top of the Temple",
+                  "pt": "O alto do Templo"
+                },
+                {
+                  "en": "Jump, and the angels will catch you",
+                  "pt": "Pule, e os anjos vão segurar você"
+                },
+                {
+                  "en": "Jesus refuses to put God to the test",
+                  "pt": "Jesus se recusa a pôr Deus à prova"
+                },
+                {
+                  "en": "6:16. At Massah, Israel demands proof that God is with them",
+                  "pt": "6,16. Em Massá, Israel exige prova de que Deus está com ele"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The view from the mountain",
+            "pt": "A vista do monte"
+          },
+          "columns": [
+            {
+              "name": {
+                "en": "The kingdoms",
+                "pt": "Os reinos"
+              },
+              "verses": "4:8–10",
+              "cells": [
+                {
+                  "en": "A very high mountain, not named",
+                  "pt": "Um monte muito alto, sem nome"
+                },
+                {
+                  "en": "The devil: I will give you all this",
+                  "pt": "O diabo: tudo isto te darei"
+                },
+                {
+                  "en": "Jesus refuses to worship him",
+                  "pt": "Jesus se recusa a adorá-lo"
+                },
+                {
+                  "en": "6:13. Worship God alone, once in the land",
+                  "pt": "6,13. Servir só a Deus, já dentro da terra"
+                }
+              ]
+            },
+            {
+              "name": {
+                "en": "Moses in Deuteronomy",
+                "pt": "Moisés no Deuteronômio"
+              },
+              "verses": "34:1–5",
+              "cells": [
+                {
+                  "en": "Mount Nebo, opposite Jericho",
+                  "pt": "O monte Nebo, em frente a Jericó"
+                },
+                {
+                  "en": "God: this is the land I swore to give. You shall not cross over",
+                  "pt": "Deus: esta é a terra que jurei dar. Não passarás ali"
+                },
+                {
+                  "en": "Moses sees the land and dies outside it",
+                  "pt": "Moisés vê a terra e morre fora dela"
+                },
+                {
+                  "en": "34:4. The land is for the descendants of Abraham, Isaac and Jacob",
+                  "pt": "34,4. A terra é para os descendentes de Abraão, Isaque e Jacó"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "word": {
+        "id": "spoken-word",
+        "title": {
+          "en": "The word from God’s mouth",
+          "pt": "A palavra que sai da boca de Deus"
+        },
+        "link": {
+          "en": "See the Greek word for “word”",
+          "pt": "Veja a palavra grega para “palavra”"
+        },
+        "text": [
+          {
+            "en": "In 4:4 Matthew writes ῥῆμα (rhēma, say RAY-ma), “every rhēma that goes out through the mouth of God.” The noun belongs to the same family as a Greek verb for saying. It often means something said aloud, and in some places a matter or thing.",
+            "pt": "Em 4,4 Mateus escreve ῥῆμα (rhēma, diga “rêma”): “todo rhēma que sai pela boca de Deus”. O substantivo é da mesma família de um verbo grego que significa dizer. Muitas vezes indica algo dito em voz alta e, em alguns lugares, um assunto ou uma coisa."
+          },
+          {
+            "en": "The better-known word is λόγος (logos). The two overlap. In Matthew 8:8 and 8:16 it is a spoken logos that heals. So the word rhēma alone does not settle the meaning. The rest of the sentence, “from the mouth of God,” points to speech.",
+            "pt": "A palavra mais conhecida é λόγος (logos). O sentido das duas se cruza. Em Mateus 8,8 e 8,16 é um logos falado que cura. Por isso, a palavra rhēma sozinha não resolve a questão. O resto da frase, “da boca de Deus”, é que aponta para a fala."
+          },
+          {
+            "en": "Jesus is quoting Deuteronomy 8:3 as it stood in Greek. The Hebrew has no noun for “word” there. It says that people live on everything that comes out of the mouth of the LORD. The Greek translators supplied rhēma. They used it again when Moses dies on Nebo “by the word of the Lord” (34:5).",
+            "pt": "Jesus cita Deuteronômio 8,3 como estava em grego. O hebraico não tem ali um substantivo para “palavra”. Diz que o ser humano vive de tudo o que sai da boca do SENHOR. Os tradutores gregos acrescentaram rhēma. Usaram o mesmo termo quando Moisés morre no Nebo “pela palavra do Senhor” (34,5)."
+          },
+          {
+            "en": "Luke’s version of this answer stops at “bread alone” in the oldest copies (Luke 4:4). The line about God’s word is a feature of Matthew.",
+            "pt": "Nas cópias mais antigas, a resposta em Lucas para em “só de pão” (Lucas 4,4). A frase sobre a palavra de Deus é própria de Mateus."
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://biblehub.com/greek/4487.htm",
+            "title": {
+              "en": "ῥῆμα · Thayer’s lexicon",
+              "pt": "ῥῆμα · léxico de Thayer"
+            }
+          },
+          {
+            "url": "https://biblehub.com/greek/3056.htm",
+            "title": {
+              "en": "λόγος · Thayer’s lexicon",
+              "pt": "λόγος · léxico de Thayer"
+            }
+          },
+          {
+            "url": "https://biblehub.com/sepd/deuteronomy/8.htm",
+            "title": {
+              "en": "Deuteronomy 8 in Greek",
+              "pt": "Deuteronômio 8 em grego"
+            }
+          },
+          {
+            "url": "https://biblehub.com/sepd/deuteronomy/34.htm",
+            "title": {
+              "en": "Deuteronomy 34 in Greek",
+              "pt": "Deuteronômio 34 em grego"
+            }
+          },
+          {
+            "url": "https://github.com/morphgnt/sblgnt",
+            "title": {
+              "en": "SBL Greek New Testament · MorphGNT",
+              "pt": "SBL Greek New Testament · MorphGNT"
+            }
+          }
+        ]
+      },
+      "debate": [
+        {
+          "question": {
+            "en": "Did the devil know who Jesus was?",
+            "pt": "O diabo sabia quem Jesus era?"
+          },
+          "intro": [
+            {
+              "en": "God has just called Jesus his Son. The devil’s first words are “If you are the Son of God.” The “if” can sound like doubt, like a dare, or like “since you are.”",
+              "pt": "Deus acaba de chamar Jesus de Filho. As primeiras palavras do diabo são “Se tu és o Filho de Deus”. Esse “se” pode soar como dúvida, como provocação ou como “já que és”."
+            },
+            {
+              "en": "The answer changes the scene. If the devil does not know, he is trying to find out. If he does know, he wants Jesus to act on that title in the wrong way.",
+              "pt": "A resposta muda a cena. Se o diabo não sabe, ele está tentando descobrir. Se sabe, quer que Jesus use esse título do jeito errado."
+            }
+          ],
+          "terms": [
+            {
+              "term": {
+                "en": "Tempt",
+                "pt": "Tentar"
+              },
+              "meaning": {
+                "en": "The Greek verb covers both luring someone into wrong and putting someone to the test.",
+                "pt": "O verbo grego serve tanto para atrair alguém ao erro quanto para pôr alguém à prova."
+              }
+            },
+            {
+              "term": {
+                "en": "Messiah",
+                "pt": "Messias"
+              },
+              "meaning": {
+                "en": "“Anointed one,” the king many Jews hoped God would send. “Christ” is the same word in Greek.",
+                "pt": "“Ungido”, o rei que muitos judeus esperavam que Deus enviasse. “Cristo” é a mesma palavra em grego."
+              }
+            },
+            {
+              "term": {
+                "en": "Son of God",
+                "pt": "Filho de Deus"
+              },
+              "meaning": {
+                "en": "In the Hebrew Bible it can describe Israel or its king. Christians came to use it for who Jesus is in himself.",
+                "pt": "Na Bíblia hebraica, pode falar de Israel ou do seu rei. Os cristãos passaram a usá-lo para dizer quem Jesus é em si mesmo."
+              }
+            }
+          ],
+          "read": [
+            "matt.3.17",
+            "matt.4.3",
+            "deut.8.5",
+            "exod.4.22",
+            "matt.27.40"
+          ],
+          "turns": [
+            {
+              "who": {
+                "en": "Irenaeus of Lyon",
+                "pt": "Irineu de Lyon"
+              },
+              "when": {
+                "en": "About 180",
+                "pt": "Por volta de 180"
+              },
+              "claim": {
+                "en": "Jesus does not answer the “if.” He wins as a human being.",
+                "pt": "Jesus não responde ao “se”. Ele vence como ser humano."
+              },
+              "path": [
+                {
+                  "en": "In the garden, the enemy used food to make a man who was not hungry disobey.",
+                  "pt": "No jardim, o inimigo usou comida para fazer desobedecer um homem que não tinha fome."
+                },
+                {
+                  "en": "In the desert he tries food again, on a man who is hungry, and fails.",
+                  "pt": "No deserto ele tenta de novo com comida, agora com um homem faminto, e fracassa."
+                },
+                {
+                  "en": "Jesus passes over “if you are the Son of God” in silence. He answers with what the Law says about man.",
+                  "pt": "Jesus deixa passar em silêncio o “se és o Filho de Deus”. Responde com o que a Lei diz sobre o homem."
+                },
+                {
+                  "en": "A man had lost to the enemy, so a man had to defeat him.",
+                  "pt": "Um homem tinha perdido para o inimigo, então um homem precisava vencê-lo."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0103521.htm",
+                  "title": {
+                    "en": "Against Heresies V.21",
+                    "pt": "Contra as Heresias V,21"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Irenaeus was a bishop in what is now France. He wrote against teachers who said that the Creator and the Father of Jesus were two different gods. For him, it matters that Jesus wins with the Creator’s own Law.",
+                "pt": "Irineu era bispo onde hoje é a França. Escreveu contra mestres que diziam que o Criador e o Pai de Jesus eram dois deuses diferentes. Para ele, importa que Jesus vença com a Lei do próprio Criador.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/fathers/0103521.htm",
+                    "title": {
+                      "en": "Against Heresies V.21",
+                      "pt": "Contra as Heresias V,21"
+                    }
+                  },
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Irenaeus",
+                    "title": {
+                      "en": "Irenaeus · Wikipedia",
+                      "pt": "Irineu · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "John Chrysostom",
+                "pt": "João Crisóstomo"
+              },
+              "when": {
+                "en": "4th century",
+                "pt": "Século IV"
+              },
+              "claim": {
+                "en": "The devil was confused and wanted to find out.",
+                "pt": "O diabo estava confuso e queria descobrir."
+              },
+              "path": [
+                {
+                  "en": "He had heard the voice from heaven and what John the Baptist said about Jesus.",
+                  "pt": "Ele tinha ouvido a voz do céu e o que João Batista dizia de Jesus."
+                },
+                {
+                  "en": "Then he saw Jesus hungry. He could not believe this was a mere man, nor accept that he was the Son of God.",
+                  "pt": "Depois viu Jesus com fome. Não conseguia crer que fosse um simples homem, nem aceitar que fosse o Filho de Deus."
+                },
+                {
+                  "en": "So he speaks in an ambiguous way, hoping to draw out the truth.",
+                  "pt": "Por isso fala de modo ambíguo, para arrancar a verdade."
+                },
+                {
+                  "en": "Jesus does not show himself. The question was meant to argue him out of trust, not to lead anyone to believe.",
+                  "pt": "Jesus não se revela. A pergunta não vinha de quem queria crer. Queria abalar a confiança dele."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/200113.htm",
+                  "title": {
+                    "en": "Homily 13 on Matthew",
+                    "pt": "Homilia 13 sobre Mateus"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Chrysostom is preaching. He tells people who have been baptized not to be troubled if greater temptations come afterward, since the same thing happened to Jesus.",
+                "pt": "Crisóstomo está pregando. Ele diz aos batizados que não se assustem se vierem tentações maiores depois do batismo, já que foi assim com Jesus.",
+                "sources": [
+                  {
+                    "url": "https://www.newadvent.org/fathers/200113.htm",
+                    "title": {
+                      "en": "Homily 13 on Matthew",
+                      "pt": "Homilia 13 sobre Mateus"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Heinrich Meyer",
+                "pt": "Heinrich Meyer"
+              },
+              "when": {
+                "en": "19th century",
+                "pt": "Século XIX"
+              },
+              "claim": {
+                "en": "The devil knew. He was goading Jesus into proving it.",
+                "pt": "O diabo sabia. Ele provocava Jesus para que provasse."
+              },
+              "path": [
+                {
+                  "en": "The voice at the baptism had already settled who Jesus was, and the devil knew it.",
+                  "pt": "A voz no batismo já tinha dito quem Jesus era, e o diabo sabia."
+                },
+                {
+                  "en": "The “if” is a spur. It pushes Jesus to do something needless to prove himself.",
+                  "pt": "O “se” é um empurrão. Leva Jesus a fazer algo desnecessário para se provar."
+                },
+                {
+                  "en": "The Greek word order puts the weight on “Son”: if that is how you stand before God, act like it.",
+                  "pt": "A ordem das palavras em grego põe o peso em “Filho”: se é essa a sua relação com Deus, aja como tal."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/meyer/matthew/4.htm",
+                  "title": {
+                    "en": "Commentary on Matthew 4",
+                    "pt": "Comentário a Mateus 4"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "In Meyer’s day some scholars explained the scene as a dream, a vision or a visit from a priest in disguise. Meyer, a Lutheran pastor and Greek scholar, held that a commentator must first say what Matthew meant.",
+                "pt": "Na época de Meyer, alguns estudiosos explicavam a cena como sonho, visão ou visita de um sacerdote disfarçado. Meyer, pastor luterano e estudioso do grego, defendia que o comentarista deve primeiro dizer o que Mateus quis dizer.",
+                "sources": [
+                  {
+                    "url": "https://biblehub.com/commentaries/meyer/matthew/4.htm",
+                    "title": {
+                      "en": "Commentary on Matthew 4",
+                      "pt": "Comentário a Mateus 4"
+                    }
+                  },
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Heinrich_August_Wilhelm_Meyer",
+                    "title": {
+                      "en": "Heinrich Meyer · Wikipedia",
+                      "pt": "Heinrich Meyer · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Claude Montefiore",
+                "pt": "Claude Montefiore"
+              },
+              "when": {
+                "en": "1909",
+                "pt": "1909"
+              },
+              "claim": {
+                "en": "“Son of God” is a title of the Messiah, and the scene retells Israel’s story.",
+                "pt": "“Filho de Deus” é um título do Messias, e a cena reconta a história de Israel."
+              },
+              "path": [
+                {
+                  "en": "Here the title seems to mean the Messiah. He compares the Book of Wisdom, where mockers test a just man who is called God’s child (2:13–18).",
+                  "pt": "Aqui o título parece significar o Messias. Ele compara com o livro da Sabedoria, em que zombadores põem à prova um justo chamado filho de Deus (2,13–18)."
+                },
+                {
+                  "en": "The forty days and the fast come from the story of Moses.",
+                  "pt": "Os quarenta dias e o jejum vêm da história de Moisés."
+                },
+                {
+                  "en": "Deuteronomy 8:2–3 helped shape the scene. As Israel was tested in the desert, so was Jesus.",
+                  "pt": "Deuteronômio 8,2–3 ajudou a formar a cena. Como Israel foi posto à prova no deserto, Jesus também foi."
+                },
+                {
+                  "en": "In the older text it is God who tests. Here that role has passed to Satan.",
+                  "pt": "No texto mais antigo, quem prova é Deus. Aqui esse papel passou a Satanás."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://archive.org/details/bwb_C0-ABX-065_2",
+                  "title": {
+                    "en": "The Synoptic Gospels, vol. 2, p. 468",
+                    "pt": "The Synoptic Gospels, vol. 2, p. 468"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Christian writers often belittled Judaism, and many Jews avoided the Gospels. Montefiore, an English Jew, wrote a commentary mainly for Jewish readers, hoping for a fairer look from both sides.",
+                "pt": "Escritores cristãos muitas vezes desprezavam o judaísmo, e muitos judeus evitavam os Evangelhos. Montefiore, judeu inglês, escreveu um comentário sobretudo para leitores judeus e esperava um olhar mais justo dos dois lados.",
+                "sources": [
+                  {
+                    "url": "https://archive.org/details/isbn_9781314624830",
+                    "title": {
+                      "en": "The Synoptic Gospels, vol. 1, introduction §1",
+                      "pt": "The Synoptic Gospels, vol. 1, introdução §1"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "rest": {
+            "en": "Chrysostom hears a real question. Meyer hears a dare. Irenaeus looks at what Jesus leaves unsaid, and Montefiore at the older story behind the scene.",
+            "pt": "Crisóstomo ouve uma pergunta de verdade. Meyer ouve uma provocação. Irineu repara no que Jesus deixa sem dizer, e Montefiore na história mais antiga por trás da cena."
+          },
+          "ask": [
+            {
+              "en": "At the cross, people say, “If you are the Son of God, come down” (27:40). What does that echo suggest about the devil’s “if”?",
+              "pt": "Na cruz, dizem a Jesus: “Se és Filho de Deus, desce da cruz” (27,40). O que esse eco sugere sobre o “se” do diabo?"
+            },
+            {
+              "en": "Would turning stones into bread have been wrong in itself? What would have made it wrong here?",
+              "pt": "Transformar pedras em pão seria errado em si? O que tornaria isso errado aqui?"
+            }
+          ]
+        },
+        {
+          "question": {
+            "en": "Which word gives life?",
+            "pt": "Que palavra dá vida?"
+          },
+          "intro": [
+            {
+              "en": "Jesus is hungry and says that people live by every word from the mouth of God. Many readers take this as the Bible: food for the soul. The verse he quotes, though, is about manna, food for the body.",
+              "pt": "Jesus está com fome e diz que o ser humano vive de toda palavra que sai da boca de Deus. Muitos leitores entendem que é a Bíblia, alimento da alma. Só que o versículo citado fala do maná, comida para o corpo."
+            },
+            {
+              "en": "Then what is this “word”? It could be anything God orders, a command that creates food, or something God had just said to Jesus.",
+              "pt": "Então o que é essa “palavra”? Pode ser qualquer coisa que Deus ordena, uma ordem que cria alimento ou algo que Deus tinha acabado de dizer a Jesus."
+            }
+          ],
+          "terms": [
+            {
+              "term": {
+                "en": "Manna",
+                "pt": "Maná"
+              },
+              "meaning": {
+                "en": "The food Israel found on the ground each morning in the desert (Exodus 16).",
+                "pt": "A comida que Israel encontrava no chão toda manhã no deserto (Êxodo 16)."
+              }
+            },
+            {
+              "term": {
+                "en": "Rhēma",
+                "pt": "Rhēma"
+              },
+              "meaning": {
+                "en": "The Greek noun for “word” in this verse. It often means something said aloud.",
+                "pt": "O substantivo grego para “palavra” neste versículo. Muitas vezes indica algo dito em voz alta."
+              }
+            },
+            {
+              "term": {
+                "en": "Logos",
+                "pt": "Logos"
+              },
+              "meaning": {
+                "en": "Another Greek noun for “word.” It can be a saying, a message or an account, spoken or written.",
+                "pt": "Outro substantivo grego para “palavra”. Pode ser um dito, uma mensagem ou um relato, falado ou escrito."
+              }
+            }
+          ],
+          "read": [
+            "matt.4.4",
+            "deut.8.3",
+            "exod.16.15",
+            "matt.3.17",
+            "luke.4.4"
+          ],
+          "turns": [
+            {
+              "who": {
+                "en": "Albert Barnes",
+                "pt": "Albert Barnes"
+              },
+              "when": {
+                "en": "19th century",
+                "pt": "Século XIX"
+              },
+              "claim": {
+                "en": "Here “word” means anything God provides.",
+                "pt": "Aqui, “palavra” é qualquer coisa que Deus providencia."
+              },
+              "path": [
+                {
+                  "en": "In Deuteronomy, Moses is talking about manna, a food no one had seen before.",
+                  "pt": "Em Deuteronômio, Moisés fala do maná, uma comida que ninguém tinha visto."
+                },
+                {
+                  "en": "In Hebrew, “word” often means “thing,” and he takes it that way here.",
+                  "pt": "Em hebraico, “palavra” muitas vezes quer dizer “coisa”, e ele a entende assim aqui."
+                },
+                {
+                  "en": "So neither Moses nor Jesus is speaking of teaching that feeds the soul.",
+                  "pt": "Logo, nem Moisés nem Jesus falam de um ensino que alimenta a alma."
+                },
+                {
+                  "en": "God can keep a person alive by other means than bread. No miracle on demand is needed.",
+                  "pt": "Deus pode manter alguém vivo por outros meios além do pão. Não é preciso um milagre sob encomenda."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/barnes/matthew/4.htm",
+                  "title": {
+                    "en": "Notes on Matthew 4:4",
+                    "pt": "Notas sobre Mateus 4,4"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Barnes was a Presbyterian pastor in the United States and wrote notes on the whole New Testament. He sets aside the common habit of reading this verse as praise for the Bible.",
+                "pt": "Barnes era pastor presbiteriano nos Estados Unidos e escreveu notas sobre todo o Novo Testamento. Ele deixa de lado o costume de ler este versículo como elogio à Bíblia.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Albert_Barnes_(theologian)",
+                    "title": {
+                      "en": "Albert Barnes · Wikipedia",
+                      "pt": "Albert Barnes · Wikipedia"
+                    }
+                  },
+                  {
+                    "url": "https://biblehub.com/commentaries/barnes/matthew/4.htm",
+                    "title": {
+                      "en": "Notes on Matthew 4:4",
+                      "pt": "Notas sobre Mateus 4,4"
+                    }
+                  }
+                ]
+              },
+              "note": {
+                "en": "The Hebrew of Deuteronomy 8:3 says “everything that comes out,” with no noun for “word” or “thing.”",
+                "pt": "O hebraico de Deuteronômio 8,3 diz “tudo o que sai”, sem um substantivo para “palavra” ou “coisa”."
+              },
+              "word": true
+            },
+            {
+              "who": {
+                "en": "Heinrich Meyer",
+                "pt": "Heinrich Meyer"
+              },
+              "when": {
+                "en": "19th century",
+                "pt": "Século XIX"
+              },
+              "claim": {
+                "en": "It is a word in the full sense, one that God speaks.",
+                "pt": "É uma palavra no sentido próprio, dita por Deus."
+              },
+              "path": [
+                {
+                  "en": "Rhēma here does not mean “thing.”",
+                  "pt": "Rhēma aqui não significa “coisa”."
+                },
+                {
+                  "en": "The phrase “goes out through the mouth of God” requires something said.",
+                  "pt": "A expressão “sai pela boca de Deus” exige algo dito."
+                },
+                {
+                  "en": "It is each command God utters that keeps people alive, even without bread.",
+                  "pt": "É cada ordem que Deus pronuncia que mantém as pessoas vivas, mesmo sem pão."
+                },
+                {
+                  "en": "For Israel that command brought the manna.",
+                  "pt": "Para Israel, essa ordem trouxe o maná."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/meyer/matthew/4.htm",
+                  "title": {
+                    "en": "Commentary on Matthew 4",
+                    "pt": "Comentário a Mateus 4"
+                  }
+                }
+              ],
+              "word": true
+            },
+            {
+              "who": {
+                "en": "Claude Montefiore",
+                "pt": "Claude Montefiore"
+              },
+              "when": {
+                "en": "1909",
+                "pt": "1909"
+              },
+              "claim": {
+                "en": "God’s word makes things. It can feed a hungry man.",
+                "pt": "A palavra de Deus cria. Ela pode alimentar quem tem fome."
+              },
+              "path": [
+                {
+                  "en": "God can make what keeps a person alive by his creative word, as he did with the manna.",
+                  "pt": "Deus pode fazer, com sua palavra criadora, aquilo que mantém alguém vivo, como fez com o maná."
+                },
+                {
+                  "en": "Or, more simply, God will look after the needs of the one he has sent.",
+                  "pt": "Ou, de modo mais simples, Deus vai cuidar das necessidades de quem ele enviou."
+                },
+                {
+                  "en": "Either way, Jesus is speaking of his physical hunger.",
+                  "pt": "Nos dois casos, Jesus fala da sua fome física."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://archive.org/details/bwb_C0-ABX-065_2",
+                  "title": {
+                    "en": "The Synoptic Gospels, vol. 2, p. 468",
+                    "pt": "The Synoptic Gospels, vol. 2, p. 468"
+                  }
+                }
+              ]
+            },
+            {
+              "who": {
+                "en": "Rodrigo Silva",
+                "pt": "Rodrigo Silva"
+              },
+              "when": {
+                "en": "Clip posted in 2024",
+                "pt": "Trecho publicado em 2024"
+              },
+              "claim": {
+                "en": "It is what God had just said: “This is my beloved Son.”",
+                "pt": "É o que Deus tinha acabado de dizer: “Este é o meu Filho amado.”"
+              },
+              "path": [
+                {
+                  "en": "He separates two Greek words. Logos is a word given form, such as one in writing. Rhēma is a word pronounced aloud.",
+                  "pt": "Ele separa duas palavras gregas. Logos é a palavra formatada, como a escrita. Rhēma é a palavra pronunciada."
+                },
+                {
+                  "en": "Jesus says rhēma. So at this moment he is not pointing to the Bible but to something God spoke.",
+                  "pt": "Jesus diz rhēma. Então, nesse momento, ele não aponta para a Bíblia, mas para algo que Deus falou."
+                },
+                {
+                  "en": "Forty days earlier God had spoken: “This is my beloved Son.”",
+                  "pt": "Quarenta dias antes, Deus tinha falado: “Este é o meu Filho amado.”"
+                },
+                {
+                  "en": "By logic the devil had a point: a starving man in the desert does not look like God’s Son. Jesus still believes it, because the Father said so and the Father does not lie.",
+                  "pt": "Pela lógica, o diabo tinha razão: um homem faminto no deserto não parece o Filho de Deus. Jesus continua crendo, porque o Pai falou e o Pai não mente."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://ytscribe.com/v/xiAHPddo_T0",
+                  "title": {
+                    "en": "The temptation of Jesus in the desert, clip in Portuguese, automatic transcript",
+                    "pt": "A verdade sobre a tentação de Jesus no deserto, transcrição automática"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Silva is a Brazilian archaeologist and Adventist preacher. In a podcast conversation, he presents the temptation as an attack on who Jesus is, at a time when everything around him seems to deny it.",
+                "pt": "Silva é um arqueólogo brasileiro e pregador adventista. Em uma conversa de podcast, ele apresenta a tentação como um ataque a quem Jesus é, num momento em que tudo ao redor parece negar isso.",
+                "sources": [
+                  {
+                    "url": "https://ytscribe.com/v/xiAHPddo_T0",
+                    "title": {
+                      "en": "The temptation of Jesus in the desert, clip in Portuguese, automatic transcript",
+                      "pt": "A verdade sobre a tentação de Jesus no deserto, transcrição automática"
+                    }
+                  }
+                ]
+              },
+              "note": {
+                "en": "Matthew does place the voice (3:17) just before this scene. But rhēma was already in the Greek Deuteronomy, logos can also be spoken, and Jesus introduces the line with “it is written.” The link rests more on the order of the story than on the choice of noun.",
+                "pt": "Mateus de fato põe a voz (3,17) logo antes desta cena. Mas rhēma já estava no Deuteronômio em grego, logos também pode ser falado e Jesus abre a frase com “está escrito”. A ligação se apoia mais na ordem da história do que na escolha do substantivo."
+              },
+              "word": true
+            }
+          ],
+          "rest": {
+            "en": "Barnes hears provision, Meyer a spoken command, and Montefiore a word that creates. Silva ties it to one sentence, the one spoken at the Jordan. All four agree that Jesus trusts God instead of forcing an answer.",
+            "pt": "Barnes ouve sustento, Meyer uma ordem falada e Montefiore uma palavra que cria. Silva a liga a uma frase, a que foi dita no Jordão. Os quatro concordam que Jesus confia em Deus em vez de forçar uma resposta."
+          },
+          "ask": [
+            {
+              "en": "Read 3:17 and 4:3 one after the other. Does the devil seem to be answering the voice?",
+              "pt": "Leia 3,17 e 4,3 em seguida. O diabo parece estar respondendo à voz?"
+            },
+            {
+              "en": "If the verse is first about real food, can it still be about the Bible?",
+              "pt": "Se o versículo fala primeiro de comida de verdade, ele ainda pode falar da Bíblia?"
+            }
+          ]
+        },
+        {
+          "question": {
+            "en": "Does the devil quote the Bible correctly?",
+            "pt": "O diabo cita a Bíblia corretamente?"
+          },
+          "intro": [
+            {
+              "en": "At the Temple the devil says “it is written” and quotes Psalm 91:11–12. The words are real. But he leaves out a line: the angels will guard you “in all your ways.”",
+              "pt": "No Templo, o diabo diz “está escrito” e cita o Salmo 91,11–12. As palavras existem. Mas ele pula um trecho: os anjos vão guardar você “em todos os teus caminhos”."
+            },
+            {
+              "en": "Is that a trick, or only a shortened quotation? Behind it lies a larger question: how can someone use true words to say something false?",
+              "pt": "Isso é um truque ou só uma citação abreviada? Por trás há uma pergunta maior: como alguém pode usar palavras verdadeiras para dizer algo falso?"
+            }
+          ],
+          "terms": [
+            {
+              "term": {
+                "en": "Psalm 91",
+                "pt": "Salmo 91"
+              },
+              "meaning": {
+                "en": "A song of trust in God’s protection. In some old Bibles it is numbered 90.",
+                "pt": "Um cântico de confiança na proteção de Deus. Em algumas Bíblias antigas é o número 90."
+              }
+            },
+            {
+              "term": {
+                "en": "Talmud",
+                "pt": "Talmude"
+              },
+              "meaning": {
+                "en": "A large collection of Jewish teaching and debate, put together over several centuries after the time of Jesus.",
+                "pt": "Uma grande coleção de ensinos e debates judaicos, reunida ao longo de vários séculos depois do tempo de Jesus."
+              }
+            },
+            {
+              "term": {
+                "en": "Heretic",
+                "pt": "Herege"
+              },
+              "meaning": {
+                "en": "A Christian whose teaching other Christians reject as false. The word belongs to the side that condemns.",
+                "pt": "Um cristão cujo ensino outros cristãos rejeitam como falso. A palavra pertence ao lado que condena."
+              }
+            }
+          ],
+          "read": [
+            "ps.91.11",
+            "ps.91.13",
+            "matt.4.6",
+            "deut.6.16",
+            "exod.17.7"
+          ],
+          "turns": [
+            {
+              "who": {
+                "en": "The Talmud, on Psalm 91",
+                "pt": "O Talmude, sobre o Salmo 91"
+              },
+              "when": {
+                "en": "Compiled after the time of Jesus",
+                "pt": "Reunido depois do tempo de Jesus"
+              },
+              "claim": {
+                "en": "This psalm was a song against evil spirits.",
+                "pt": "Este salmo era um cântico contra espíritos maus."
+              },
+              "path": [
+                {
+                  "en": "The rabbis call it “the song of evil spirits.” Others call it “the song of plagues.”",
+                  "pt": "Os rabinos o chamam de “cântico dos espíritos maus”. Outros, de “cântico das pragas”."
+                },
+                {
+                  "en": "Rabbi Yehoshua ben Levi used to recite it at night for protection.",
+                  "pt": "O rabino Yehoshua ben Levi o recitava à noite para se proteger."
+                },
+                {
+                  "en": "The Talmud objects that one may not use words of Torah to heal. It answers that asking for protection is different.",
+                  "pt": "O Talmude objeta que não se deve usar palavras da Torá para curar. E responde que pedir proteção é diferente."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.sefaria.org/Shevuot.15b",
+                  "title": {
+                    "en": "Babylonian Talmud, Shevuot 15b",
+                    "pt": "Talmude Babilônico, Shevuot 15b"
+                  }
+                }
+              ],
+              "note": {
+                "en": "The rabbis are not discussing Matthew. If the psalm was already used this way in Jesus’s day, the devil is quoting a prayer against demons.",
+                "pt": "Os rabinos não estão falando de Mateus. Se o salmo já era usado assim no tempo de Jesus, o diabo está citando uma oração contra demônios."
+              }
+            },
+            {
+              "who": {
+                "en": "The Talmud, on Abraham and Satan",
+                "pt": "O Talmude, sobre Abraão e Satanás"
+              },
+              "when": {
+                "en": "Compiled after the time of Jesus",
+                "pt": "Reunido depois do tempo de Jesus"
+              },
+              "claim": {
+                "en": "Satan quoted Scripture to Abraham too.",
+                "pt": "Satanás também citou a Escritura para Abraão."
+              },
+              "path": [
+                {
+                  "en": "Abraham is on his way to offer Isaac. Satan meets him and speaks in lines from the Book of Job.",
+                  "pt": "Abraão está a caminho de oferecer Isaque. Satanás o encontra e fala com frases do livro de Jó."
+                },
+                {
+                  "en": "Abraham answers each one with another line of Scripture.",
+                  "pt": "Abraão responde a cada uma com outra frase da Escritura."
+                },
+                {
+                  "en": "Then Satan tells him something true: a sheep will be offered, not Isaac.",
+                  "pt": "Então Satanás lhe diz algo verdadeiro: um cordeiro será oferecido, não Isaque."
+                },
+                {
+                  "en": "Abraham does not listen. A liar is not believed even when he tells the truth.",
+                  "pt": "Abraão não dá ouvidos. Ninguém acredita em um mentiroso, mesmo quando ele diz a verdade."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.sefaria.org/Sanhedrin.89b",
+                  "title": {
+                    "en": "Babylonian Talmud, Sanhedrin 89b",
+                    "pt": "Talmude Babilônico, Sanhedrin 89b"
+                  }
+                }
+              ],
+              "note": {
+                "en": "This is another story, told by rabbis for their own reasons. It shows that a duel of verses with Satan was not an idea found only in the Gospels.",
+                "pt": "Esta é outra história, contada por rabinos com seus próprios motivos. Ela mostra que um duelo de versículos com Satanás não é uma ideia só dos Evangelhos."
+              }
+            },
+            {
+              "who": {
+                "en": "Jerome",
+                "pt": "Jerônimo"
+              },
+              "when": {
+                "en": "4th–5th centuries",
+                "pt": "Séculos IV–V"
+              },
+              "claim": {
+                "en": "The psalm is about a holy person, not about Christ.",
+                "pt": "O salmo fala de uma pessoa santa, não de Cristo."
+              },
+              "path": [
+                {
+                  "en": "The promise is made to someone who trusts God.",
+                  "pt": "A promessa é feita a alguém que confia em Deus."
+                },
+                {
+                  "en": "The devil applies it to the Son of God, so he interprets it badly.",
+                  "pt": "O diabo a aplica ao Filho de Deus, então a interpreta mal."
+                },
+                {
+                  "en": "Jesus breaks the false arrows of Scripture with the true shield of Scripture.",
+                  "pt": "Jesus quebra as flechas falsas da Escritura com o escudo verdadeiro da Escritura."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.ccel.org/ccel/aquinas/catena1.ii.iv.html",
+                  "title": {
+                    "en": "Catena Aurea on Matthew 4",
+                    "pt": "Catena Aurea sobre Mateus 4"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Jerome translated the Bible into Latin and wrote commentaries on much of it. Saying whom a psalm speaks about was part of his daily work.",
+                "pt": "Jerônimo traduziu a Bíblia para o latim e comentou boa parte dela. Dizer de quem um salmo fala fazia parte do seu trabalho diário.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Jerome",
+                    "title": {
+                      "en": "Jerome · Wikipedia",
+                      "pt": "Jerônimo · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "An unnamed author, once taken for Chrysostom",
+                "pt": "Um autor anônimo, antes confundido com Crisóstomo"
+              },
+              "claim": {
+                "en": "The devil stopped one line too soon.",
+                "pt": "O diabo parou uma linha antes."
+              },
+              "path": [
+                {
+                  "en": "The devil has read that angels will carry the Son of God.",
+                  "pt": "O diabo leu que os anjos vão carregar o Filho de Deus."
+                },
+                {
+                  "en": "Has he not read what comes next? “You will tread on the lion and the snake” (Psalm 91:13).",
+                  "pt": "Não leu o que vem depois? “Tu pisarás sobre o leão e a cobra” (Salmo 91,13)."
+                },
+                {
+                  "en": "He quotes the line that suits him and hides the one that speaks of his defeat.",
+                  "pt": "Ele cita a linha que lhe serve e esconde a que fala da sua derrota."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.ccel.org/ccel/aquinas/catena1.ii.iv.html",
+                  "title": {
+                    "en": "Catena Aurea on Matthew 4",
+                    "pt": "Catena Aurea sobre Mateus 4"
+                  }
+                }
+              ]
+            },
+            {
+              "who": {
+                "en": "Vincent of Lérins",
+                "pt": "Vicente de Lérins"
+              },
+              "when": {
+                "en": "About 434",
+                "pt": "Por volta de 434"
+              },
+              "claim": {
+                "en": "Anyone can say “it is written.” Quoting is not enough.",
+                "pt": "Qualquer um pode dizer “está escrito”. Citar não basta."
+              },
+              "path": [
+                {
+                  "en": "If the devil quoted Scripture to Jesus himself, he will do it to ordinary people.",
+                  "pt": "Se o diabo citou a Escritura para o próprio Jesus, fará isso com pessoas comuns."
+                },
+                {
+                  "en": "False teachers also say “it is written,” and bring a thousand passages.",
+                  "pt": "Falsos mestres também dizem “está escrito” e trazem mil passagens."
+                },
+                {
+                  "en": "To jump from the Temple is, for him, to leave the teaching of the Church.",
+                  "pt": "Pular do Templo é, para ele, abandonar o ensino da Igreja."
+                },
+                {
+                  "en": "So Scripture must be read with what the whole Church has held since ancient times.",
+                  "pt": "Por isso, a Escritura deve ser lida com aquilo que a Igreja inteira sustenta desde os tempos antigos."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/3506.htm",
+                  "title": {
+                    "en": "Commonitory, chapters 26–27",
+                    "pt": "Comonitório, capítulos 26–27"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Vincent was a monk on an island off southern Gaul. He wrote about three years after a council at Ephesus had condemned Nestorius, a bishop who also argued from the Bible. He wanted a rule for telling true teaching from false.",
+                "pt": "Vicente era monge em uma ilha ao sul da Gália. Escreveu cerca de três anos depois que um concílio em Éfeso condenou Nestório, um bispo que também argumentava com a Bíblia. Queria uma regra para distinguir o ensino verdadeiro do falso.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Vincent_of_L%C3%A9rins",
+                    "title": {
+                      "en": "Vincent of Lérins · Wikipedia",
+                      "pt": "Vicente de Lérins · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "who": {
+                "en": "Matthew Poole",
+                "pt": "Matthew Poole"
+              },
+              "when": {
+                "en": "17th century",
+                "pt": "Século XVII"
+              },
+              "claim": {
+                "en": "The missing words change the promise.",
+                "pt": "As palavras que faltam mudam a promessa."
+              },
+              "path": [
+                {
+                  "en": "The devil leaves out “in all your ways.”",
+                  "pt": "O diabo omite “em todos os teus caminhos”."
+                },
+                {
+                  "en": "Throwing himself down was not one of Jesus’s ways. God had not called him to do it, and there were stairs.",
+                  "pt": "Jogar-se dali não era um dos caminhos de Jesus. Deus não o tinha chamado a isso, e havia escadas."
+                },
+                {
+                  "en": "God never promised angels to people who walk into danger for no reason.",
+                  "pt": "Deus nunca prometeu anjos a quem se mete em perigo sem motivo."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/poole/matthew/4.htm",
+                  "title": {
+                    "en": "Commentary on Matthew 4:6",
+                    "pt": "Comentário a Mateus 4,6"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Poole was an English Presbyterian who gave up his parish in 1662 when the law imposed the official prayer book. He warns that no bait is more dangerous to believers than Scripture badly applied.",
+                "pt": "Poole era um presbiteriano inglês que deixou sua paróquia em 1662, quando a lei impôs o livro oficial de orações. Ele alerta que nenhuma isca é mais perigosa para os fiéis do que a Escritura mal aplicada.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Matthew_Poole",
+                    "title": {
+                      "en": "Matthew Poole · Wikipedia",
+                      "pt": "Matthew Poole · Wikipedia"
+                    }
+                  },
+                  {
+                    "url": "https://biblehub.com/commentaries/matthew/4-6.htm",
+                    "title": {
+                      "en": "Commentaries on Matthew 4:6",
+                      "pt": "Comentários a Mateus 4,6"
+                    }
+                  }
+                ]
+              },
+              "note": {
+                "en": "The Pulpit Commentary traces this argument back to Bernard of Clairvaux and finds it strained.",
+                "pt": "O Pulpit Commentary atribui esse argumento já a Bernardo de Claraval e o considera forçado."
+              }
+            },
+            {
+              "who": {
+                "en": "Johann Albrecht Bengel",
+                "pt": "Johann Albrecht Bengel"
+              },
+              "when": {
+                "en": "18th century",
+                "pt": "Século XVIII"
+              },
+              "claim": {
+                "en": "The trick lies in the use, not in the missing words.",
+                "pt": "O truque está no uso, não nas palavras que faltam."
+              },
+              "path": [
+                {
+                  "en": "The quotation looks fitting at first sight.",
+                  "pt": "À primeira vista, a citação parece adequada."
+                },
+                {
+                  "en": "The fraud is more in applying it wrongly than in leaving something out.",
+                  "pt": "A fraude está mais em aplicá-la mal do que em omitir algo."
+                },
+                {
+                  "en": "Jesus does not dispute the text. He sets another text beside it, and Scripture explains Scripture.",
+                  "pt": "Jesus não discute o texto. Põe outro ao lado dele, e a Escritura explica a Escritura."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/bengel/matthew/4.htm",
+                  "title": {
+                    "en": "Gnomon · Matthew 4:6–7",
+                    "pt": "Gnomon · Mateus 4,6–7"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "Bengel was a Lutheran in Württemberg and part of Pietism, a renewal movement. He spent some twenty years on notes that point to the force of each word in the Greek.",
+                "pt": "Bengel era luterano em Württemberg e fazia parte do pietismo, um movimento de renovação. Dedicou cerca de vinte anos a notas sobre a força de cada palavra do grego.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/Johann_Albrecht_Bengel",
+                    "title": {
+                      "en": "Bengel · Wikipedia",
+                      "pt": "Bengel · Wikipedia"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "rest": {
+            "en": "Poole and the unnamed author look at what the devil left out. Jerome and Bengel look at how he applied the rest. Vincent asks who gets to decide, and answers that it is the Church as a whole.",
+            "pt": "Poole e o autor anônimo olham para o que o diabo deixou de fora. Jerônimo e Bengel olham para como ele aplicou o resto. Vicente pergunta quem decide e responde que é a Igreja como um todo."
+          },
+          "ask": [
+            {
+              "en": "Jesus does not mention the missing words. Does that help Bengel’s case?",
+              "pt": "Jesus não menciona as palavras omitidas. Isso ajuda o argumento de Bengel?"
+            },
+            {
+              "en": "Think of a verse you have seen used unfairly. What was wrong: the words, the omission or the use?",
+              "pt": "Pense em um versículo que você já viu usado de forma injusta. O que estava errado: as palavras, a omissão ou o uso?"
+            }
+          ]
+        },
+        {
+          "question": {
+            "en": "What was on offer on the mountain?",
+            "pt": "O que estava em oferta no monte?"
+          },
+          "intro": [
+            {
+              "en": "From a high mountain the devil shows Jesus the kingdoms of the world and says, “I will give you all this.” In Luke he adds that they were handed over to him (4:6). Were they his to give?",
+              "pt": "De um monte alto, o diabo mostra a Jesus os reinos do mundo e diz: “Tudo isto te darei.” Em Lucas, ele acrescenta que os reinos lhe foram entregues (4,6). Eram dele para dar?"
+            },
+            {
+              "en": "Another man in the Bible stood on a mountain and was shown a land. God told Moses he would see it but not enter. Some readers think the devil is staging that scene again, with a different ending.",
+              "pt": "Outro homem na Bíblia esteve em um monte e viu uma terra. Deus disse a Moisés que ele a veria, mas não entraria. Alguns leitores acham que o diabo monta de novo aquela cena, com outro final."
+            }
+          ],
+          "terms": [
+            {
+              "term": {
+                "en": "Mount Nebo",
+                "pt": "Monte Nebo"
+              },
+              "meaning": {
+                "en": "A mountain east of the Jordan, in today’s Jordan. Moses sees the promised land from it and dies there.",
+                "pt": "Um monte a leste do rio Jordão, na atual Jordânia. Dali Moisés vê a terra prometida, e ali ele morre."
+              }
+            },
+            {
+              "term": {
+                "en": "Worship",
+                "pt": "Adorar"
+              },
+              "meaning": {
+                "en": "The Greek verb means to bow down before someone, whether a king or God.",
+                "pt": "O verbo grego significa curvar-se diante de alguém, seja um rei ou Deus."
+              }
+            },
+            {
+              "term": {
+                "en": "Inquisition",
+                "pt": "Inquisição"
+              },
+              "meaning": {
+                "en": "Church courts that tried people accused of false belief.",
+                "pt": "Tribunais da Igreja que julgavam pessoas acusadas de ter uma fé falsa."
+              }
+            }
+          ],
+          "read": [
+            "matt.4.8",
+            "deut.34.1",
+            "deut.34.4",
+            "luke.4.6",
+            "matt.28.18"
+          ],
+          "turns": [
+            {
+              "who": {
+                "en": "Irenaeus of Lyon",
+                "pt": "Irineu de Lyon"
+              },
+              "when": {
+                "en": "About 180",
+                "pt": "Por volta de 180"
+              },
+              "claim": {
+                "en": "The devil offered what was not his.",
+                "pt": "O diabo ofereceu o que não era dele."
+              },
+              "path": [
+                {
+                  "en": "The devil says the kingdoms were handed over to him. Jesus calls him a liar from the beginning (John 8:44).",
+                  "pt": "O diabo diz que os reinos lhe foram entregues. Jesus o chama de mentiroso desde o princípio (João 8,44)."
+                },
+                {
+                  "en": "Scripture says God sets up kings: “By me kings reign” (Proverbs 8:15).",
+                  "pt": "A Escritura diz que é Deus quem estabelece os reis: “Por mim reinam os reis” (Provérbios 8,15)."
+                },
+                {
+                  "en": "Paul says the same about rulers (Romans 13:1).",
+                  "pt": "Paulo diz o mesmo sobre os governantes (Romanos 13,1)."
+                },
+                {
+                  "en": "So the promise was empty from the start.",
+                  "pt": "Então a promessa era vazia desde o começo."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.newadvent.org/fathers/0103522.htm",
+                  "title": {
+                    "en": "Against Heresies V.22",
+                    "pt": "Contra as Heresias V,22"
+                  }
+                },
+                {
+                  "url": "https://www.newadvent.org/fathers/0103524.htm",
+                  "title": {
+                    "en": "Against Heresies V.24",
+                    "pt": "Contra as Heresias V,24"
+                  }
+                }
+              ]
+            },
+            {
+              "who": {
+                "en": "Albert Barnes",
+                "pt": "Albert Barnes"
+              },
+              "when": {
+                "en": "19th century",
+                "pt": "Século XIX"
+              },
+              "claim": {
+                "en": "A real view, like the one Moses had.",
+                "pt": "Uma vista real, como a de Moisés."
+              },
+              "path": [
+                {
+                  "en": "No one knows which mountain it was. He guesses somewhere near Jerusalem.",
+                  "pt": "Ninguém sabe qual era o monte. Ele supõe que ficava perto de Jerusalém."
+                },
+                {
+                  "en": "From Nebo, Moses saw much of the land (Deuteronomy 34:1–3). So mountains with such a view existed.",
+                  "pt": "Do Nebo, Moisés viu boa parte da terra (Deuteronômio 34,1–3). Logo, existiam montes com uma vista assim."
+                },
+                {
+                  "en": "The “kingdoms” are probably those of Palestine and its surroundings. No miracle is needed.",
+                  "pt": "Os “reinos” são provavelmente os da Palestina e arredores. Não é preciso um milagre."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/barnes/matthew/4.htm",
+                  "title": {
+                    "en": "Notes on Matthew 4:8",
+                    "pt": "Notas sobre Mateus 4,8"
+                  }
+                }
+              ],
+              "note": {
+                "en": "Barnes uses Moses only to explain how far one could see. He does not say that the devil is copying that scene.",
+                "pt": "Barnes usa Moisés só para explicar até onde se podia ver. Ele não diz que o diabo está copiando aquela cena."
+              }
+            },
+            {
+              "who": {
+                "en": "Heinrich Meyer",
+                "pt": "Heinrich Meyer"
+              },
+              "when": {
+                "en": "19th century",
+                "pt": "Século XIX"
+              },
+              "claim": {
+                "en": "Do not look for this mountain on a map.",
+                "pt": "Não procure esse monte no mapa."
+              },
+              "path": [
+                {
+                  "en": "Others had suggested Nebo, the Mount of Olives, Tabor and Horeb.",
+                  "pt": "Outros tinham sugerido o Nebo, o monte das Oliveiras, o Tabor e o Horebe."
+                },
+                {
+                  "en": "Matthew means all the kingdoms of the world, far beyond Palestine. No ordinary mountain shows that.",
+                  "pt": "Mateus fala de todos os reinos do mundo, muito além da Palestina. Nenhum monte comum mostra isso."
+                },
+                {
+                  "en": "The scene is miraculous, so asking which mountain it was misses the point.",
+                  "pt": "A cena é milagrosa, então perguntar qual era o monte é perder o foco."
+                },
+                {
+                  "en": "Jesus will rule the world, but by obeying God. Meyer points to Matthew 28:18.",
+                  "pt": "Jesus vai governar o mundo, mas obedecendo a Deus. Meyer aponta para Mateus 28,18."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://biblehub.com/commentaries/meyer/matthew/4.htm",
+                  "title": {
+                    "en": "Commentary on Matthew 4",
+                    "pt": "Comentário a Mateus 4"
+                  }
+                }
+              ]
+            },
+            {
+              "who": {
+                "en": "Rodrigo Silva",
+                "pt": "Rodrigo Silva"
+              },
+              "when": {
+                "en": "Clip posted in 2024",
+                "pt": "Trecho publicado em 2024"
+              },
+              "claim": {
+                "en": "The devil offers Jesus what God refused Moses.",
+                "pt": "O diabo oferece a Jesus o que Deus negou a Moisés."
+              },
+              "path": [
+                {
+                  "en": "God took Moses up Mount Nebo and showed him the land. Moses died there without entering.",
+                  "pt": "Deus levou Moisés ao monte Nebo e lhe mostrou a terra. Moisés morreu ali sem entrar."
+                },
+                {
+                  "en": "The temptation takes place in the Judean desert. Its highest mountain stands by Jericho and faces Nebo across the valley.",
+                  "pt": "A tentação acontece no deserto da Judeia. O monte mais alto dali fica junto a Jericó e dá de frente para o Nebo, do outro lado do vale."
+                },
+                {
+                  "en": "So the devil sets up the scene of Moses again: a mountain, a view and a promise.",
+                  "pt": "O diabo, então, monta de novo a cena de Moisés: um monte, uma vista e uma promessa."
+                },
+                {
+                  "en": "His message is that he is kinder than God. God showed the land and withheld it. He shows it and will give it, if Jesus worships him.",
+                  "pt": "O recado é que ele é mais bondoso que Deus. Deus mostrou a terra e não a deu. Ele mostra e dá, se Jesus o adorar."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://ytscribe.com/v/xiAHPddo_T0",
+                  "title": {
+                    "en": "The temptation of Jesus in the desert, clip in Portuguese, automatic transcript",
+                    "pt": "A verdade sobre a tentação de Jesus no deserto, transcrição automática"
+                  }
+                }
+              ],
+              "note": {
+                "en": "Matthew does not name the mountain, so its position facing Nebo depends on where one places the scene. The wording is firmer ground. In Greek both passages use the verb “show” and the promise “I will give.” God is repeating his oath to Abraham, Isaac and Jacob. The devil says it to Jesus.",
+                "pt": "Mateus não diz o nome do monte, então a posição em frente ao Nebo depende de onde se situa a cena. As palavras são um apoio mais firme. Em grego, as duas passagens usam o verbo “mostrar” e a promessa “darei”. Deus repete ali o juramento feito a Abraão, Isaque e Jacó. O diabo fala a Jesus."
+              }
+            },
+            {
+              "who": {
+                "en": "The Grand Inquisitor, in a novel by Dostoevsky",
+                "pt": "O Grande Inquisidor, em um romance de Dostoiévski"
+              },
+              "when": {
+                "en": "1880",
+                "pt": "1880"
+              },
+              "claim": {
+                "en": "Jesus should have said yes.",
+                "pt": "Jesus devia ter dito sim."
+              },
+              "path": [
+                {
+                  "en": "Jesus returns to earth in Seville. An old Inquisitor arrests him and goes over the three temptations.",
+                  "pt": "Jesus volta à terra, em Sevilha. Um velho inquisidor o prende e repassa as três tentações."
+                },
+                {
+                  "en": "People want bread, miracles and someone to obey. Freedom is too heavy for them.",
+                  "pt": "As pessoas querem pão, milagres e alguém a quem obedecer. A liberdade pesa demais para elas."
+                },
+                {
+                  "en": "With Caesar’s sword, Jesus could have given the whole world peace.",
+                  "pt": "Com a espada de César, Jesus poderia ter dado paz ao mundo inteiro."
+                },
+                {
+                  "en": "He refused, so the Inquisitor and his allies took the sword in his name.",
+                  "pt": "Ele recusou, então o inquisidor e seus aliados tomaram a espada em nome dele."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://en.wikisource.org/wiki/The_Brothers_Karamazov/Book_V/Chapter_5",
+                  "title": {
+                    "en": "The Brothers Karamazov, book V, chapter 5",
+                    "pt": "Os Irmãos Karamázov, livro V, capítulo 5"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "The story is told by Ivan, a character who struggles to accept God’s world, to his brother, a novice monk. It asks whether people would trade freedom for bread and order.",
+                "pt": "A história é contada por Ivan, um personagem que não consegue aceitar o mundo de Deus, ao irmão, que é noviço. Ela pergunta se as pessoas trocariam a liberdade por pão e ordem.",
+                "sources": [
+                  {
+                    "url": "https://en.wikipedia.org/wiki/The_Grand_Inquisitor",
+                    "title": {
+                      "en": "The Grand Inquisitor · Wikipedia",
+                      "pt": "O Grande Inquisidor · Wikipedia"
+                    }
+                  }
+                ]
+              },
+              "note": {
+                "en": "This is a character’s speech. It should not be taken as Dostoevsky’s own view.",
+                "pt": "Esta é a fala de um personagem. Não deve ser tomada como a opinião do próprio Dostoiévski."
+              }
+            },
+            {
+              "who": {
+                "en": "Benedict XVI",
+                "pt": "Bento XVI"
+              },
+              "when": {
+                "en": "2013",
+                "pt": "2013"
+              },
+              "claim": {
+                "en": "The offer was power, and power does not save the world.",
+                "pt": "A oferta era o poder, e o poder não salva o mundo."
+              },
+              "path": [
+                {
+                  "en": "The devil proposes the way of power. That is not God’s way.",
+                  "pt": "O diabo propõe o caminho do poder. Esse não é o caminho de Deus."
+                },
+                {
+                  "en": "What saves the world is the cross, humility and love.",
+                  "pt": "O que salva o mundo é a cruz, a humildade e o amor."
+                },
+                {
+                  "en": "All three temptations come down to one: using God for one’s own interests, glory and success.",
+                  "pt": "As três tentações se resumem a uma: usar Deus para os próprios interesses, a própria glória e o próprio sucesso."
+                }
+              ],
+              "sources": [
+                {
+                  "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2013/documents/hf_ben-xvi_aud_20130213.html",
+                  "title": {
+                    "en": "General audience, 13 February 2013",
+                    "pt": "Audiência geral, 13 de fevereiro de 2013"
+                  }
+                }
+              ],
+              "setting": {
+                "en": "It is Ash Wednesday, and Benedict has just announced that he will give up the papacy. He opens the audience by explaining that decision, then speaks about the temptations.",
+                "pt": "É Quarta-feira de Cinzas, e Bento acaba de anunciar que vai deixar o papado. Ele abre a audiência explicando essa decisão e depois fala das tentações.",
+                "sources": [
+                  {
+                    "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2013/documents/hf_ben-xvi_aud_20130213.html",
+                    "title": {
+                      "en": "General audience, 13 February 2013",
+                      "pt": "Audiência geral, 13 de fevereiro de 2013"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "rest": {
+            "en": "Irenaeus says the devil had nothing to give. Barnes and Meyer disagree over whether the view was an ordinary one. Silva hears the story of Moses in it. For Benedict, the danger is power itself, and the Inquisitor shows how reasonable that offer can sound.",
+            "pt": "Irineu diz que o diabo não tinha nada para dar. Barnes e Meyer discordam sobre se a vista era comum. Silva ouve ali a história de Moisés. Para Bento, o perigo é o próprio poder, e o Inquisidor mostra como essa oferta pode parecer razoável."
+          },
+          "ask": [
+            {
+              "en": "Read Deuteronomy 34:1–4 beside Matthew 4:8–9. Which similarities seem deliberate to you, and which could be chance?",
+              "pt": "Leia Deuteronômio 34,1–4 ao lado de Mateus 4,8–9. Quais semelhanças lhe parecem intencionais e quais podem ser acaso?"
+            },
+            {
+              "en": "Matthew ends on another mountain, where Jesus says that all power has been given to him (28:16–18). What changed between the two mountains?",
+              "pt": "Mateus termina em outro monte, onde Jesus diz que todo o poder lhe foi dado (28,16–18). O que mudou entre um monte e outro?"
+            }
+          ]
+        }
+      ],
+      "discussions": [
+        {
+          "url": "https://hermeneutics.stackexchange.com/questions/101851/is-the-devil-implicitly-questioning-jesus-identity-as-the-son-of-god-matthew",
+          "title": {
+            "en": "Is the devil questioning that Jesus is the Son of God?",
+            "pt": "O diabo está questionando que Jesus é o Filho de Deus?"
+          }
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/questions/17187/what-was-sinful-about-the-acts-that-jesus-was-tempted-to-perform",
+          "title": {
+            "en": "What was sinful about the acts Jesus was tempted to perform?",
+            "pt": "O que havia de errado nos atos que o diabo propôs a Jesus?"
+          }
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/questions/108913/if-the-vision-of-the-kingdoms-of-the-world-was-spiritual-why-did-the-devil-take",
+          "title": {
+            "en": "If the vision of the kingdoms was spiritual, why go to a high place?",
+            "pt": "Se a visão dos reinos era espiritual, por que ir a um lugar alto?"
           }
         }
       ]

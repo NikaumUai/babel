@@ -14,11 +14,15 @@ A case can also follow a debate through published works. [Luke 15:11](https://ba
 
 The order within a dispute follows the argument. It does not mean that each writer had read the one before. Direct replies are named as such: Tertullian revises his own earlier view and Ambrose answers the Novatians. The opponents of both men are known here only through their critics. Claims are our summaries, not quotations.
 
-The background comes from general reference works: the *Catholic Encyclopedia* of 1907–1912, which writes from a Catholic point of view, and Wikipedia. It places a reading in its time. Where the author does not state a motive, the link between the two is our inference. The bishop’s edict in *On Modesty* is often attributed to Callistus of Rome, but Tertullian does not name him.
+The background for Luke 15 comes from general reference works: the *Catholic Encyclopedia* of 1907–1912, which writes from a Catholic point of view, and Wikipedia. It places a reading in its time. Where the author does not state a motive, the link between the two is our inference. The bishop’s edict in *On Modesty* is often attributed to Callistus of Rome, but Tertullian does not name him.
 
 The page closes with links to related Biblical Hermeneutics questions. They invite readers to continue the discussion and are not used as sources.
 
 Every voice is a published one, and the page does not argue for a reading of its own. The numbered steps summarize the author. Our comments on them stand apart, labeled “Our note”. The introductions, definitions and summaries of each question are also ours. The link between the coin and the elder son comes from Nicholas Lunn, who credits Roland Meynet with the same observation, and from a sermon by Rodrigo Silva. Meynet was not consulted. The sermon was read in an automatic transcript of the video.
+
+[Matthew 4:1](https://babel.ac/holy/interpret/matt/4/1) is a second guide in the same form, about the temptation in the desert. It stands apart from the community discussion of [Matthew 4:4](https://babel.ac/holy/interpret/matt/4/4). Jerome and the unnamed Latin author were read in excerpts, through the English *Catena Aurea* of Thomas Aquinas. Meyer, Barnes, Poole and Bengel were read in the English texts on Bible Hub. Its background comes from Wikipedia and from what the authors say in the works cited. The two Talmud passages do not discuss Matthew, and the page says so. The Grand Inquisitor is a fictional speaker.
+
+Two readings there come from a podcast clip of Rodrigo Silva: that “every word” refers to the voice at the baptism, and that the devil restages Moses on Mount Nebo. The clip was read in an automatic transcript and the video was not available to us. The notes beside both readings state what the Greek text supports and what it leaves open. The Greek wording was compared with MorphGNT and with Swete’s Septuagint.
 
 The Greek of Matthew and John was checked in the [SBLGNT files](../research/editions/) here, and Luke in the same MorphGNT edition online.
 

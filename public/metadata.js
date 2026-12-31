@@ -286,7 +286,9 @@ function metadata(model) {
           ? item.question.en +
               " Read " +
               ref +
-              " and follow four disputes over forgiveness, the lost coin and the elder son, from Tertullian to today."
+              " and follow " +
+              item.summary.en +
+              "."
           : "Read " + ref + " and compare interpretations. " + item.answers[0].en,
       );
   }

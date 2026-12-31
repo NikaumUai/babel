@@ -155,6 +155,22 @@ const home =
         3,
       );
       await shot("two-sons");
+      await p.fill("#quote-search", lang === "pt" ? "Mateus 4,1" : "Matthew 4:1");
+      await p.locator("#found a").click();
+      await p.waitForFunction(
+        () => Site.path() === "/holy/interpret/matt/4/1",
+      );
+      await p.waitForSelector("#spoken-word");
+      assert.equal(await p.locator(".study table").count(), 2);
+      assert.equal(await p.locator(".dispute").count(), 4);
+      assert.equal(await p.locator(".turns > li").count(), 21);
+      assert.equal(await p.locator(".turns .setting").count(), 12);
+      assert.equal(await p.locator(".turns .note").count(), 8);
+      assert.equal(await p.locator('.cite a[href="#spoken-word"]').count(), 3);
+      assert.equal(await p.locator(".contents a").count(), 8);
+      for (const a of await p.locator(".contents a").all())
+        assert.equal(await p.locator(await a.getAttribute("href")).count(), 1);
+      await shot("desert");
       await p.fill(
         "#quote-search",
         lang === "pt" ? "no princípio" : "in the beginning God created",

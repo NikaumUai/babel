@@ -170,7 +170,7 @@ assert sum(not any(a<=x<=b for a,b in links[y]) for x,y in single)==25280
 assert len(db["authors"])==73
 assert len(db["mass-order"])==52
 assert {row['part'] for row in db["mass-order"]}=={1,2,3,4}
-assert len(db["interpretations"]["cases"])==6
+assert len(db["interpretations"]["cases"])==7
 def bilingual(value):
     if isinstance(value,dict):
         if "en" in value or "pt" in value:
