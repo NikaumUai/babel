@@ -2577,6 +2577,186 @@ nav a {
   padding: 6px;
   border-radius: 6px;
 }
+#reading:has(.study) {
+  display: block;
+}
+.study {
+  margin-top: 40px;
+}
+.study > p,
+.dispute {
+  max-width: 78ch;
+}
+#reading .study > h2:not(:first-child) {
+  margin: 48px 0 14px;
+}
+.study h3 {
+  font-size: 26px;
+  margin: 0 0 18px;
+}
+.study-groups {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 28px;
+}
+.study table {
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.study caption {
+  font: 450 24px/1.3 var(--serif);
+  text-align: left;
+  padding-bottom: 8px;
+}
+.study th,
+.study td,
+.study th:not(:first-child) {
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  min-width: 0;
+  padding: 10px 14px 10px 0;
+  line-height: 1.45;
+}
+.study tr {
+  border-bottom: 1px solid var(--hair);
+}
+.study thead small,
+.study tbody th {
+  color: var(--muted);
+}
+.study thead small {
+  display: block;
+  font-size: 13px;
+}
+.dispute + .dispute {
+  margin-top: 52px;
+}
+.turns {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.turns > li {
+  border-left: 2px solid var(--hair);
+  padding: 0 0 26px 22px;
+}
+#reading .voice {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+.voice strong {
+  color: var(--ink);
+  font-weight: 550;
+}
+.study h4 {
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 550;
+  margin: 26px 0 8px;
+}
+.contents {
+  border-block: 1px solid var(--hair);
+  display: grid;
+  gap: 8px 40px;
+  grid-template-columns: 1fr 2fr;
+  margin: 24px 0 0;
+  max-width: 78ch;
+  padding: 16px 0;
+}
+.contents ul {
+  list-style: none;
+  padding: 0;
+}
+.contents ol {
+  padding-left: 20px;
+}
+.contents ul,
+.contents ol {
+  margin: 0;
+}
+#reading .contents a {
+  color: var(--blue);
+  font-size: 15px;
+}
+.contents li {
+  padding: 4px 0;
+}
+.terms {
+  margin: 0;
+}
+.terms div {
+  border-top: 1px solid var(--hair);
+  display: grid;
+  gap: 0 20px;
+  grid-template-columns: 180px 1fr;
+  padding: 9px 0;
+}
+.terms dt {
+  font-weight: 550;
+}
+.terms dd {
+  margin: 0;
+}
+.review {
+  border-top: 1px solid var(--hair);
+}
+.discussions,
+.review ul {
+  margin: 0;
+  padding-left: 20px;
+}
+.study small {
+  color: var(--muted);
+  font-size: 13px;
+}
+.study .turns h4 {
+  font: 450 21px/1.35 var(--serif);
+  margin: 2px 0 4px;
+}
+.study [id] {
+  scroll-margin-top: 16px;
+}
+#reading .setting {
+  font-size: 16px;
+  line-height: 1.55;
+  margin: 8px 0 10px;
+}
+.setting b {
+  font-weight: 550;
+}
+.turns details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.turns summary {
+  color: var(--blue);
+  cursor: pointer;
+  font-size: 14px;
+}
+.turns details ol {
+  margin: 10px 0;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.turns details li + li {
+  margin-top: 6px;
+}
+#reading .cite {
+  font-size: 14px;
+}
+#reading .turns .note {
+  margin: 10px 0 0;
+  padding: 8px 12px;
+  background: var(--soft);
+  font-size: 14px;
+  line-height: 1.55;
+}
 #answers article {
   padding: 16px 0;
   border-top: 1px solid var(--hair);
@@ -2592,6 +2772,14 @@ nav a {
   }
   .exchange {
     padding: 18px 0;
+  }
+  .study-groups,
+  .contents,
+  .terms div {
+    display: block;
+  }
+  .study table + table {
+    margin-top: 32px;
   }
   .exchange > div + div {
     margin-top: 12px;

@@ -170,7 +170,31 @@ assert sum(not any(a<=x<=b for a,b in links[y]) for x,y in single)==25280
 assert len(db["authors"])==73
 assert len(db["mass-order"])==52
 assert {row['part'] for row in db["mass-order"]}=={1,2,3,4}
-assert len(db["interpretations"]["cases"])==5
+assert len(db["interpretations"]["cases"])==6
+def bilingual(value):
+    if isinstance(value,dict):
+        if "en" in value or "pt" in value:
+            assert value["en"].strip() and value["pt"].strip()
+        for child in value.values():
+            bilingual(child)
+    elif isinstance(value,list):
+        for child in value:
+            bilingual(child)
+for case in db["interpretations"]["cases"]:
+    bilingual(case)
+    if "thread" in case:
+        assert all(a["url"].startswith("https://") and a["license"].startswith("CC BY-SA") for a in case["answers"])
+        continue
+    assert all(len(c["cells"])==len(case["rows"]) for g in case["groups"] for c in g["columns"])
+    assert all(w["sources"] for w in case["world"]+[case["word"]])
+    for d in case["debate"]:
+        assert all(d[k] for k in ("intro","terms","read","turns","ask"))
+        for book,chapter,verse in (ref.split(".") for ref in d["read"]):
+            assert int(chapter) and int(verse) and book in {**db["books-ot"],**db["books-nt"]}
+    for turn in (t for d in case["debate"] for t in d["turns"]):
+        assert turn["path"] and turn["sources"]
+        assert "setting" not in turn or turn["setting"]["sources"]
+        assert all(s["url"].startswith("https://") and s["title"] for s in turn["sources"]+turn.get("setting",{}).get("sources",[]))
 assert len(references["ratings"])==51
 for i,r in references["ratings"].items():
     a,b,end,_=records[i]

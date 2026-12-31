@@ -270,7 +270,12 @@ function metadata(model) {
     if (item)
       return finish(
         ref + " · Text and interpretations",
-        "Read " + ref + " and compare interpretations. " + item.answers[0].en,
+        item.question
+          ? item.question.en +
+              " Read " +
+              ref +
+              " and follow four disputes over forgiveness, the lost coin and the elder son, from Tertullian to today."
+          : "Read " + ref + " and compare interpretations. " + item.answers[0].en,
       );
   }
   if (section !== "church") return;

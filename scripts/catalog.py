@@ -260,6 +260,10 @@ def catalog():
     add("## Interpretation")
     add("[Search, selection, votes and licenses](docs/RECEPTION.md#interpretation) · [Snapshot and adaptations](data/interpretations.json)")
     for case in read("data/interpretations.json")["cases"]:
+        if "thread" not in case:
+            cited={s["url"]+s["title"]["en"]:link(s["title"]["en"],s["url"]) for part in case["world"]+[case["word"]]+[p for d in case["debate"] for t in d["turns"] for p in (t.get("setting"),t) if p] for s in part["sources"]}|{s["url"]:link(s["title"]["en"],s["url"]) for s in case["discussions"]}
+            add(link(" · ".join(case["refs"]),"https://babel.ac/holy/interpret/"+case["refs"][0].replace(".","/"))+" · "+case["question"]["en"]+" · "+" · ".join(cited.values()))
+            continue
         add(link(" · ".join(case["refs"]),case["thread"])+" · "+" · ".join(link(a["name"],a["url"])+" ("+a["license"]+")" for a in case["answers"]))
     add("## Historical comparisons")
     add("[Comparison method](CONTRIBUTING.md#compare-historical-records) · [Bible origins, prayers and preaching](data/history-pairs.json) · [Institutional history](data/church-history.json) · [Mass responses](data/mass-comparisons.json) · [Book witnesses](data/book-evidence.json)")

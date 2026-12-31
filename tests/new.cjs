@@ -120,6 +120,41 @@ const home =
         state: "attached",
       });
       assert.equal(await p.locator("#answers article").count(), 2);
+      await p.fill("#quote-search", lang === "pt" ? "Lucas 15,11" : "Luke 15:11");
+      await p.locator("#found a").click();
+      await p.waitForFunction(
+        () => Site.path() === "/holy/interpret/luke/15/11",
+      );
+      await p.waitForSelector(".study");
+      assert.equal(await p.locator(".study table").count(), 2);
+      assert.equal(await p.locator(".dispute").count(), 4);
+      assert.equal(await p.locator(".turns > li").count(), 30);
+      assert.equal(await p.locator(".turns .setting").count(), 23);
+      assert.equal(await p.locator(".turns .note").count(), 8);
+      for (const a of await p.locator(".contents a").all())
+        assert.equal(await p.locator(await a.getAttribute("href")).count(), 1);
+      assert.equal(await p.locator(".contents a").count(), 8);
+      await p.locator('.contents a[href="#question-4"]').click();
+      await p.waitForFunction(() => {
+        const y = document.querySelector("#question-4").getBoundingClientRect().top;
+        return y >= 0 && y < 200;
+      });
+      const word = p.locator('.cite a[href="#lost-word"]');
+      assert.equal(await word.count(), 1);
+      await p.locator(".turns details").filter({ has: word }).locator("summary").click();
+      await word.click();
+      await p.waitForFunction(() => {
+        const y = document.querySelector("#lost-word").getBoundingClientRect().top;
+        return y >= 0 && y < 200;
+      });
+      assert.equal(await p.locator(".turns > li").count(), 30);
+      await p.locator(".turns summary").first().click();
+      assert(await p.locator(".turns .cite a").first().isVisible());
+      assert.equal(
+        await p.locator('#reading .discussions a[href*="stackexchange.com"]').count(),
+        3,
+      );
+      await shot("two-sons");
       await p.fill(
         "#quote-search",
         lang === "pt" ? "no princípio" : "in the beginning God created",
