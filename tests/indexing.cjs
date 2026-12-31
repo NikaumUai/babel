@@ -26,6 +26,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       ["/holy", "Gehenna"],
       ["/holy/bible", "How the Bible took shape"],
       ["/holy/translations/christ", "Christ"],
+      ["/holy/translations/hell/every-place", "Matthew 16:18"],
       ["/holy/books/catholic/dan", "Daniel"],
       ["/holy/authors/rom", "Paul"],
       ["/holy/books/dispute", "4Q196"],

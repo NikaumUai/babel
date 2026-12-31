@@ -38,6 +38,10 @@ const sections = {
     "Holy texts and religious traditions",
     "Compare Bible translations with ancient manuscripts, trace the origins of prayers, and explore the history of religious traditions and the Catholic Church.",
   ],
+  "/holy/translations/hell/every-place": [
+    "How many hells are in your Bible?",
+    "Follow the 88 places where the Hebrew and Greek name Sheol, Hades, Gehenna or Tartarus through eleven Bibles, from the Latin Vulgate to modern English and Portuguese.",
+  ],
   "/holy/books": [
     "Books of the Bible and their dates",
     "Compare the Torah, Tanakh, Protestant and Catholic collections. Follow the evidence for when each book was written, copied and included.",

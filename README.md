@@ -28,6 +28,10 @@ We’re tracing [how the Bible took shape](https://babel.ac/holy/bible), how it 
 
 Our translation research follows seven concepts across 20 passages. The manuscript viewer also examines three Greek variants and a psalm in two languages. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
 
+[How many hells are in your Bible?](https://babel.ac/holy/translations/hell/every-place) follows the 88 places that name Sheol, Hades, Gehenna or Tartarus through eleven Bibles.
+The King James has “hell” in 54 of them. The World English Bible has it in none.
+[Sources and counting rules](docs/SOURCES.md#every-sheol-hades-gehenna-and-tartarus)
+
 [![The ending of Mark in Codex Sinaiticus with a movable divider between the English reading and the Greek manuscript](public/assets/readme/manuscripts.png)](https://babel.ac/holy/manuscripts)
 
 [God](https://babel.ac/holy/translations/god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.ac/holy/translations/christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
@@ -119,7 +123,7 @@ python3 tests/check.py
 python3 scripts/audit.py
 ~~~
 
-The second command exports shuffled annotation packets to an ignored directory. For a full rebuild use Python 3.12 and curl. The repository includes all 18 text inputs. The model and tokenizer add about 130 MB before installing dependencies.
+The second command exports shuffled annotation packets to an ignored directory. For a full rebuild use Python 3.12 and curl. The repository includes all 23 text inputs. The model and tokenizer add about 130 MB before installing dependencies.
 
 ~~~sh
 python3 -m venv .venv
@@ -132,7 +136,7 @@ python3 -m venv .venv
 .venv/bin/python tests/check.py
 ~~~
 
-The fetch script checks all 20 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`, `node tests/explore.cjs` and `node tests/connections.cjs`. Screenshots go to raw/review/.
+The fetch script checks all 25 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`, `node tests/explore.cjs` and `node tests/connections.cjs`. Screenshots go to raw/review/.
 
 ## Extending Babel
 

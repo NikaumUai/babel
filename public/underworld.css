@@ -1,0 +1,474 @@
+.underworld {
+  margin-top: 34px;
+  --gap: 0.56;
+}
+[data-theme="dark"] .underworld {
+  --gap: 0.44;
+}
+.underworld :is(.Gehenna, .Hades, .Sheol, .Tartarus) {
+  fill: var(--tone);
+}
+.underworld .Gehenna {
+  --tone: var(--river-1);
+}
+.underworld .Hades {
+  --tone: var(--river-2);
+}
+.underworld .Sheol {
+  --tone: var(--river-3);
+}
+.underworld .Tartarus {
+  --tone: var(--river-4);
+}
+.underworld .lead {
+  max-width: none;
+}
+.underworld .choices {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 20px;
+}
+.underworld .work {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 312px;
+  gap: 44px;
+  margin-top: 18px;
+  border-top: 1px solid var(--hair);
+  padding-top: 16px;
+}
+.underworld figure {
+  margin: 0;
+  min-width: 0;
+}
+.underworld figcaption {
+  color: var(--secondary);
+  margin-bottom: 20px;
+  text-wrap: pretty;
+}
+.underworld ol,
+.underworld ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.unseen,
+.drawn .words {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Without the drawing, each Bible is a line of text. */
+.bible {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 4px 20px;
+  padding: 14px 0;
+  border-top: 1px solid var(--hair);
+}
+.bible:first-child {
+  border: 0;
+}
+.who {
+  line-height: 1.3;
+}
+.who strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+.who .short {
+  display: none;
+}
+.who .date {
+  display: block;
+}
+.who .total {
+  display: block;
+  font-family: var(--serif);
+  letter-spacing: -0.03em;
+  margin: 0 0 5px -2px;
+  white-space: nowrap;
+}
+.hells {
+  font: 440 46px/0.86 var(--serif);
+  letter-spacing: -0.04em;
+}
+.total i {
+  font: 440 19px/1 var(--serif);
+  color: var(--secondary);
+}
+
+/* The drawing. */
+#strands {
+  position: relative;
+}
+.drawn .bible {
+  display: block;
+  position: relative;
+  padding: 0;
+  border: 0;
+}
+.drawn .who {
+  position: absolute;
+  left: 0;
+  top: var(--river);
+  width: 128px;
+}
+.drawn .bible:first-child .who {
+  top: calc(var(--river) + var(--band) / 2);
+  transform: translateY(-50%);
+}
+.drawn .current strong {
+  color: var(--blue);
+}
+.bible svg {
+  display: block;
+  overflow: visible;
+}
+#thread {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+#thread:focus-visible {
+  outline-offset: 7px;
+  border-radius: 4px;
+}
+.flow {
+  opacity: var(--gap);
+}
+.veil {
+  opacity: 0.13;
+}
+.veil.full {
+  opacity: 1;
+}
+.veil.gone path {
+  fill: var(--paper);
+  stroke: var(--tone);
+  stroke-dasharray: 3 2;
+}
+.word text {
+  font-family: var(--serif);
+}
+.word .name,
+.word .count,
+.chosen text {
+  font-family: Inter, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  font-variant-numeric: tabular-nums;
+}
+.word .count {
+  fill: var(--ink);
+}
+.word .beside {
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+.word .beside:not(.Gehenna, .Hades, .Sheol, .Tartarus) {
+  fill: var(--ink);
+}
+.chosen .thread,
+.chosen .halo {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2.4;
+}
+.chosen .halo {
+  stroke: var(--paper);
+  stroke-width: 5.4;
+}
+.chosen circle {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 2.4;
+}
+.chosen rect {
+  fill: var(--ink);
+}
+.chosen text {
+  fill: var(--paper);
+}
+
+/* The verse being followed. */
+.verse-panel {
+  position: sticky;
+  top: 20px;
+  align-self: start;
+}
+.verse-panel .choice {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.verse-panel .type-picker { flex: 1; }
+.verse-panel .type-picker label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+.verse-panel .type-field { height: 38px; }
+.verse-panel .type-field input {
+  font: 480 19px/1.2 var(--serif);
+  letter-spacing: -0.035em;
+}
+.step {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--hair);
+  border-radius: 50%;
+}
+.step:hover {
+  border-color: var(--blue);
+}
+.underworld .readings {
+  margin-top: 12px;
+}
+.readings button {
+  display: grid;
+  grid-template-columns: 136px 1fr;
+  align-items: baseline;
+  width: 100%;
+  text-align: left;
+  padding: 1px 0;
+}
+.readings span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.readings b {
+  font: 560 18px/1.35 var(--serif);
+  letter-spacing: -0.01em;
+  color: var(--tone);
+}
+.readings b.gone,
+.every-place .gone {
+  font:
+    italic 400 13px/1.8 Inter,
+    sans-serif;
+  color: var(--muted);
+}
+.readings [aria-pressed="true"] span {
+  color: var(--ink);
+  font-weight: 600;
+}
+.readings [aria-pressed="true"] b {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.verse-panel .origin {
+  margin: 13px 0 0;
+  padding-top: 13px;
+  border-top: 1px solid var(--hair);
+  font-size: 13px;
+}
+.origin span {
+  color: var(--muted);
+}
+.verse-panel .verse {
+  position: relative;
+  margin-top: 5px;
+  font-size: 19px;
+  line-height: 1.5;
+}
+.verse-panel .verse[dir="rtl"] {
+  font-size: 22px;
+  letter-spacing: 0;
+}
+.verse-panel mark {
+  color: var(--tone);
+  background: color-mix(in srgb, var(--tone) 11%, transparent);
+}
+.verse-panel .explore-link {
+  font-size: 14px;
+}
+
+.underworld .work + details {
+  margin-top: 40px;
+}
+.underworld details + details {
+  margin-top: 0;
+}
+.underworld details li {
+  max-width: 82ch;
+  margin-bottom: 9px;
+  color: var(--secondary);
+}
+.underworld .scroll {
+  max-height: 70vh;
+  padding: 0;
+}
+.every-place {
+  border-collapse: collapse;
+}
+.every-place :is(th, td) {
+  text-align: left;
+  padding: 5px 16px 5px 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.every-place td {
+  white-space: nowrap;
+}
+.every-place thead th {
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+}
+.every-place .link {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.every-place :is(.Gehenna, .Hades, .Sheol, .Tartarus) {
+  color: var(--tone);
+  font-weight: 550;
+}
+.underworld .terms {
+  margin: 0 0 16px;
+}
+.underworld .terms div {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 2px 24px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--hair);
+  font-size: 14px;
+}
+.underworld .terms dd {
+  margin: 0;
+  color: var(--secondary);
+}
+
+@media (max-width: 1120px) {
+  .underworld {
+    margin-top: 20px;
+    --side: 40px;
+  }
+  .underworld .lead {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .underworld .choices {
+    margin-top: 14px;
+  }
+  .underworld .work {
+    display: block;
+    margin-top: 14px;
+    padding-top: 12px;
+  }
+  .underworld figcaption {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+  .verse-panel {
+    top: auto;
+    bottom: 0;
+    z-index: 3;
+    margin: 0 calc(-1 * var(--side));
+    padding: 9px var(--side) 12px;
+    background: var(--paper);
+    border-top: 1px solid var(--outline);
+  }
+  .verse-panel .readings,
+  .verse-panel .explore-link {
+    display: none;
+  }
+  .verse-panel .origin {
+    margin: 2px 0 0;
+    padding: 0;
+    border: 0;
+  }
+  .verse-panel .verse {
+    margin-top: 2px;
+    font-size: 17px;
+    line-height: 1.4;
+    height: 4.2em;
+    overflow: hidden auto;
+  }
+  .verse-panel .verse[dir="rtl"] {
+    font-size: 19px;
+    height: 3.76em;
+  }
+}
+@media (max-width: 850px) {
+  .underworld {
+    --side: 24px;
+  }
+}
+@media (max-width: 700px) {
+  .underworld {
+    --side: 17px;
+  }
+  .drawn .who {
+    width: 54px;
+  }
+  .drawn .who strong {
+    font-size: 12px;
+  }
+  .drawn .who .date {
+    font-size: 11px;
+  }
+  .drawn .who .full,
+  .drawn .who .text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .drawn .who .short {
+    display: block;
+  }
+  .drawn .hells {
+    font-size: 29px;
+  }
+  .drawn .total {
+    margin: 0 0 4px -1px;
+  }
+  .drawn .total i {
+    display: block;
+    font-size: 13px;
+    letter-spacing: -0.01em;
+  }
+  .chosen .thread {
+    stroke-width: 2;
+  }
+  .underworld .terms div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+/* Without JavaScript the text list is the chart. */
+@media (scripting: none) {
+  .underworld .work {
+    display: block;
+  }
+  .underworld :is(.verse-panel, figcaption, .group) {
+    display: none;
+  }
+}
+@media print {
+  .underworld ol {
+    clip-path: none !important;
+  }
+}

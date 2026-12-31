@@ -24,6 +24,13 @@ const constitutionTemplate = sharedTemplate.replace(
     <script defer src="/constitution.js"></script>
     <script defer src="/portal.js">`,
 );
+// These verses are large. Only their own page loads them with the document.
+const underworldTemplate = template.replace(
+  '<script defer src="/underworld.js">',
+  `<script defer src="/underworld-data.js"></script>
+    <script defer src="/underworld-chart.js"></script>
+    <script defer src="/underworld.js">`,
+);
 // Offline navigation uses one HTML entry. Online pages only need their own data.
 const scoreScripts = [
   "characteristics",
@@ -82,6 +89,7 @@ for (const file of [
   "scenarios.js",
   "quiz.js",
   "personnel.js",
+  "underworld-data.js",
   "verse-index.js",
   "reader-KJV.js",
 ])
@@ -93,12 +101,13 @@ const {
   Organization,
   Interpret,
   Contradictions,
+  Underworld,
   headerHTML,
   pageHTML,
   applyRoute,
   metadata,
 } = run(
-  "({db,Site,sections,Organization,Interpret,Contradictions,headerHTML,pageHTML,applyRoute,metadata})",
+  "({db,Site,sections,Organization,Interpret,Contradictions,Underworld,headerHTML,pageHTML,applyRoute,metadata})",
 );
 assert.equal(Site.origin, location.origin, "Canonical origin differs from the Worker domain");
 assert(read("public/llms.txt").includes(Site.origin + "/sitemap.xml"));
@@ -415,7 +424,9 @@ for (const [path, info] of pages) {
   location.pathname = path;
   const holy = path === "/holy" || path.startsWith("/holy/");
   const layout = holy
-    ? template
+    ? path === Underworld.path
+      ? underworldTemplate
+      : template
     : path === "/constitution" || path.startsWith("/constitution/")
       ? lawTemplate(path)
       : sharedTemplate;

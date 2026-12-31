@@ -16,6 +16,13 @@ The [Greek examples](../data/usage.json) show four contexts for ἐκκλησί�
 
 The streams group the highlighted forms by case-insensitive spelling except for God, which preserves differences such as LORD and Lord. The chart follows the digital file. Consult a printed page before inferring how an edition used small capitals. Each color tracks one verse, including when a source word repeats in different contexts. Thickness has no quantitative meaning. The three English or four Portuguese columns can be reordered freely. No link asserts descent. An interface language switch leaves the evidence unchanged. [Portuguese glosses](../data/glosses.json) explain English terms. They never enter alignments, scores or counts. The edition selector changes the chart, heatmap and interpretation together. The heatmap follows edition or module dates, independently of chart reordering. These dates cannot date a change in meaning.
 
+The chart of [88 places](https://babel.ac/holy/translations/hell/every-place) counts words, so its widths do carry numbers.
+Every Bible holds the same 88 threads, one for each place.
+The bands have one height. A word is as wide as the threads it holds, so its area follows its count.
+A crossing shows two places that one Bible groups and another separates.
+A thread that passes from one Bible to the next does not mean that one copied the other.
+The [source register](SOURCES.md#every-sheol-hades-gehenna-and-tartarus) lists the counting rules.
+
 The Portuguese series uses [five comparison columns](PORTUGUESE.md) for the heatmap. The early Almeida column combines two printings with explicit passage dates. The five-way comparison uses only the central verse in every edition. The optional adjacent-verse comparison is limited to the three modern files. Its scores and all English scores use the original context windows. Compare scores only within the same mode. The Greek or Hebrew and Clementine Latin parallel view is available for each verse. Different editions can rely on different source traditions.
 
 The first sample was chosen because variation was expected. A passage is the unit of comparison, not every occurrence in a corpus. The term family for repentance includes a verb and a noun. The “hell” group includes different lemmas and two related passages. Spellings and inflections are data. The graph intentionally keeps *graue* as printed in the transcription. No total drift score combines these groups.

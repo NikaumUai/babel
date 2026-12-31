@@ -167,10 +167,15 @@ The archived texts are byte-for-byte copies of the inputs in [data/inputs.json](
 | Text | Repository file | Upstream |
 | --- | --- | --- |
 | MorphGNT · Matthew | [61-Mt.txt](research/editions/61-Mt.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt) |
+| MorphGNT · Mark | [62-Mk.txt](research/editions/62-Mk.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/62-Mk-morphgnt.txt) |
+| MorphGNT · Luke | [63-Lk.txt](research/editions/63-Lk.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/63-Lk-morphgnt.txt) |
 | MorphGNT · John | [64-Jn.txt](research/editions/64-Jn.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/64-Jn-morphgnt.txt) |
 | MorphGNT · Acts | [65-Ac.txt](research/editions/65-Ac.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt) |
 | MorphGNT · Romans | [66-Ro.txt](research/editions/66-Ro.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt) |
 | MorphGNT · Galatians | [69-Ga.txt](research/editions/69-Ga.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/69-Ga-morphgnt.txt) |
+| MorphGNT · James | [80-Jas.txt](research/editions/80-Jas.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/80-Jas-morphgnt.txt) |
+| MorphGNT · 2 Peter | [82-2Pe.txt](research/editions/82-2Pe.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/82-2Pe-morphgnt.txt) |
+| MorphGNT · Revelation | [87-Re.txt](research/editions/87-Re.txt) | [Download](https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/87-Re-morphgnt.txt) |
 | ASV · 1901 | [ASV.json](research/editions/ASV.json) | [Download](https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/ASV.json) |
 | Douay–Rheims · 1749–50 | [DRC.json](research/editions/DRC.json) | [Download](https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/DRC.json) |
 | Geneva · 1599 | [Geneva1599.json](research/editions/Geneva1599.json) | [Download](https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/Geneva1599.json) |
@@ -4269,6 +4274,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/roster.py](scripts/roster.py)
 - [scripts/text_change.py](scripts/text_change.py)
+- [scripts/underworld.py](scripts/underworld.py)
 - [scripts/voice.py](scripts/voice.py)
 
 - [tests/branches.cjs](tests/branches.cjs)
@@ -4296,6 +4302,8 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/text_change.py](tests/text_change.py)
 - [tests/theme.cjs](tests/theme.cjs)
 - [tests/timelines.cjs](tests/timelines.cjs)
+- [tests/underworld.cjs](tests/underworld.cjs)
+- [tests/underworld.py](tests/underworld.py)
 - [tests/video.mjs](tests/video.mjs)
 - [tests/voices.py](tests/voices.py)
 - [tests/words.cjs](tests/words.cjs)
@@ -4341,6 +4349,10 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [World English Bible Classic](https://ebible.org/Bible/details.php?id=eng-web)
 - [NIV](https://www.biblegateway.com/versions/New-International-Version-NIV-Bible/)
 - [NRSVue](https://www.biblegateway.com/versions/New-Revised-Standard-Version-Updated-Edition-NRSVue-Bible/)
+- [How many hells are in your Bible?](https://babel.ac/holy/translations/hell/every-place)
+- [Sirach 21:10](https://ebible.org/eng-kjv/SIR21.htm)
+- [copy at drbo.org](https://www.drbo.org/chapter/11002.htm)
+- [Priberam’s Portuguese dictionary](https://dicionario.priberam.org/inferno)
 - [Multilingual E5 Text Embeddings: A Technical Report](https://arxiv.org/abs/2402.05672)
 - [model card](https://huggingface.co/intfloat/multilingual-e5-small)
 - [quantized ONNX conversion by Xenova](https://huggingface.co/Xenova/multilingual-e5-small)
