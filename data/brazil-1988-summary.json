@@ -1,0 +1,1191 @@
+{
+ "source_date": "2026-12-29",
+ "body": {
+  "provisions_1988": 1819,
+  "intact": 1459,
+  "reworded": 282,
+  "repealed": 78,
+  "intact_share": 0.8021,
+  "added": 1068,
+  "added_in_force": 1046,
+  "in_force": 2787,
+  "words_1988": 35887,
+  "words_now": 64378,
+  "words_kept": 31586,
+  "kept_share_of_1988": 0.8802,
+  "share_of_today_from_1988": 0.4906
+ },
+ "adct": {
+  "provisions_1988": 242,
+  "intact": 236,
+  "reworded": 6,
+  "repealed": 0,
+  "intact_share": 0.9752,
+  "added": 568,
+  "added_in_force": 462,
+  "in_force": 704,
+  "words_1988": 7734,
+  "words_now": 23714,
+  "words_kept": 7652,
+  "kept_share_of_1988": 0.9894,
+  "share_of_today_from_1988": 0.3227
+ },
+ "today_from_1988_by_five_word_runs": {
+  "body": 0.5589,
+  "adct": 0.3709
+ },
+ "largest_acts_by_first_changes": [
+  [
+   "EC 19",
+   45
+  ],
+  [
+   "EC 20",
+   41
+  ],
+  [
+   "EC 45",
+   36
+  ],
+  [
+   "EC 3",
+   20
+  ],
+  [
+   "EC 40",
+   14
+  ],
+  [
+   "EC 18",
+   13
+  ],
+  [
+   "EC 24",
+   13
+  ],
+  [
+   "EC 132",
+   12
+  ],
+  [
+   "EC 6",
+   11
+  ],
+  [
+   "EC 32",
+   9
+  ]
+ ],
+ "largest_acts_by_changes_and_additions": [
+  [
+   "EC 132",
+   186
+  ],
+  [
+   "EC 45",
+   154
+  ],
+  [
+   "EC 143",
+   107
+  ],
+  [
+   "EC 19",
+   90
+  ],
+  [
+   "EC 103",
+   83
+  ],
+  [
+   "EC 142",
+   83
+  ],
+  [
+   "EC 20",
+   82
+  ],
+  [
+   "EC 109",
+   66
+  ],
+  [
+   "EC 108",
+   39
+  ],
+  [
+   "EC 42",
+   38
+  ]
+ ],
+ "acts_touching_body": 117,
+ "in_force_end_2018": 2225,
+ "by_year": [
+  {
+   "year": 1989,
+   "amendments": 0,
+   "first_changes": 0,
+   "intact_provision_years": 1817.8,
+   "all_changes": 0,
+   "in_force": 1817.8,
+   "added": 0
+  },
+  {
+   "year": 1990,
+   "amendments": 0,
+   "first_changes": 0,
+   "intact_provision_years": 1817.8,
+   "all_changes": 0,
+   "in_force": 1817.8,
+   "added": 0
+  },
+  {
+   "year": 1991,
+   "amendments": 0,
+   "first_changes": 0,
+   "intact_provision_years": 1817.8,
+   "all_changes": 0,
+   "in_force": 1817.8,
+   "added": 0
+  },
+  {
+   "year": 1992,
+   "amendments": 2,
+   "first_changes": 1,
+   "intact_provision_years": 1822.0,
+   "all_changes": 1,
+   "in_force": 1824.2,
+   "added": 2
+  },
+  {
+   "year": 1993,
+   "amendments": 2,
+   "first_changes": 21,
+   "intact_provision_years": 1800.6,
+   "all_changes": 21,
+   "in_force": 1820.5,
+   "added": 8
+  },
+  {
+   "year": 1994,
+   "amendments": 6,
+   "first_changes": 8,
+   "intact_provision_years": 1791.2,
+   "all_changes": 8,
+   "in_force": 1822.5,
+   "added": 3
+  },
+  {
+   "year": 1995,
+   "amendments": 5,
+   "first_changes": 23,
+   "intact_provision_years": 1779.3,
+   "all_changes": 23,
+   "in_force": 1819.0,
+   "added": 6
+  },
+  {
+   "year": 1996,
+   "amendments": 6,
+   "first_changes": 7,
+   "intact_provision_years": 1767.4,
+   "all_changes": 7,
+   "in_force": 1821.0,
+   "added": 5
+  },
+  {
+   "year": 1997,
+   "amendments": 2,
+   "first_changes": 4,
+   "intact_provision_years": 1755.5,
+   "all_changes": 5,
+   "in_force": 1818.8,
+   "added": 0
+  },
+  {
+   "year": 1998,
+   "amendments": 3,
+   "first_changes": 99,
+   "intact_provision_years": 1714.1,
+   "all_changes": 107,
+   "in_force": 1846.9,
+   "added": 91
+  },
+  {
+   "year": 1999,
+   "amendments": 4,
+   "first_changes": 20,
+   "intact_provision_years": 1650.8,
+   "all_changes": 21,
+   "in_force": 1890.8,
+   "added": 3
+  },
+  {
+   "year": 2000,
+   "amendments": 7,
+   "first_changes": 12,
+   "intact_provision_years": 1633.0,
+   "all_changes": 17,
+   "in_force": 1908.1,
+   "added": 33
+  },
+  {
+   "year": 2001,
+   "amendments": 4,
+   "first_changes": 17,
+   "intact_provision_years": 1619.8,
+   "all_changes": 20,
+   "in_force": 1922.0,
+   "added": 50
+  },
+  {
+   "year": 2002,
+   "amendments": 4,
+   "first_changes": 3,
+   "intact_provision_years": 1604.1,
+   "all_changes": 5,
+   "in_force": 1966.6,
+   "added": 7
+  },
+  {
+   "year": 2003,
+   "amendments": 3,
+   "first_changes": 20,
+   "intact_provision_years": 1594.4,
+   "all_changes": 32,
+   "in_force": 1964.2,
+   "added": 38
+  },
+  {
+   "year": 2004,
+   "amendments": 3,
+   "first_changes": 36,
+   "intact_provision_years": 1584.9,
+   "all_changes": 44,
+   "in_force": 2006.9,
+   "added": 111
+  },
+  {
+   "year": 2005,
+   "amendments": 3,
+   "first_changes": 1,
+   "intact_provision_years": 1546.3,
+   "all_changes": 5,
+   "in_force": 2103.4,
+   "added": 13
+  },
+  {
+   "year": 2006,
+   "amendments": 5,
+   "first_changes": 11,
+   "intact_provision_years": 1539.7,
+   "all_changes": 14,
+   "in_force": 2114.2,
+   "added": 8
+  },
+  {
+   "year": 2007,
+   "amendments": 3,
+   "first_changes": 1,
+   "intact_provision_years": 1534.7,
+   "all_changes": 2,
+   "in_force": 2118.8,
+   "added": 1
+  },
+  {
+   "year": 2008,
+   "amendments": 1,
+   "first_changes": 0,
+   "intact_provision_years": 1538.2,
+   "all_changes": 0,
+   "in_force": 2125.4,
+   "added": 0
+  },
+  {
+   "year": 2009,
+   "amendments": 5,
+   "first_changes": 8,
+   "intact_provision_years": 1532.4,
+   "all_changes": 24,
+   "in_force": 2126.6,
+   "added": 33
+  },
+  {
+   "year": 2010,
+   "amendments": 5,
+   "first_changes": 6,
+   "intact_provision_years": 1523.1,
+   "all_changes": 8,
+   "in_force": 2153.9,
+   "added": 3
+  },
+  {
+   "year": 2011,
+   "amendments": 1,
+   "first_changes": 0,
+   "intact_provision_years": 1520.0,
+   "all_changes": 0,
+   "in_force": 2155.5,
+   "added": 0
+  },
+  {
+   "year": 2012,
+   "amendments": 3,
+   "first_changes": 3,
+   "intact_provision_years": 1521.8,
+   "all_changes": 3,
+   "in_force": 2163.8,
+   "added": 26
+  },
+  {
+   "year": 2013,
+   "amendments": 5,
+   "first_changes": 3,
+   "intact_provision_years": 1516.0,
+   "all_changes": 3,
+   "in_force": 2182.1,
+   "added": 2
+  },
+  {
+   "year": 2014,
+   "amendments": 8,
+   "first_changes": 3,
+   "intact_provision_years": 1512.2,
+   "all_changes": 7,
+   "in_force": 2185.6,
+   "added": 5
+  },
+  {
+   "year": 2015,
+   "amendments": 6,
+   "first_changes": 11,
+   "intact_provision_years": 1502.2,
+   "all_changes": 16,
+   "in_force": 2206.4,
+   "added": 25
+  },
+  {
+   "year": 2016,
+   "amendments": 5,
+   "first_changes": 0,
+   "intact_provision_years": 1504.1,
+   "all_changes": 2,
+   "in_force": 2217.8,
+   "added": 9
+  },
+  {
+   "year": 2017,
+   "amendments": 4,
+   "first_changes": 1,
+   "intact_provision_years": 1499.7,
+   "all_changes": 2,
+   "in_force": 2220.8,
+   "added": 4
+  },
+  {
+   "year": 2018,
+   "amendments": 0,
+   "first_changes": 0,
+   "intact_provision_years": 1499.0,
+   "all_changes": 0,
+   "in_force": 2223.5,
+   "added": 0
+  },
+  {
+   "year": 2019,
+   "amendments": 6,
+   "first_changes": 8,
+   "intact_provision_years": 1497.8,
+   "all_changes": 67,
+   "in_force": 2229.1,
+   "added": 59
+  },
+  {
+   "year": 2020,
+   "amendments": 3,
+   "first_changes": 2,
+   "intact_provision_years": 1494.4,
+   "all_changes": 3,
+   "in_force": 2288.3,
+   "added": 36
+  },
+  {
+   "year": 2021,
+   "amendments": 6,
+   "first_changes": 2,
+   "intact_provision_years": 1487.4,
+   "all_changes": 11,
+   "in_force": 2357.0,
+   "added": 82
+  },
+  {
+   "year": 2022,
+   "amendments": 14,
+   "first_changes": 4,
+   "intact_provision_years": 1484.5,
+   "all_changes": 13,
+   "in_force": 2401.0,
+   "added": 27
+  },
+  {
+   "year": 2023,
+   "amendments": 4,
+   "first_changes": 13,
+   "intact_provision_years": 1482.3,
+   "all_changes": 34,
+   "in_force": 2419.4,
+   "added": 159
+  },
+  {
+   "year": 2024,
+   "amendments": 3,
+   "first_changes": 0,
+   "intact_provision_years": 1474.0,
+   "all_changes": 2,
+   "in_force": 2576.1,
+   "added": 7
+  },
+  {
+   "year": 2025,
+   "amendments": 3,
+   "first_changes": 1,
+   "intact_provision_years": 1470.0,
+   "all_changes": 3,
+   "in_force": 2583.7,
+   "added": 28
+  },
+  {
+   "year": 2026,
+   "amendments": 5,
+   "first_changes": 11,
+   "intact_provision_years": 1454.7,
+   "all_changes": 19,
+   "in_force": 2593.4,
+   "added": 184
+  }
+ ],
+ "words_at_year_end": {
+  "1988": {
+   "from_1988": 35887,
+   "later": 0
+  },
+  "1989": {
+   "from_1988": 35887,
+   "later": 0
+  },
+  "1990": {
+   "from_1988": 35887,
+   "later": 0
+  },
+  "1991": {
+   "from_1988": 35887,
+   "later": 0
+  },
+  "1992": {
+   "from_1988": 35887,
+   "later": 69
+  },
+  "1993": {
+   "from_1988": 35703,
+   "later": 441
+  },
+  "1994": {
+   "from_1988": 35681,
+   "later": 561
+  },
+  "1995": {
+   "from_1988": 35281,
+   "later": 769
+  },
+  "1996": {
+   "from_1988": 35214,
+   "later": 923
+  },
+  "1997": {
+   "from_1988": 35178,
+   "later": 993
+  },
+  "1998": {
+   "from_1988": 33628,
+   "later": 5301
+  },
+  "1999": {
+   "from_1988": 33427,
+   "later": 5455
+  },
+  "2000": {
+   "from_1988": 33232,
+   "later": 6202
+  },
+  "2001": {
+   "from_1988": 33049,
+   "later": 7446
+  },
+  "2002": {
+   "from_1988": 32992,
+   "later": 7725
+  },
+  "2003": {
+   "from_1988": 32592,
+   "later": 8853
+  },
+  "2004": {
+   "from_1988": 32204,
+   "later": 11937
+  },
+  "2005": {
+   "from_1988": 32200,
+   "later": 12279
+  },
+  "2006": {
+   "from_1988": 32151,
+   "later": 12644
+  },
+  "2007": {
+   "from_1988": 32150,
+   "later": 12679
+  },
+  "2008": {
+   "from_1988": 32150,
+   "later": 12679
+  },
+  "2009": {
+   "from_1988": 32051,
+   "later": 13888
+  },
+  "2010": {
+   "from_1988": 32020,
+   "later": 13992
+  },
+  "2011": {
+   "from_1988": 32020,
+   "later": 13992
+  },
+  "2012": {
+   "from_1988": 32008,
+   "later": 14289
+  },
+  "2013": {
+   "from_1988": 32001,
+   "later": 14401
+  },
+  "2014": {
+   "from_1988": 31954,
+   "later": 14659
+  },
+  "2015": {
+   "from_1988": 31908,
+   "later": 15658
+  },
+  "2016": {
+   "from_1988": 31908,
+   "later": 16066
+  },
+  "2017": {
+   "from_1988": 31904,
+   "later": 16280
+  },
+  "2018": {
+   "from_1988": 31904,
+   "later": 16280
+  },
+  "2019": {
+   "from_1988": 31805,
+   "later": 17812
+  },
+  "2020": {
+   "from_1988": 31796,
+   "later": 19250
+  },
+  "2021": {
+   "from_1988": 31780,
+   "later": 21562
+  },
+  "2022": {
+   "from_1988": 31765,
+   "later": 22546
+  },
+  "2023": {
+   "from_1988": 31679,
+   "later": 26302
+  },
+  "2024": {
+   "from_1988": 31673,
+   "later": 26759
+  },
+  "2025": {
+   "from_1988": 31670,
+   "later": 28035
+  },
+  "2026": {
+   "from_1988": 31586,
+   "later": 32792
+  }
+ },
+ "trend": {
+  "first_change": {
+   "rate_1989_2007": 8.82,
+   "rate_2008_2026": 2.67,
+   "ratio": 0.3,
+   "low": 0.14,
+   "high": 0.53,
+   "detectable_ratio": 2.57
+  },
+  "any_change": {
+   "rate_1989_2007": 9.17,
+   "rate_2008_2026": 5.0,
+   "ratio": 0.55,
+   "low": 0.24,
+   "high": 1.03,
+   "detectable_ratio": 2.81
+  },
+  "additions": {
+   "rate_1989_2007": 10.46,
+   "rate_2008_2026": 15.87,
+   "ratio": 1.52,
+   "low": 0.36,
+   "high": 3.63,
+   "detectable_ratio": 4.91
+  },
+  "amendments_per_year": {
+   "rate_1989_2007": 3.26,
+   "rate_2008_2026": 4.58,
+   "ratio": 1.4,
+   "low": 0.93,
+   "high": 2.19,
+   "detectable_ratio": 1.84
+  },
+  "first_change_without_largest": {
+   "rate_1989_2007": 7.45,
+   "rate_2008_2026": 2.66,
+   "ratio": 0.36,
+   "low": 0.19,
+   "high": 0.54,
+   "detectable_ratio": 2.13
+  },
+  "first_change_without_five_largest": {
+   "rate_1989_2007": 4.2,
+   "rate_2008_2026": 2.92,
+   "ratio": 0.7,
+   "low": 0.36,
+   "high": 1.38,
+   "detectable_ratio": 2.58
+  },
+  "first_change_blocks_of_two": {
+   "rate_1989_2007": 8.82,
+   "rate_2008_2026": 2.67,
+   "ratio": 0.3,
+   "low": 0.14,
+   "high": 0.66,
+   "detectable_ratio": 3.04
+  }
+ },
+ "growth_exploratory": {
+  "net_words_1992_2018": 12297,
+  "net_words_2019_2026": 16194,
+  "share_of_growth_2019_2026": 0.568,
+  "rank_correlation": 0.48,
+  "p_rank": 0.0024,
+  "p_window_without": {
+   "2026": 0.1316,
+   "2023 and 2026": 0.4707
+  },
+  "p_window": 0.0112
+ },
+ "by_type": {
+  "budget": {
+   "provisions_1988": 67,
+   "articles": 7,
+   "intact_share": 0.91,
+   "rate": 2.5,
+   "low": 0.9,
+   "high": 6.5
+  },
+  "civil service": {
+   "provisions_1988": 79,
+   "articles": 7,
+   "intact_share": 0.367,
+   "rate": 30.4,
+   "low": 13.9,
+   "high": 79.2
+  },
+  "economy": {
+   "provisions_1988": 122,
+   "articles": 23,
+   "intact_share": 0.697,
+   "rate": 10.2,
+   "low": 1.8,
+   "high": 22.4
+  },
+  "federation": {
+   "provisions_1988": 233,
+   "articles": 23,
+   "intact_share": 0.863,
+   "rate": 3.9,
+   "low": 2.4,
+   "high": 5.5
+  },
+  "general": {
+   "provisions_1988": 42,
+   "articles": 14,
+   "intact_share": 0.762,
+   "rate": 7.0,
+   "low": 1.0,
+   "high": 21.1
+  },
+  "justice": {
+   "provisions_1988": 276,
+   "articles": 44,
+   "intact_share": 0.757,
+   "rate": 7.4,
+   "low": 4.9,
+   "high": 11.4
+  },
+  "legislature and executive": {
+   "provisions_1988": 330,
+   "articles": 48,
+   "intact_share": 0.882,
+   "rate": 3.3,
+   "low": 2.1,
+   "high": 5.0
+  },
+  "rights": {
+   "provisions_1988": 229,
+   "articles": 13,
+   "intact_share": 0.913,
+   "rate": 2.4,
+   "low": 0.5,
+   "high": 6.4
+  },
+  "security": {
+   "provisions_1988": 61,
+   "articles": 9,
+   "intact_share": 0.869,
+   "rate": 3.6,
+   "low": 0.0,
+   "high": 9.1
+  },
+  "social policy": {
+   "provisions_1988": 226,
+   "articles": 40,
+   "intact_share": 0.788,
+   "rate": 6.4,
+   "low": 3.1,
+   "high": 11.2
+  },
+  "taxes": {
+   "provisions_1988": 154,
+   "articles": 18,
+   "intact_share": 0.721,
+   "rate": 8.6,
+   "low": 4.5,
+   "high": 12.0
+  }
+ },
+ "by_title": {
+  "0": {
+   "provisions_1988": 1,
+   "articles": 1,
+   "intact_share": 1.0,
+   "rate": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  "1": {
+   "provisions_1988": 25,
+   "articles": 4,
+   "intact_share": 1.0,
+   "rate": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  "2": {
+   "provisions_1988": 229,
+   "articles": 13,
+   "intact_share": 0.913,
+   "rate": 2.4,
+   "low": 0.5,
+   "high": 6.4
+  },
+  "3": {
+   "provisions_1988": 287,
+   "articles": 26,
+   "intact_share": 0.714,
+   "rate": 9.2,
+   "low": 5.1,
+   "high": 15.4
+  },
+  "4": {
+   "provisions_1988": 606,
+   "articles": 92,
+   "intact_share": 0.825,
+   "rate": 5.1,
+   "low": 3.7,
+   "high": 7.1
+  },
+  "5": {
+   "provisions_1988": 61,
+   "articles": 9,
+   "intact_share": 0.869,
+   "rate": 3.6,
+   "low": 0.0,
+   "high": 8.7
+  },
+  "6": {
+   "provisions_1988": 221,
+   "articles": 25,
+   "intact_share": 0.778,
+   "rate": 6.6,
+   "low": 3.3,
+   "high": 9.9
+  },
+  "7": {
+   "provisions_1988": 122,
+   "articles": 23,
+   "intact_share": 0.697,
+   "rate": 10.2,
+   "low": 2.0,
+   "high": 22.0
+  },
+  "8": {
+   "provisions_1988": 226,
+   "articles": 40,
+   "intact_share": 0.788,
+   "rate": 6.4,
+   "low": 2.9,
+   "high": 11.1
+  },
+  "9": {
+   "provisions_1988": 41,
+   "articles": 13,
+   "intact_share": 0.756,
+   "rate": 7.2,
+   "low": 1.1,
+   "high": 22.6
+  }
+ },
+ "intact_share_by_type_without": {
+  "EC 19": {
+   "budget": 0.924,
+   "civil service": 0.5,
+   "economy": 0.702,
+   "federation": 0.878,
+   "general": 0.78,
+   "justice": 0.777,
+   "legislature and executive": 0.898,
+   "rights": 0.913,
+   "security": 0.914,
+   "social policy": 0.791,
+   "taxes": 0.721
+  },
+  "EC 18, 19 and 20": {
+   "budget": 0.924,
+   "civil service": 0.879,
+   "economy": 0.702,
+   "federation": 0.878,
+   "general": 0.78,
+   "justice": 0.78,
+   "legislature and executive": 0.904,
+   "rights": 0.921,
+   "security": 0.914,
+   "social policy": 0.881,
+   "taxes": 0.725
+  }
+ },
+ "shuffled_types_p": 0.0005,
+ "shuffled_types_p_without_civil_service": 0.1409,
+ "survival_original": {
+  "all": {
+   "5": 0.988,
+   "10": 0.933,
+   "15": 0.874,
+   "20": 0.844,
+   "25": 0.834,
+   "30": 0.825,
+   "35": 0.815,
+   "38": 0.807
+  },
+  "budget": {
+   "5": 0.985,
+   "10": 0.97,
+   "15": 0.955,
+   "20": 0.94,
+   "25": 0.94,
+   "30": 0.94,
+   "35": 0.91,
+   "38": 0.91
+  },
+  "civil service": {
+   "5": 0.987,
+   "10": 0.57,
+   "15": 0.392,
+   "20": 0.392,
+   "25": 0.392,
+   "30": 0.392,
+   "35": 0.38,
+   "38": 0.367
+  },
+  "economy": {
+   "5": 1.0,
+   "10": 0.82,
+   "15": 0.713,
+   "20": 0.697,
+   "25": 0.697,
+   "30": 0.697,
+   "35": 0.697,
+   "38": 0.697
+  },
+  "federation": {
+   "5": 0.996,
+   "10": 0.953,
+   "15": 0.948,
+   "20": 0.918,
+   "25": 0.893,
+   "30": 0.884,
+   "35": 0.871,
+   "38": 0.867
+  },
+  "general": {
+   "5": 1.0,
+   "10": 0.976,
+   "15": 0.881,
+   "20": 0.881,
+   "25": 0.881,
+   "30": 0.833,
+   "35": 0.786,
+   "38": 0.762
+  },
+  "justice": {
+   "5": 0.996,
+   "10": 0.971,
+   "15": 0.899,
+   "20": 0.783,
+   "25": 0.779,
+   "30": 0.775,
+   "35": 0.761,
+   "38": 0.761
+  },
+  "legislature and executive": {
+   "5": 1.0,
+   "10": 0.967,
+   "15": 0.909,
+   "20": 0.897,
+   "25": 0.894,
+   "30": 0.888,
+   "35": 0.885,
+   "38": 0.882
+  },
+  "rights": {
+   "5": 0.996,
+   "10": 0.969,
+   "15": 0.943,
+   "20": 0.934,
+   "25": 0.93,
+   "30": 0.926,
+   "35": 0.921,
+   "38": 0.921
+  },
+  "security": {
+   "5": 1.0,
+   "10": 0.951,
+   "15": 0.951,
+   "20": 0.951,
+   "25": 0.951,
+   "30": 0.951,
+   "35": 0.951,
+   "38": 0.951
+  },
+  "social policy": {
+   "5": 1.0,
+   "10": 0.973,
+   "15": 0.858,
+   "20": 0.854,
+   "25": 0.814,
+   "30": 0.792,
+   "35": 0.788,
+   "38": 0.788
+  },
+  "taxes": {
+   "5": 0.89,
+   "10": 0.89,
+   "15": 0.87,
+   "20": 0.831,
+   "25": 0.831,
+   "30": 0.805,
+   "35": 0.792,
+   "38": 0.721
+  }
+ },
+ "survival_added": {
+  "5": 0.961,
+  "10": 0.918,
+  "15": 0.879,
+  "20": 0.852,
+  "25": 0.78,
+  "30": 0.663
+ },
+ "survival_adct": {
+  "original": {
+   "5": 1.0,
+   "10": 0.992,
+   "15": 0.988,
+   "20": 0.983,
+   "25": 0.983,
+   "30": 0.975,
+   "35": 0.975,
+   "38": 0.975
+  },
+  "added": {
+   "5": 0.851,
+   "10": 0.717,
+   "15": 0.578,
+   "20": 0.543,
+   "25": 0.543,
+   "30": 0.543
+  }
+ },
+ "later_against_original": {
+  "ratio": 1.74,
+  "low": 0.92,
+  "high": 2.78
+ },
+ "articles_1988": 245,
+ "articles_untouched": 107,
+ "most_amended_articles": [
+  [
+   37,
+   13
+  ],
+  [
+   167,
+   10
+  ],
+  [
+   100,
+   9
+  ],
+  [
+   198,
+   9
+  ],
+  [
+   40,
+   8
+  ],
+  [
+   21,
+   7
+  ],
+  [
+   149,
+   7
+  ],
+  [
+   155,
+   7
+  ],
+  [
+   165,
+   7
+  ],
+  [
+   212,
+   7
+  ],
+  [
+   17,
+   6
+  ],
+  [
+   29,
+   6
+  ]
+ ],
+ "most_amended_provisions": [
+  [
+   "art40_par4",
+   4
+  ],
+  [
+   "art159_cpt_inc1",
+   4
+  ],
+  [
+   "art6_cpt",
+   3
+  ],
+  [
+   "art40_par7,emc-20-1998-12-15",
+   3
+  ],
+  [
+   "art42_par2",
+   3
+  ],
+  [
+   "art57_par7",
+   3
+  ],
+  [
+   "art82_cpt",
+   3
+  ],
+  [
+   "art100_par1",
+   3
+  ]
+ ],
+ "words_in_force_by_birth": {
+  "1988": 31586,
+  "1990s": 4567,
+  "2000s": 8216,
+  "2010s": 4701,
+  "2020s": 15308
+ },
+ "words_in_force_by_act": [
+  [
+   "1988",
+   31586
+  ],
+  [
+   "EC 132",
+   3835
+  ],
+  [
+   "EC 45",
+   3114
+  ],
+  [
+   "EC 143",
+   2741
+  ],
+  [
+   "EC 109",
+   1789
+  ],
+  [
+   "EC 19",
+   1771
+  ],
+  [
+   "EC 103",
+   1722
+  ],
+  [
+   "EC 142",
+   1670
+  ],
+  [
+   "EC 20",
+   1414
+  ],
+  [
+   "EC 108",
+   1383
+  ],
+  [
+   "EC 136",
+   1261
+  ]
+ ]
+}

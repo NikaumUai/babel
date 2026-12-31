@@ -1,0 +1,129 @@
+{
+ "germany": {
+  "words_original": 10659,
+  "amending_laws": [
+   9,
+   22,
+   34,
+   35,
+   46,
+   54,
+   62
+  ],
+  "ages": [
+   {
+    "age": 10,
+    "original_words_kept": 0.9629,
+    "text_that_is_original": 0.857,
+    "size": 1.1237
+   },
+   {
+    "age": 20,
+    "original_words_kept": 0.912,
+    "text_that_is_original": 0.6344,
+    "size": 1.4376
+   },
+   {
+    "age": 30,
+    "original_words_kept": 0.8791,
+    "text_that_is_original": 0.5972,
+    "size": 1.472
+   },
+   {
+    "age": 38,
+    "original_words_kept": 0.8791,
+    "text_that_is_original": 0.597,
+    "size": 1.4726
+   },
+   {
+    "age": 50,
+    "original_words_kept": 0.8614,
+    "text_that_is_original": 0.5021,
+    "size": 1.7158
+   },
+   {
+    "age": 60,
+    "original_words_kept": 0.8494,
+    "text_that_is_original": 0.4612,
+    "size": 1.8417
+   },
+   {
+    "age": 69,
+    "original_words_kept": 0.8482,
+    "text_that_is_original": 0.4216,
+    "size": 2.0119
+   }
+  ]
+ },
+ "brazil": {
+  "words_original": 35887,
+  "amending_laws": [
+   20,
+   51,
+   79,
+   113
+  ],
+  "ages": [
+   {
+    "age": 10,
+    "original_words_kept": 0.962,
+    "text_that_is_original": 0.9166,
+    "size": 1.0495
+   },
+   {
+    "age": 20,
+    "original_words_kept": 0.9078,
+    "text_that_is_original": 0.7267,
+    "size": 1.2492
+   },
+   {
+    "age": 30,
+    "original_words_kept": 0.9012,
+    "text_that_is_original": 0.6712,
+    "size": 1.3427
+   },
+   {
+    "age": 38,
+    "original_words_kept": 0.8942,
+    "text_that_is_original": 0.5373,
+    "size": 1.6644
+   }
+  ]
+ },
+ "germany_check": {
+  "words": 20623,
+  "words_not_in_patched_text": 135,
+  "share": 0.0065,
+  "articles": 200,
+  "same": 174,
+  "differ": [
+   "003",
+   "007",
+   "016a",
+   "029",
+   "053a",
+   "072",
+   "073",
+   "074",
+   "076",
+   "077",
+   "087c",
+   "091b",
+   "093",
+   "096",
+   "104a",
+   "105",
+   "106",
+   "115",
+   "115a",
+   "115d",
+   "120",
+   "125a",
+   "125b",
+   "129",
+   "143c",
+   "143d"
+  ],
+  "missing": []
+ }
+}

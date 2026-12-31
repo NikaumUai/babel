@@ -12,6 +12,8 @@ A handwritten page, a printed edition and an electronic transcription answer dif
 
 [Amendments by instrument](public/amendments.js) · [Change labels](data/constitutional-topics.tsv) · [Change extraction](scripts/constitutional_changes.py) · [Comparison](https://babel.ac/constitution/compare) · [Scenarios](https://babel.ac/constitution/scenarios) · [Quiz](https://babel.ac/constitution/quiz)
 
+[How much of Brazil’s 1988 text remains](docs/BRAZIL-1988.md) · [One row per provision](data/brazil-1988-provisions.tsv) · [Dated versions, Brazilian Senate, CC BY 4.0](research/constitution/brazil-1988-versions.json.gz) · [Trace](scripts/brazil_provisions.py) · [Check](scripts/brazil_crosscheck.py)
+
 [HDI](https://hdr.undp.org/data-center/documentation-and-downloads) · [OECD tax statistics](https://www.oecd.org/en/data/datasets/global-revenue-statistics-database.html) · [UNU-WIDER via OWID](https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider) · [Country codes](data/constitutional-codes.json) · [Data import](scripts/constitutional_indicators.py)
 
 ## Psalm 110 in Hebrew and Greek
@@ -4129,6 +4131,9 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/book-keys.json](data/book-keys.json)
 - [data/books-nt.json](data/books-nt.json)
 - [data/books-ot.json](data/books-ot.json)
+- [data/brazil-1988-crosscheck.json](data/brazil-1988-crosscheck.json)
+- [data/brazil-1988-summary.json](data/brazil-1988-summary.json)
+- [data/brazil-germany-text-age.json](data/brazil-germany-text-age.json)
 - [data/canon-dispute.json](data/canon-dispute.json)
 - [data/church-atlas.json](data/church-atlas.json)
 - [data/church-cardinals.json](data/church-cardinals.json)
@@ -4191,6 +4196,10 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/appointments.py](scripts/appointments.py)
 - [scripts/atlas.py](scripts/atlas.py)
 - [scripts/audit.py](scripts/audit.py)
+- [scripts/brazil_crosscheck.py](scripts/brazil_crosscheck.py)
+- [scripts/brazil_fetch.py](scripts/brazil_fetch.py)
+- [scripts/brazil_germany.py](scripts/brazil_germany.py)
+- [scripts/brazil_provisions.py](scripts/brazil_provisions.py)
 - [scripts/bundle.py](scripts/bundle.py)
 - [scripts/cardinals.py](scripts/cardinals.py)
 - [scripts/catalog.py](scripts/catalog.py)
@@ -4245,6 +4254,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/voice.py](scripts/voice.py)
 
 - [tests/branches.cjs](tests/branches.cjs)
+- [tests/brazil.py](tests/brazil.py)
 - [tests/browser.cjs](tests/browser.cjs)
 - [tests/check.py](tests/check.py)
 - [tests/church-feed.cjs](tests/church-feed.cjs)
